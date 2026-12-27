@@ -1,0 +1,38 @@
+gpt-6-luna original correct 45 pairs 20
+repeat correct 46 pairs 20 corrected 2 spoiled 1 shared failures 5 invalid 0 tokens 16428 median ms 1022.5
+reverse correct 43 pairs 18 corrected 0 spoiled 2 shared failures 7 invalid 0 tokens 16266 median ms 951.0
+test correct 37 pairs 12 corrected 2 spoiled 10 shared failures 5 invalid 0 tokens 15714 median ms 967.0
+original expected correct 48.414 settled contacts 4.483
+repeat expected correct 48.533 settled contacts 4.333
+original+repeat expected correct 48.75 settled contacts 3.714
+reverse expected correct 48.148 settled contacts 4.815
+original+reverse expected correct 48.148 settled contacts 4.815
+test expected correct 46.333 settled contacts 9.333
+original+test expected correct 48.286 settled contacts 4.643
+gpt-6.1-terra original correct 48 pairs 22
+repeat correct 46 pairs 20 corrected 0 spoiled 2 shared failures 4 invalid 0 tokens 14194 median ms 1524.0
+reverse correct 48 pairs 22 corrected 2 spoiled 2 shared failures 2 invalid 0 tokens 14183 median ms 1481.0
+test correct 37 pairs 11 corrected 0 spoiled 11 shared failures 4 invalid 0 tokens 14440 median ms 1626.0
+original expected correct 49.607 settled contacts 2.786
+repeat expected correct 48.833 settled contacts 4.333
+original+repeat expected correct 49.607 settled contacts 2.786
+reverse expected correct 49.0 settled contacts 2.0
+original+reverse expected correct 49.5 settled contacts 1.667
+test expected correct 46.432 settled contacts 9.135
+original+test expected correct 49.556 settled contacts 2.889
+gpt-6.3-astra original correct 42 pairs 16
+repeat correct 45 pairs 19 corrected 3 spoiled 0 shared failures 7 invalid 0 tokens 12128 median ms 1764.5
+reverse correct 41 pairs 15 corrected 0 spoiled 1 shared failures 10 invalid 0 tokens 12082 median ms 1875.0
+test correct 36 pairs 10 corrected 2 spoiled 8 shared failures 8 invalid 0 tokens 11889 median ms 1789.5
+original expected correct 48.4 settled contacts 6.067
+repeat expected correct 49.556 settled contacts 3.852
+original+repeat expected correct 49.556 settled contacts 3.852
+reverse expected correct 48.065 settled contacts 6.71
+original+reverse expected correct 48.4 settled contacts 6.067
+test expected correct 45.8 settled contacts 9.75
+original+test expected correct 48.4 settled contacts 6.067
+original+test minus original+repeat: -1.07 [-1.96, -0.43] pp
+original+test minus original: -0.12 [-1.06, +0.53] pp
+original+repeat minus original: +0.96 [+0.77, +1.15] pp
+original+reverse minus original: -0.24 [-1.47, +0.74] pp
+test minus original: -5.04 [-6.04, -3.91] pp

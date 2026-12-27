@@ -1,0 +1,43 @@
+Model | predictor | failures Brier | effect MSE | wins/52 | contacts | matched pairs ordered
+gpt-6-luna | constant | 0.2482 | 0.4216 | 34.50 | 18.50 | 13/26
+gpt-6-luna | tfidf risk | 0.2673 | 0.5029 | 34.00 | 16.00 | 9/26
+gpt-6-luna | tfidf gain | 0.2673 | 0.5029 | 34.00 | 15.00 | 7/26
+gpt-6-luna | tfidf shuffled risk, mean 34.50, central 95% range [30.00, 39.00]
+gpt-6-luna | tfidf-field risk | 0.2763 | 0.4921 | 31.27 | 17.18 | 13/26
+gpt-6-luna | tfidf-field gain | 0.2763 | 0.4921 | 31.27 | 17.18 | 13/26
+gpt-6-luna | tfidf-field shuffled risk, mean 34.38, central 95% range [31.55, 37.45]
+gpt-6-luna | dense risk | 0.3058 | 0.5615 | 35.00 | 20.00 | 15/26
+gpt-6-luna | dense gain | 0.3058 | 0.5615 | 35.00 | 20.00 | 15/26
+gpt-6-luna | dense shuffled risk, mean 34.58, central 95% range [31.00, 38.00]
+gpt-6-luna | dense-field risk | 0.2462 | 0.4781 | 34.00 | 19.00 | 11.5/26
+gpt-6-luna | dense-field gain | 0.2462 | 0.4781 | 34.00 | 19.00 | 11.5/26
+gpt-6-luna | dense-field shuffled risk, mean 34.49, central 95% range [31.00, 38.00]
+gpt-6-luna T contacts 29 T score 40 O score 29 R score 34
+gpt-6.1-terra | constant | 0.2430 | 0.4127 | 38.50 | 19.00 | 13/26
+gpt-6.1-terra | tfidf risk | 0.2995 | 0.4904 | 38.00 | 19.00 | 6/26
+gpt-6.1-terra | tfidf gain | 0.2995 | 0.4904 | 39.00 | 18.00 | 6/26
+gpt-6.1-terra | tfidf shuffled risk, mean 38.55, central 95% range [35.00, 42.00]
+gpt-6.1-terra | tfidf-field risk | 0.2848 | 0.4742 | 37.55 | 19.91 | 13/26
+gpt-6.1-terra | tfidf-field gain | 0.2848 | 0.4742 | 37.55 | 19.91 | 13/26
+gpt-6.1-terra | tfidf-field shuffled risk, mean 38.21, central 95% range [35.09, 41.45]
+gpt-6.1-terra | dense risk | 0.3544 | 0.5898 | 38.00 | 18.00 | 14/26
+gpt-6.1-terra | dense gain | 0.3544 | 0.5898 | 38.00 | 18.00 | 14/26
+gpt-6.1-terra | dense shuffled risk, mean 38.51, central 95% range [35.00, 42.00]
+gpt-6.1-terra | dense-field risk | 0.2940 | 0.5129 | 37.00 | 21.00 | 12.5/26
+gpt-6.1-terra | dense-field gain | 0.2940 | 0.5129 | 37.00 | 21.00 | 12.5/26
+gpt-6.1-terra | dense-field shuffled risk, mean 38.47, central 95% range [35.00, 42.00]
+gpt-6.1-terra T contacts 28 T score 41 O score 36 R score 38
+gpt-6.3-astra | constant | 0.1731 | 0.4896 | 38.50 | 26.00 | 13/26
+gpt-6.3-astra | tfidf risk | 0.2345 | 0.5633 | 39.00 | 26.00 | 3/26
+gpt-6.3-astra | tfidf gain | 0.2345 | 0.5633 | 39.00 | 26.00 | 3/26
+gpt-6.3-astra | tfidf shuffled risk, mean 38.57, central 95% range [34.00, 43.00]
+gpt-6.3-astra | tfidf-field risk | 0.2012 | 0.5557 | 37.55 | 28.09 | 13/26
+gpt-6.3-astra | tfidf-field gain | 0.2012 | 0.5557 | 37.55 | 28.09 | 13/26
+gpt-6.3-astra | tfidf-field shuffled risk, mean 38.19, central 95% range [34.09, 42.09]
+gpt-6.3-astra | dense risk | 0.2416 | 0.6112 | 38.00 | 25.00 | 14/26
+gpt-6.3-astra | dense gain | 0.2416 | 0.6112 | 41.00 | 25.00 | 13/26
+gpt-6.3-astra | dense shuffled risk, mean 38.74, central 95% range [35.00, 42.00]
+gpt-6.3-astra | dense-field risk | 0.2345 | 0.6912 | 37.00 | 28.00 | 10.5/26
+gpt-6.3-astra | dense-field gain | 0.2345 | 0.6912 | 37.00 | 28.00 | 10.5/26
+gpt-6.3-astra | dense-field shuffled risk, mean 38.39, central 95% range [34.00, 43.00]
+gpt-6.3-astra T contacts 30 T score 34 O score 43 R score 37

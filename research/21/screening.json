@@ -1,0 +1,2468 @@
+[
+ {
+  "id": 0,
+  "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "queries": [
+   [
+    1,
+    "web"
+   ],
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 1,
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "queries": [
+   [
+    1,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 2,
+  "title": "SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing",
+  "queries": [
+   [
+    1,
+    "web"
+   ],
+   [
+    9,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 3,
+  "title": "# LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+  "queries": [
+   [
+    1,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 4,
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "queries": [
+   [
+    1,
+    "web"
+   ],
+   [
+    1,
+    "web"
+   ],
+   [
+    1,
+    "web"
+   ],
+   [
+    1,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 5,
+  "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization",
+  "queries": [
+   [
+    1,
+    "arxiv"
+   ],
+   [
+    1,
+    "arxiv"
+   ],
+   [
+    1,
+    "arxiv"
+   ],
+   [
+    9,
+    "web"
+   ],
+   [
+    9,
+    "arxiv"
+   ],
+   [
+    9,
+    "arxiv"
+   ],
+   [
+    9,
+    "arxiv"
+   ],
+   [
+    9,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 6,
+  "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+  "queries": [
+   [
+    1,
+    "arxiv"
+   ],
+   [
+    1,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 7,
+  "title": "CARROT: A Cost Aware Rate Optimal Router",
+  "queries": [
+   [
+    1,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 8,
+  "title": "Doing More with Less -- Implementing Routing Strategies in Large Language Model-Based Systems: An Extended Survey",
+  "queries": [
+   [
+    1,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 9,
+  "title": "Cost-Aware Contrastive Routing for LLMs",
+  "queries": [
+   [
+    1,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 10,
+  "title": "Cost-Efficient Estimation of General Abilities Across Benchmarks",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 11,
+  "title": "Can We Trust Item Response Theory for AI Evaluation?",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 12,
+  "title": "LLM Evaluation on Unseen Questions: Contextual Multidimensional IRT Model",
+  "queries": [
+   [
+    2,
+    "web"
+   ],
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 13,
+  "title": "Agent psychometrics: Task-level performance prediction in agentic coding benchmarks",
+  "queries": [
+   [
+    2,
+    "web"
+   ],
+   [
+    2,
+    "arxiv"
+   ],
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 14,
+  "title": "Adaptive Testing for LLM Evaluation: A Psychometric Alternative to Static Benchmarks",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 15,
+  "title": "Cost-Efficient Estimation of General Abilities Across Benchmarks (pdf)   Paperity",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 16,
+  "title": "Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical Shrinkage for Cold-Start Evaluation   AI Research Paper Details",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 17,
+  "title": "100 instances is all you need: predicting the success of a new LLM on unseen data by testing on a few instances",
+  "queries": [
+   [
+    2,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 18,
+  "title": "Beyond Scores: Diagnostic LLM Evaluation via Fine-Grained Abilities",
+  "queries": [
+   [
+    2,
+    "arxiv"
+   ],
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 19,
+  "title": "100 instances is all you need: predicting the success of a new LLM on unseen data by testing on a few instances",
+  "queries": [
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 20,
+  "title": "Quantifying AI Psychology: A Psychometrics Benchmark for Large Language Models",
+  "queries": [
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 21,
+  "title": "A Measurement Perspective on Benchmarking LLM-Generated Text Detectors using Item Response Theory",
+  "queries": [
+   [
+    2,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 22,
+  "title": "Uncertainty-Aware Clarification in LLM Agents with Information Gain",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 23,
+  "title": "Structured Uncertainty guided Clarification for LLM Agents",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 24,
+  "title": "Under review as a conference paper at ICLR 2026",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 25,
+  "title": "# Structured Uncertainty guided Clarification for LLM Agents",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 26,
+  "title": "# Value of Information: A Framework for Human–Agent Communication",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 27,
+  "title": "Value of Information: A Framework for Human–Agent Communication",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 28,
+  "title": "Value of Information: A Framework for Human-Agent Commun...",
+  "queries": [
+   [
+    3,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 29,
+  "title": "Value of Information: A Framework for Human-Agent Communication",
+  "queries": [
+   [
+    3,
+    "web"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    3,
+    "arxiv"
+   ],
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 30,
+  "title": "Contamination Inflates Scores but Rarely Reorders Large Language Model Leaderboards",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 31,
+  "title": "Soft Contamination — Benchmarks Test Shallow Generalization",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 32,
+  "title": "Generalization or Memorization: Data Contamination and Trustworthy Evaluation for Large Language Models",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 33,
+  "title": "Soft Contamination Means Benchmarks Test Shallow Generalization",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 34,
+  "title": "Soft Contamination Means Benchmarks Test Shallow Generalization   NeurIPS 2026",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 35,
+  "title": "Soft Contamination Means Benchmarks Test Shallow Generalization",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 36,
+  "title": "ConStat: Performance-Based Contamination",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 37,
+  "title": "Generalization or Memorization: Evaluating Data",
+  "queries": [
+   [
+    4,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 38,
+  "title": "MixEval: Deriving Wisdom of the Crowd from LLM Benchmark Mixtures",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ],
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 39,
+  "title": "Danoliteracy of Generative, Large Language Models",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 40,
+  "title": "VisionArena: 230K Real World User-VLM Conversations with Preference Labels",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 41,
+  "title": "Lessons from the trenches on evaluating machine learning systems in materials science",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 42,
+  "title": "CIF-Bench: A Chinese Instruction-Following Benchmark for Evaluating the Generalizability of Large Language Models",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 43,
+  "title": "How to Handle Different Types of Out-of-Distribution Scenarios in Computational Argumentation? A Comprehensive and Fine-Grained Field Study",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 44,
+  "title": "Who Can Withstand Chat-Audio Attacks? An Evaluation Benchmark for Large Audio-Language Models",
+  "queries": [
+   [
+    4,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 45,
+  "title": "Selective Question Answering under Domain Shift",
+  "queries": [
+   [
+    5,
+    "web"
+   ],
+   [
+    5,
+    "web"
+   ],
+   [
+    5,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 46,
+  "title": "Selective Question Answering under Domain Shift",
+  "queries": [
+   [
+    5,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 47,
+  "title": "Calibration of Machine Reading Systems at Scale",
+  "queries": [
+   [
+    5,
+    "web"
+   ],
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 48,
+  "title": "Calibration of Machine Reading Systems at Scale",
+  "queries": [
+   [
+    5,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 49,
+  "title": "# Calibration of Machine Reading Systems at Scale",
+  "queries": [
+   [
+    5,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 50,
+  "title": "Selective Question Answering under Domain Shift",
+  "queries": [
+   [
+    5,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 51,
+  "title": "Entropy Alone is Insufficient for Safe Selective Prediction in LLMs",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 52,
+  "title": "When to Trust the Answer: Question-Aligned Semantic Nearest Neighbor Entropy for Safer Surgical VQA",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 53,
+  "title": "Statistical Guarantees of Correctness Coverage for Medical Multiple-Choice Question Answering",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 54,
+  "title": "SafeGround: Know When to Trust GUI Grounding Models via Uncertainty Calibration",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 55,
+  "title": "Improving Few-Shot Performance of Language Models via Nearest Neighbor Calibration",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 56,
+  "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 57,
+  "title": "Towards Trustworthy Knowledge Graph Reasoning: An Uncertainty Aware Perspective",
+  "queries": [
+   [
+    5,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 58,
+  "title": "ClarifyMT-Bench: Benchmarking and Improving Multi-Turn",
+  "queries": [
+   [
+    6,
+    "web"
+   ],
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 59,
+  "title": "Conversational Search with Mixed-Initiative - Asking Good…",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 60,
+  "title": "Asking Clarifying Questions Based on Negative Feedback in Conversational Search",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 61,
+  "title": "MTRAG: A Multi-Turn Conversational Benchmark for Evaluating Retrieval-Augmented Generation Systems",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 62,
+  "title": "Multi-stage Clarification in Conversational AI: The case of Question-Answering Dialogue Systems",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 63,
+  "title": "Survey on evaluation methods for dialogue systems   Artificial Intelligence Review   Springer Nature Link",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 64,
+  "title": "Asking Clarifying Questions Based on Negative Feedback in Conversational Search",
+  "queries": [
+   [
+    6,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 65,
+  "title": "Ask Precisely, Assume Wisely: Interactive Evaluation of Ambiguity Resolution in Large Language Models",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 66,
+  "title": "Proactive Service Agents: A Unified Decision Framework, Methods, and Evaluation",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 67,
+  "title": "CollabLLM: From Passive Responders to Active Collaborators",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ],
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 68,
+  "title": "Intent Mismatch Causes LLMs to Get Lost in Multi-Turn Conversation",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 69,
+  "title": "The Validity Gap in Health AI Evaluation: A Cross-Sectional Analysis of Benchmark Composition",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 70,
+  "title": "Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ],
+   [
+    11,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 71,
+  "title": "Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality",
+  "queries": [
+   [
+    6,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 72,
+  "title": "Do LLMs Recognize Your Latent Preferences? A Benchmark for Latent Information Discovery in Personalized Interaction",
+  "queries": [
+   [
+    7,
+    "web"
+   ],
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 73,
+  "title": "APeB: Benchmarking Personalization Ability of Large Language Model Agents",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 74,
+  "title": "Towards Realistic Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 75,
+  "title": "Frontiers   Constructive Preference Elicitation",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 76,
+  "title": "What’s Worth Asking? Evaluating Preference Elicitation in Transactional Agents",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 77,
+  "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 78,
+  "title": "PrefEval: Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 79,
+  "title": "PrefDisco: Evaluating Proactive Personalization through Interactive Preference Discovery",
+  "queries": [
+   [
+    7,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 80,
+  "title": "Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ],
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 81,
+  "title": "Context Engineering 2.0: The Context of Context Engineering",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 82,
+  "title": "KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 83,
+  "title": "Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 84,
+  "title": "ADAPT: Actively Discovering and Adapting to Preferences for any Task",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 85,
+  "title": "AcCoRD: Evaluating User-Agent Collaboration Under Realistic User Preference Dynamics",
+  "queries": [
+   [
+    7,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 86,
+  "title": "An Empirical Study on Clarifying Question-Based Systems",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 87,
+  "title": "An Empirical Study of Clarifying Question-Based Systems",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 88,
+  "title": "Is That Clear? The Impacts of Clarifying Questions on Human-LLM Interaction",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 89,
+  "title": "A user study on asking clarifying questions in web search - ScienceDirect",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 90,
+  "title": "Clarifying Word Meanings in Computer-Administered Survey Interviews",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 91,
+  "title": "Asking Clarifying Questions: To benefit or to disturb users in Web search? - ScienceDirect",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 92,
+  "title": "Bringing features of human dialogue to web surveys",
+  "queries": [
+   [
+    8,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 93,
+  "title": "An Empirical Study of Clarifying Question-Based Systems",
+  "queries": [
+   [
+    8,
+    "web"
+   ],
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 94,
+  "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 95,
+  "title": "Human-Centered Evaluation of an LLM-Based Process Modeling Copilot: A Mixed-Methods Study with Domain Experts",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 96,
+  "title": "AI Should Be More Human, Not More Complex: A Large-Scale Study on User Preferences for Concise, Source-Backed AI Responses in Search Applications",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 97,
+  "title": "Do Images Clarify? A Study on the Effect of Images on Clarifying Questions in Conversational Search",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 98,
+  "title": "Do You Even Know What I Want? Improving LLMs Ability to Detect Hidden User Intent",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 99,
+  "title": "Human Evaluation of Spoken vs. Visual Explanations for Open-Domain QA",
+  "queries": [
+   [
+    8,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 100,
+  "title": "Paper-Notes-en/docs/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing.md at main · zhaoyang97/Paper-Notes-en · GitHub",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 101,
+  "title": "ICL-Router: In-Context Learned Model Representations for LLM Routing",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 102,
+  "title": "## 3.2 Evaluating on Held-Out Datasets",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 103,
+  "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 104,
+  "title": "Why LLM Routing Is Hard",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 105,
+  "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure M...",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 106,
+  "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization",
+  "queries": [
+   [
+    9,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 107,
+  "title": "IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory",
+  "queries": [
+   [
+    9,
+    "arxiv"
+   ],
+   [
+    9,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 108,
+  "title": "Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching",
+  "queries": [
+   [
+    9,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 109,
+  "title": "Why language models hallucinate   OpenAI",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 110,
+  "title": "Why language models hallucinate   OpenAI",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 111,
+  "title": "Why language models hallucinate   OpenAI",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 112,
+  "title": "Certainty robustness: Evaluating LLM stability under self-challenging prompts",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 113,
+  "title": "Quantifying uncert-AI-nty: Testing the accuracy of LLMs’ confidence judgments   Memory & Cognition   Springer Nature Link",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 114,
+  "title": "Improving Metacognition and Uncertainty Communication in Language Models",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 115,
+  "title": "What large language models know and what people think they know",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 116,
+  "title": "Confidence Calibration in Large Language Models",
+  "queries": [
+   [
+    10,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 117,
+  "title": "Examining LLMs' Uncertainty Expression Towards Questions Outside Parametric Knowledge",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ],
+   [
+    10,
+    "arxiv"
+   ],
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 118,
+  "title": "Certainly Uncertain: A Benchmark and Metric for Multimodal Epistemic and Aleatoric Awareness",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 119,
+  "title": "SURE-Challenge: Evaluating Speech Evidence Before Speech-LLM Generation",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 120,
+  "title": "Detecting LLM Hallucination Through Layer-wise Information Deficiency: Analysis of Ambiguous Prompts and Unanswerable Questions",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 121,
+  "title": "Trustworthy LLM-Mediated Communication: Evaluating Information Fidelity in LLM as a Communicator (LAAC) Framework in Multiple Application Domains",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 122,
+  "title": "Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness",
+  "queries": [
+   [
+    10,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 123,
+  "title": "Calibrate selective tool execution   MLCLabs",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 124,
+  "title": "When should an AI agent ask instead of act?   Lunar Society Labs",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 125,
+  "title": "Act or Clarify? Modeling Sensitivity to Uncertainty and Cost in Communication",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 126,
+  "title": "Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation   ImagineWorld",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 127,
+  "title": "Should your AI agent ask clarifying questions or guess? · Acceleratech",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 128,
+  "title": "Knowing When to Ask: Uncertainty, Abstention, and Evidence-Seeking in AI Agents   Deaimer Research",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 129,
+  "title": "LLM Evaluation Interview Questions (2026)   TestLab",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 130,
+  "title": "Asking Clarifying Questions — omnipedia.tech",
+  "queries": [
+   [
+    11,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 131,
+  "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+  "queries": [
+   [
+    11,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 132,
+  "title": "Uncertainty-Aware Clarification in LLM Agents with Information Gain",
+  "queries": [
+   [
+    11,
+    "arxiv"
+   ],
+   [
+    11,
+    "arxiv"
+   ],
+   [
+    11,
+    "arxiv"
+   ],
+   [
+    11,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 133,
+  "title": "Ask Before You Optimize: Dynamic Pre-Formulation Clarification for Interactive Optimization",
+  "queries": [
+   [
+    11,
+    "arxiv"
+   ],
+   [
+    11,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 134,
+  "title": "AI Support: When to Answer, Ask a Question or Hand Off",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 135,
+  "title": "Decision control and explanations in human-AI collaboration: Improving user perceptions and compliance - ScienceDirect",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 136,
+  "title": "DECIDING WHETHER TO ASK CLARIFYING QUESTIONS IN LARGE-SCALE SPOKEN",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 137,
+  "title": "Designing Multi-Agent Collaboration with Human Review and Task Handoffs",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 138,
+  "title": "Don’t Be Fooled: The Misinformation Effect of Explanations in Human–AI Collaboration",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 139,
+  "title": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 140,
+  "title": "CHAPTER 2. DECISION-ORIENTED DIALOGUE FOR HUMAN–AI COLLABORATION",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 141,
+  "title": "Challenges in Human-Agent Communication",
+  "queries": [
+   [
+    12,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 142,
+  "title": "AI Soccer Analyst: Stage-Aware and Verifiable Human–AI Collaboration for Soccer Data Analysis",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 143,
+  "title": "DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 144,
+  "title": "The RealHumanEval: Evaluating Large Language Models' Abilities to Support Programmers",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 145,
+  "title": "Understanding Nonlinear Collaboration between Human and AI Agents: A Co-design Framework for Creative Design",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 146,
+  "title": "KC-Bench: A Dynamic Interactive Benchmark for Evaluating Knowledge Conflicts in LLM Agents",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 147,
+  "title": "Cognitive offloading and the speedup illusion in human-AI interaction",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 148,
+  "title": "Demystifying Feature Requests: Leveraging LLMs to Refine Feature Requests in Open-Source Software",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 149,
+  "title": "Generative Artificial Intelligence for Software Engineering -- A Research Agenda",
+  "queries": [
+   [
+    12,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 150,
+  "title": "Doubly Robust Policy Evaluation and Learning",
+  "queries": [
+   [
+    13,
+    "web"
+   ],
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 151,
+  "title": "On the Design of Estimators for Bandit Off-Policy Evaluation",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 152,
+  "title": "Evaluating the Robustness of Off-policy Evaluation",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 153,
+  "title": "CAB: Continuous Adaptive Blending for Policy Evaluation and Learning",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 154,
+  "title": "An Overview of Contextual Bandits",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 155,
+  "title": "Contextual Multi-Armed Bandits for Causal Marketing",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 156,
+  "title": "Doubly Robust Policy Evaluation and Learning",
+  "queries": [
+   [
+    13,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 157,
+  "title": "Offline Policy Evaluation as a decision‑support tool for designing Adaptive Experiments",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ],
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 158,
+  "title": "About evaluation metrics for contextual uplift modeling",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 159,
+  "title": "Deep-learning Causal Retrieval Optimization for Efficient e-commerce Distribution in Pinterest",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 160,
+  "title": "A Survey on Causal Inference",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 161,
+  "title": "Fairness Evaluation for Uplift Modeling in the Absence of Ground Truth",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 162,
+  "title": "Causality and Batch Reinforcement Learning: Complementary Approaches To Planning In Unknown Domains",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 163,
+  "title": "Counterfactual Risk Assessments, Evaluation, and Fairness",
+  "queries": [
+   [
+    13,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 164,
+  "title": "VDAR-Router: Adaptive LLMs Routing via Verbalized Query Difficulty Analysis Retrieval",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 165,
+  "title": "Dynamic LLM Routers are Often Misguided",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 166,
+  "title": "Dynamic LLM Routers are Often Misguided",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 167,
+  "title": "Failure-mode-aware uncertainty intervention routing for large language models - ScienceDirect",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 168,
+  "title": "Most of the LLM routing gap is task type",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 169,
+  "title": "Routing LLM calls: predict the model, or verify the answer? · Shuhui Qu",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 170,
+  "title": "NLU Difficulty-Aware Routing for Conversational Expert Systems, Avoiding Post-Hoc Cascading Through Pre-Inference Decision Making",
+  "queries": [
+   [
+    14,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 171,
+  "title": "The Workload-Router-Pool Architecture for LLM Inference Optimization: A Vision Paper from the vLLM Semantic Router Project",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 172,
+  "title": "Do I Need the Cloud? Uncertainty-Aware Step-Level Handoff for Small Language Model Agents",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 173,
+  "title": "Scout Before You Route: Predicting Task Success and Token Count from a Small LLM Prefill",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 174,
+  "title": "HyDRA: Hybrid Dynamic Routing Architecture for Heterogeneous LLM Pools",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 175,
+  "title": "Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 176,
+  "title": "SkillResolve-Bench: Measuring and Resolving Same-Capability Ambiguity in Agent Skill Retrieval",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 177,
+  "title": "DS@GT-ARC at eRisk 2026 Task 3: Sparse, Semantic, and LLM Reranking for ADHD Symptom Sentences",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 178,
+  "title": "AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web",
+  "queries": [
+   [
+    14,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 179,
+  "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+  "queries": [
+   [
+    15,
+    "web"
+   ],
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 180,
+  "title": "The Leaderboard Illusion",
+  "queries": [
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 181,
+  "title": "Inclusion arena: A theoretically grounded framework for evaluating large foundation models via application-embedded pairwise comparisons - ScienceDirect",
+  "queries": [
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 182,
+  "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+  "queries": [
+   [
+    15,
+    "web"
+   ],
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 183,
+  "title": "11 – Evaluating language models - The Emerging Science of Machine Learning Benchmarks",
+  "queries": [
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 184,
+  "title": "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in the Wild",
+  "queries": [
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 185,
+  "title": "Who Defines “Best”? Towards Interactive, User-Defined Evaluation of LLM Leaderboards - YouTube",
+  "queries": [
+   [
+    15,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 186,
+  "title": "Aligning Language Model Benchmarks with Pairwise Preferences",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ],
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 187,
+  "title": "SWE-Arena: An Interactive Platform for Evaluating Foundation Models in Software Engineering",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 188,
+  "title": "Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 189,
+  "title": "Inclusion Arena: An Open Platform for Evaluating Large Foundation Models with Real-World Apps",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 190,
+  "title": "When Judgment Becomes Noise: How Design Failures in LLM Judge Benchmarks Silently Undermine Validity",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 191,
+  "title": "Toward Generalizable Evaluation in the LLM Era: A Survey Beyond Benchmarks",
+  "queries": [
+   [
+    15,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 192,
+  "title": "Statistical frameworks for reliable machine learning predictions and inference",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 193,
+  "title": "Distribution-free uncertainty quantification for classification under label shift",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 194,
+  "title": "Conformal Prediction Adaptive to Unknown Subpopulation Shifts",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": true
+ },
+ {
+  "id": 195,
+  "title": "Distribution-Free Uncertainty Quantification for Classification Under Label Shift",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 196,
+  "title": "Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 197,
+  "title": "A Tutorial on Distribution-Free Uncertainty Quantification Using Conformal Prediction",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 198,
+  "title": "construct distribution-free prediction sets with valid marginal coverage; e.g., split and full conformal prediction [e.g., 29, 36].",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 199,
+  "title": "Coverage-Guaranteed Prediction Sets for Out-of-Distribution Data",
+  "queries": [
+   [
+    16,
+    "web"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 200,
+  "title": "Available Guardrails: Certifying Selective Prediction across ML Systems",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ],
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 201,
+  "title": "Machine learning for sustainable geoenergy: uncertainty, physics and decision-ready inference",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 202,
+  "title": "Distribution-free risk assessment of regression-based machine learning algorithms",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ],
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 203,
+  "title": "The Label Complexity of Class-Conditional Coverage under Distribution Shift",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 204,
+  "title": "Predictive Entropy Links Calibration and Paraphrase Sensitivity in Medical Vision-Language Models",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ },
+ {
+  "id": 205,
+  "title": "SCP-NL2TL: Selective Conformal Prediction with Semantic Verification for Natural Language to Temporal Logic Specifications",
+  "queries": [
+   [
+    16,
+    "arxiv"
+   ]
+  ],
+  "selected": false
+ }
+]

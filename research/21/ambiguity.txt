@@ -1,0 +1,38 @@
+CLAMBER test nearest cosine: median 0.422 >=0.95 0 max 0.931
+gpt-6-luna reference/test correct of 108 70 65 invalid 0
+Brier constant 0.2418
+Brier individual 0.2242
+Brier pooled 0.2257
+Required contacts found of 54: random 27, neighbor labels 39.0 own signal 31.3
+twins random correct 44.75 settled contacts 13.0
+twins risk correct 44.5 settled contacts 13.0
+twins need correct 42.5 settled contacts 16.0
+twins host correct 48.414 settled contacts 4.48
+twins host+risk correct 48.5 settled contacts 4.0
+twins host+need correct 48.5 settled contacts 4.0
+gpt-6.1-terra reference/test correct of 108 68 60 invalid 0
+Brier constant 0.2524
+Brier individual 0.2454
+Brier pooled 0.2417
+Required contacts found of 54: random 27, neighbor labels 39.0 own signal 28.93
+twins random correct 44.5 settled contacts 13.0
+twins risk correct 45.0 settled contacts 13.0
+twins need correct 42.0 settled contacts 16.0
+twins host correct 49.607 settled contacts 2.79
+twins host+risk correct 49.5 settled contacts 3.0
+twins host+need correct 49.5 settled contacts 3.0
+gpt-6.3-astra reference/test correct of 108 71 59 invalid 0
+Brier constant 0.2602
+Brier individual 0.2448
+Brier pooled 0.2408
+Required contacts found of 54: random 27, neighbor labels 39.0 own signal 28.8
+twins random correct 44.25 settled contacts 13.0
+twins risk correct 44.0 settled contacts 13.0
+twins need correct 42.5 settled contacts 16.0
+twins host correct 48.4 settled contacts 6.07
+twins host+risk correct 48.0 settled contacts 5.0
+twins host+need correct 48.5 settled contacts 6.0
+risk minus random +0.00 [-4.01, +3.85]
+need minus random -4.17 [-8.65, +0.48]
+host+risk minus host -0.27 [-2.29, +1.47]
+host+need minus host +0.05 [-2.77, +2.21]

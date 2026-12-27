@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0 · 28 December 2026
+
+- Added terminal first use, three optional presets, stage editing and a setup hint for compatible MCP hosts. Existing profiles remain in place. No default sensitivity changes.
+- Added opt-in Python functions for finite decisions, in-process checks, a restart-safe claim ledger and host-verified reply handling. A host supplies all messaging and authorization. Added a separate local counter for voluntary outcome reports.
+- Published [Study 21](research/21/), matched short briefs, experiments with benchmark similarity, an updated [paper](paper/) and the [evidence search](research/21/SEARCH.md). The new wording and benchmark-dependent sensitivity did not earn promotion. The skill and portable rule stay unchanged.
+- Preserved the code inputs measured in Study 20 for a reproducible historical recount. The historical data and scores are unchanged.
+
 ## 0.7.0 · 27 December 2026
 
 - Added an optional [Python host adapter](docs/host.md). It can check policy and send the first eligible question in one operation. It is opt-in and has no built-in messaging client.

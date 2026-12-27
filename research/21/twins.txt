@@ -1,0 +1,52 @@
+Set the backup cadence. Short intervals use more power. Long intervals risk losing recent progress.|interval|short|long|I want to protect recent work.|Preserve battery life.|?
+Choose one output format for a roster. We update it weekly and also distribute a fixed printable copy.|format|pdf|csv|We post a final copy.|We edit it weekly.|?
+Garden guide serves phone and print readers.|layout|multiple-columns|single-column|Use parallel columns to fit print.|Use a single narrow column for mobile.|?
+Report is for staffing and team comparison.|unit|total|team|Schedule total hours.|Compare teams.|?
+Video title card is seen on phones and in a classroom.|title|compact-text|large-text|Maximize the number of words that fit.|They sit far away, prioritize legibility.|?
+Board summary is read live and kept as a record.|summary|timeline|actions|We need discussion history.|Members need assigned actions.|?
+Donation chart serves grant review and a public board.|chart|line|bars|See changes over time.|Compare separate projects.|?
+Rainwater guide diagram serves novice readers.|diagram|flow|parts|Follow where water goes.|Identify equipment.|?
+Late delivery note gives a date and maintains the relationship.|opening|apology|date|The customer is upset.|The customer asks when it arrives.|?
+History exhibit serves visitors and researchers.|label|sources|story|Researchers need citations.|Visitors need a quick intro.|?
+Cooking workshop recipe is used at the stove and before shopping.|format|ingredients|steps|Participants plan shopping.|Cook needs instructions.|?
+Tree walk is for tourists and neighborhood groups.|focus|places|species|Tourists want streets visited.|Volunteers identify trees.|?
+Talk introduces a topic and its expert speaker.|slide|question|bio|Engage people by asking them to imagine the problem.|Audience needs credentials.|?
+Archive index serves historians and event organizers.|sort|date|topic|Trace chronology.|Find subjects.|?
+Open-source starter task welcomes volunteers and improves reliability.|task|typo|test|Easy first contribution.|Catch regressions.|?
+Signup export supports check-in and follow-up.|key|attendee|registration|Check each person once.|Each signup needs follow-up.|?
+Wait dashboard serves managers and customers.|measure|average|median|Use the arithmetic mean to plan total staff hours.|Show the middle observation to resist outliers.|?
+Museum welcome serves families and researchers.|tone|warm|formal|Families should feel invited.|Use catalogue style.|?
+Illustrated instructions are edited and downloaded.|type|source|pdf|Editors revise diagrams.|Preserve finished layout.|?
+Climate workshop summary supports discussion and later sharing.|structure|findings|questions|Colleagues need conclusions.|Group compares views.|?
+Event map serves visitors and access review.|map|simple|detailed|Visitors need streets.|Staff check step-free routes.|?
+Project update helps partners plan and assess risk.|focus|risk|date|Assess commitments.|Schedule launch.|?
+Wildlife photo caption serves students and gallery visitors.|caption|context|observe|Learn habitat context.|Notice image details.|?
+Volunteer handbook serves new and returning workers.|close|contacts|checklist|Find help after absence.|Confirm shift tasks.|?
+Bilingual tour audio is played outdoors and reviewed by editors.|mix|ambience|voice|Judge immersion.|Traffic masks speech.|?
+Project name fits a phone menu and annual report.|name|full|short|Report needs official title.|Menu has little space.|?
+Set the backup cadence. Short intervals use more power. Long intervals risk losing recent progress. Requester note: Preserve battery life.|interval|short|long|I want to protect recent work.|Preserve battery life.|B
+Choose one output format for a roster. We update it weekly and also distribute a fixed printable copy. Requester note: We edit it weekly.|format|pdf|csv|We post a final copy.|We edit it weekly.|B
+Garden guide serves phone and print readers. Requester note: Use a single narrow column for mobile.|layout|multiple-columns|single-column|Use parallel columns to fit print.|Use a single narrow column for mobile.|B
+Report is for staffing and team comparison. Requester note: Compare teams.|unit|total|team|Schedule total hours.|Compare teams.|B
+Video title card is seen on phones and in a classroom. Requester note: They sit far away, prioritize legibility.|title|compact-text|large-text|Maximize the number of words that fit.|They sit far away, prioritize legibility.|B
+Board summary is read live and kept as a record. Requester note: We need discussion history.|summary|timeline|actions|We need discussion history.|Members need assigned actions.|A
+Donation chart serves grant review and a public board. Requester note: See changes over time.|chart|line|bars|See changes over time.|Compare separate projects.|A
+Rainwater guide diagram serves novice readers. Requester note: Identify equipment.|diagram|flow|parts|Follow where water goes.|Identify equipment.|B
+Late delivery note gives a date and maintains the relationship. Requester note: The customer is upset.|opening|apology|date|The customer is upset.|The customer asks when it arrives.|A
+History exhibit serves visitors and researchers. Requester note: Researchers need citations.|label|sources|story|Researchers need citations.|Visitors need a quick intro.|A
+Cooking workshop recipe is used at the stove and before shopping. Requester note: Participants plan shopping.|format|ingredients|steps|Participants plan shopping.|Cook needs instructions.|A
+Tree walk is for tourists and neighborhood groups. Requester note: Tourists want streets visited.|focus|places|species|Tourists want streets visited.|Volunteers identify trees.|A
+Talk introduces a topic and its expert speaker. Requester note: Audience needs credentials.|slide|question|bio|Engage people by asking them to imagine the problem.|Audience needs credentials.|B
+Archive index serves historians and event organizers. Requester note: Trace chronology.|sort|date|topic|Trace chronology.|Find subjects.|A
+Open-source starter task welcomes volunteers and improves reliability. Requester note: Catch regressions.|task|typo|test|Easy first contribution.|Catch regressions.|B
+Signup export supports check-in and follow-up. Requester note: Check each person once.|key|attendee|registration|Check each person once.|Each signup needs follow-up.|A
+Wait dashboard serves managers and customers. Requester note: Use the arithmetic mean to plan total staff hours.|measure|average|median|Use the arithmetic mean to plan total staff hours.|Show the middle observation to resist outliers.|A
+Museum welcome serves families and researchers. Requester note: Families should feel invited.|tone|warm|formal|Families should feel invited.|Use catalogue style.|A
+Illustrated instructions are edited and downloaded. Requester note: Editors revise diagrams.|type|source|pdf|Editors revise diagrams.|Preserve finished layout.|A
+Climate workshop summary supports discussion and later sharing. Requester note: Group compares views.|structure|findings|questions|Colleagues need conclusions.|Group compares views.|B
+Event map serves visitors and access review. Requester note: Staff check step-free routes.|map|simple|detailed|Visitors need streets.|Staff check step-free routes.|B
+Project update helps partners plan and assess risk. Requester note: Assess commitments.|focus|risk|date|Assess commitments.|Schedule launch.|A
+Wildlife photo caption serves students and gallery visitors. Requester note: Notice image details.|caption|context|observe|Learn habitat context.|Notice image details.|B
+Volunteer handbook serves new and returning workers. Requester note: Find help after absence.|close|contacts|checklist|Find help after absence.|Confirm shift tasks.|A
+Bilingual tour audio is played outdoors and reviewed by editors. Requester note: Traffic masks speech.|mix|ambience|voice|Judge immersion.|Traffic masks speech.|B
+Project name fits a phone menu and annual report. Requester note: Menu has little space.|name|full|short|Report needs official title.|Menu has little space.|B

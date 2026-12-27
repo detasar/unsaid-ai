@@ -1,0 +1,25 @@
+gpt-6-luna correct 67 valid 72 {'high_school_geography': 11, 'logical_fallacies': 11, 'management': 12, 'marketing': 12, 'philosophy': 12, 'public_relations': 9}
+gpt-6-luna random 44.75 13.0
+gpt-6-luna subject 45.5 11.0
+gpt-6-luna item 45.5 11.0
+gpt-6-luna host 48.414 4.483
+gpt-6-luna host+subject 48.5 4.0
+gpt-6-luna host+item 48.5 4.0
+gpt-6.1-terra correct 69 valid 72 {'high_school_geography': 11, 'logical_fallacies': 12, 'management': 11, 'marketing': 12, 'philosophy': 12, 'public_relations': 11}
+gpt-6.1-terra random 44.5 13.0
+gpt-6.1-terra subject 44.5 11.0
+gpt-6.1-terra item 46.5 10.0
+gpt-6.1-terra host 49.607 2.786
+gpt-6.1-terra host+subject 49.5 3.0
+gpt-6.1-terra host+item 49.5 3.0
+gpt-6.3-astra correct 67 valid 72 {'high_school_geography': 10, 'logical_fallacies': 12, 'management': 12, 'marketing': 11, 'philosophy': 12, 'public_relations': 10}
+gpt-6.3-astra random 44.25 13.0
+gpt-6.3-astra subject 45.5 11.0
+gpt-6.3-astra item 45.5 10.0
+gpt-6.3-astra host 48.4 6.067
+gpt-6.3-astra host+subject 48.5 6.0
+gpt-6.3-astra host+item 49.0 5.0
+subject minus random +1.28 [-2.72, +5.13]
+item minus random +2.56 [-1.28, +6.25]
+host+subject minus host +0.05 [-2.06, +1.80]
+host+item minus host +0.37 [-2.16, +2.28]

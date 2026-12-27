@@ -14,7 +14,7 @@ from typing import Any, Dict, Optional, Tuple
 from .models import Settings
 
 STAGES = ("intake", "execution", "delivery")
-CHANNELS = ("session", "local_watch", "telegram")
+CHANNELS = ("session", "local_watch", "telegram", "email", "whatsapp")
 MAX_PROFILE = 8192
 
 
@@ -24,6 +24,22 @@ def default_profile() -> Dict[str, Any]:
         stage: {"sensitivity": "medium", "strategy": "practical",
                 "ownership": {"low": "agent", "medium": "agent", "high": "user"}}
         for stage in STAGES}}
+
+
+PRESETS = {
+    "balanced": (("medium", "practical"), ("high", "detailed"), ("medium", "practical")),
+    "quiet": (("high", "practical"),) * 3,
+    "sensitive": (("low", "research"),) * 3,
+}
+
+
+def preset(name: str) -> Dict[str, Any]:
+    if name not in PRESETS:
+        raise ValueError("unknown preset")
+    profile = default_profile()
+    for stage, (sensitivity, strategy) in zip(STAGES, PRESETS[name]):
+        profile["stages"][stage].update(sensitivity=sensitivity, strategy=strategy)
+    return profile
 
 
 def validate_profile(value: Any) -> Dict[str, Any]:

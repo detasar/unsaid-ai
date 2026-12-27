@@ -23,7 +23,17 @@ def frozen():
     for name in ("LOCK", "TRANSFER", "FIRST", "FACTORIAL", "CONDITION"):
         for line in (ROOT / (name + ".sha256")).read_text().splitlines():
             digest, path = line.split()
-            assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == digest, path
+            # Study 20 was run against v0.7.0. Its plug-in sources must stay
+            # immutable when the live package advances. Resolve only the old
+            # plug-in paths to committed release copies, never arbitrary paths.
+            if path.startswith("../../plugin/"):
+                suffix = Path(path).parts[3:]
+                if not suffix or any(part in (".", "..") for part in suffix):
+                    raise ValueError("unsafe frozen plug-in reference")
+                source = ROOT / "frozen" / "plugin" / Path(*suffix)
+            else:
+                source = ROOT / path
+            assert hashlib.sha256(source.read_bytes()).hexdigest() == digest, path
 
 
 def sessions():

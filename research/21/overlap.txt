@@ -1,0 +1,5 @@
+actions | ordered triples | all pairs intersect | common action | false assurances
+2 | 27 | 15 | 15 | 0
+3 | 343 | 175 | 169 | 6
+4 | 3375 | 1827 | 1695 | 132
+5 | 29791 | 17791 | 15961 | 1830

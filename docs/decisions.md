@@ -49,7 +49,9 @@ The defaults are **medium** and **practical** for all stages. User ownership def
 - **Sensitivity** is the lowest impact that warrants a preference question. Low includes minor edits. Medium includes changed meaning or significant rework. High covers unusable outcomes or costly reversals.
 - **Ownership** lets the user reserve decisions by impact, even below the threshold. Agent ownership still respects the threshold. Neither setting can waive a permission or guess an indispensable fact.
 - **Strategy** determines where to look. Practical checks the conversation and a specifically identified local fact. Detailed also considers relevant authorized local material. Research can check authorized external facts. Online popularity cannot decide an individual's taste.
-- **Channel** defaults to this session. The local watcher and Telegram choices are hints for a separately verified host relay. The package has no sender. It never sends questions to third parties.
+- **Channel** defaults to this session. The local watcher, Telegram, email and WhatsApp choices are hints. Only an authorized host can provide [delivery](relay.md). The default router has no sender.
+
+Terminal presets are optional. **Balanced** uses the three example rows above, **quiet** uses high and practical throughout, and **sensitive** uses low and research. Each preset uses this session. Choose `later` to leave settings untouched. A human who has chosen balanced can initialize a missing profile with `python3 -I -B plugin/run.py preferences first-use balanced --confirm`. This never replaces a profile. Only use it after the user selects that preset. [Study 21](../research/21/) found insufficient evidence for overriding a person's choices with benchmark scores.
 
 A complete profile can also be imported with `preferences set --file profile.json --confirm` after human review. Supply the inner `profile` object returned by `preferences show`, including all three stages. Files are limited to 8 KiB. Keep them outside the repository. A concurrent change cancels a conflicting save. A profile read never writes a file.
 

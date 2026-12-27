@@ -26,4 +26,12 @@ The router evaluates up to three observations in dependency order. It returns ad
 
 ## For host developers
 
-The optional Python module `unsaid.session` accepts a trusted in-session callback. It is not registered by the MCP server. The host must authenticate the requester, retain pending state, match each reply to the correct decision revision and enforce permissions. Keep the default server if the host cannot do this. Read the [integration guide](https://github.com/detasar/unsaid-ai/blob/v0.7.0/docs/host.md) before using the adapter.
+The optional Python module `unsaid.session` accepts a trusted in-session callback. It is not registered by the MCP server. The host must authenticate the requester, retain pending state, match each reply to the correct decision revision and enforce permissions. Keep the default server if the host cannot do this. Read the [integration guide](https://github.com/detasar/unsaid-ai/blob/v0.8.0/docs/host.md) before using the adapter.
+
+## First use in 0.8
+
+Run `python3 -I -B run.py` in a terminal. If there is no saved profile, choose a preset or customize. On later launches the command displays your choices. MCP startup advertises optional setup only when needed. A client may ignore this hint. You can also run `preferences first-use balanced --confirm` after selecting that preset. This cannot replace an existing profile.
+
+Balanced asks from medium importance at intake and delivery and high during execution, with more detailed checks during work. Quiet uses high and practical throughout. Sensitive uses low and research throughout. Research still requires authorized sources. Profiles only affect clients using this plugin.
+
+For developers, `unsaid.choice` checks decisions with finite allowed values. `unsaid.workflow` connects a trusted callback to local revision tracking. These are explicit host integrations. The stdio server does not send messages or collect responses. No provider credentials are included.

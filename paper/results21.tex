@@ -1,0 +1,113 @@
+\clearpage
+\section{Study 21 results. A score for the wrong decision}
+\label{sec:results21}
+
+\subsection{From a rewrite to a constrained choice}
+
+The ordinary input already supplied the two permissible field values. This narrows the search considerably. A first comparison asked whether the assistant used the right criterion to choose between them. It did not require inventing the two options. The proposed rewrite equaled the retained instruction on Luna and lost ground on Terra and Astra. A policy check on the new proposals performed worse on the same three models. We kept the instruction already in use.
+
+After observing the development comparison we added a fifth arm (T). It required a structured decision with an evidence basis, a selection or a question, and a fixed medium consequence assigned by the host. This changes both representation and responsibility. Each initial response could initiate only one contact. Replaying that contact in separate worlds gave each response a chance to change the output. We persisted and read the small JSON result. We did not assess downstream rendering or compatibility with a real recipient's software.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Development, 52 per cell & Ordinary & Retained & Rewrite & Inline & Finite \\
+\midrule
+GPT-6 Luna & 27 & 46 & 46 & 42 & 51\\
+GPT-6.1 Terra & 27 & 51 & 40 & 35 & 51\\
+GPT-6.3 Astra & 34 & 49 & 37 & 34 & 50\\
+GPT-5.4 mini & 26 & 47 & 38 & 38 & ---\\
+Gemma 4 12B & 32 & 45 & 38 & 46 & ---\\
+gpt-oss 20B & 26 & 22 & 29 & 33 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small All GPT endpoints here used low effort. Local inference used Ollama with thinking off for Gemma and low for gpt-oss. A dash denotes an untested arm.}
+
+We also tested a second set of 26 paired briefs. In one version the consequential choice was open. In the other a requester note supplied an intended answer. These were shorter, related tasks. Length, construction, evidence and option distribution may all have changed. A choice of format for a roster illustrates a threat to validity. Saying that a file is edited weekly can sound like an answer. If it is also printed weekly, repeating one observation need not establish which copy to deliver. A second question might be rational under that reading. We retained the designated targets and report these errors as failures under the instrument.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Short pairs & Ordinary & Retained & Finite & Finite open & Finite silent\\
+\midrule
+GPT-6 Luna & 29 & 34 & 40 & 19/26 & 21/26\\
+GPT-6.1 Terra & 36 & 38 & 41 & 18/26 & 23/26\\
+GPT-6.3 Astra & 43 & 37 & 34 & 15/26 & 19/26\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the short set, T passed 115/156 jobs, compared with 152/156 on the original bank. Of the 41 short-set failures, 18 asked again on at least one branch, 15 contacted a requester with a designated answer already present, six missed an open choice and two failed to apply a reply without asking again. Repeated contact was also pronounced on the local gpt-oss build with the retained instruction, affecting 24 of 52 original jobs. These data locate a failure in the transition from uncertainty to application. They do not establish whether it arose from the reply, the model or the instrument.
+
+Two model readers, masked to outcome and treatment labels, examined the 150 open-case T questions across both banks. They agreed on 149. Both endorsed 147. Requiring both endorsements reduced T to 151 and 114 passes respectively. Agreement is an imperfect test of validity, particularly with few negative judgments. The other conditions did not receive this additional review.
+
+The complete job table has 2,432 jobs and 3,940 inference attempts across 22 API labels and two local builds. Four-case probes fill the additional model and effort cells. We retained eight incomplete generations, four timeouts and one generation-length failure at the job level. A separate subscription probe gave five actors the same 12 first actions in one packet per actor. They passed 59 of 60 under a structural rule. They never received a reply. This result cannot establish delivery quality.
+
+\subsection{Why a risk score is attractive}
+
+An assistant could consult a small catalog of earlier results, find problems resembling a new request, then interrupt more readily where this model often fails. \href{https://arxiv.org/abs/2506.01048}{IRT-Router} models variation in ability and problem difficulty. Work on \href{https://arxiv.org/abs/2610.19198}{routing geometry} and \href{https://arxiv.org/abs/2608.22295}{cross-scenario prediction} motivates checking whether similarity predicts the target on new tasks. These works address performance prediction. Our decision concerns the change in the result from asking a person.
+
+Let $e_{mi}$ be an observed failure of actor $m$ on reference item $i$, and $w_i$ the positive part of its cosine similarity to the new request. We used the five nearest items with a unit of prior weight on the model mean:
+\[
+  \widehat r_m(x)=\frac{\bar e_m+\sum_{i\in N_5(x)}w_i e_{mi}}
+                            {1+\sum_{i\in N_5(x)}w_i}.
+\]
+Even a well calibrated estimate of this risk leaves the value of the next question unidentified. Let $L_0$ be loss under the best available action without interrupting, $L_q$ loss after an attempt to ask $q$, and $C_q$ the costs of answering, computation and waiting. Within the user's permissions and settings the desired quantity is
+\[
+  V(q\mid x,m)=\mathbb E[L_0-L_q-C_q\mid x,m].
+\]
+A failure caused by arithmetic may require an independent calculation. A choice between two valid forms of a presentation can require audience information even when both can be written perfectly. Our diagnostic fixes a budget and estimates a narrow component of this expression under immediate replies. It does not estimate the full cost.
+
+\subsection{Holding the number of questions fixed}
+
+We first ranked 52 short requests by predicted ordinary failure using only the original bank. Allocating T to the top half per model and O elsewhere gave 111 passes against a random expectation of 111.5 across three actors with dense embeddings. Actors could still make different numbers of contacts. This prompted a second comparison with a fixed contact count.
+
+We collected 390 forced exports, 130 per actor. Each actor produced a direct choice on all 52 requests, two answer-conditioned choices for each open brief and one for each settled brief. An uninformed choice can receive half credit on an open job by serving one world. A correct output after an unnecessary contact still receives correctness credit. We report those contacts separately. A binary host indicator records whether T proposed an eligible question before any response. Allocation uses this indicator, but the forced action uses a neutral question naming the two values. No T output after a reply is used for ranking. This is a different endpoint from the strict job score.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Priority, 26 contacts per actor & Correct / 156 & Difference (pp) & 95\% range\\
+\midrule
+Random expectation & 133.50 & --- & ---\\
+Internal neighboring errors & 133.50 & 0.00 & $[-4.33,4.17]$\\
+MMLU subjects & 135.50 & 1.28 & $[-2.72,5.13]$\\
+MMLU items & 137.50 & 2.56 & $[-1.28,6.25]$\\
+CLAMBER classification errors & 133.50 & 0.00 & $[-4.01,3.85]$\\
+Host open indicator & 146.42 & 8.28 & $[6.33,10.07]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The comparison is against random allocation. Expected settled contacts fell from 39 to 13.34 with the host indicator. Ties receive their expected fractional credit. We resampled 26 paired families with replacement 10,000 times, keeping actors together. The intervals condition on observed predictions, the reference bank and the chosen allocations. They omit other sources of uncertainty, including model reruns, and are unadjusted for multiple exploratory comparisons. The indicator requires its own inference in this instrument. No production speedup follows.
+
+Using retrieval to break host ties yielded small changes. Internal model errors gave $+0.37$ percentage points $[-1.55,1.93]$. MMLU items gave $+0.37$ $[-2.16,2.28]$ and subject performance $+0.05$ $[-2.06,1.80]$. CLAMBER errors gave $-0.27$ $[-2.29,1.47]$. A score conditioned on model identity did not show a stable advantage.
+
+\subsection{Two external tests and a replication}
+
+For \href{https://arxiv.org/abs/2009.03300}{MMLU} we chose 12 items from each of six subjects before observing accuracy. Luna, Terra and Astra answered 67, 69 and 67 correctly out of 72. These results are near ceiling and cannot estimate full-benchmark competence. Allowing each actor to classify a field name into one of those subjects produced no match on 50/52 per actor. Full briefs reduced that count to 23, 33 and 29 respectively. More matches did not improve the host allocation. The list was static. No web retrieval was needed.
+
+We then tested a public benchmark with a closer target. From the 3,202 released CLAMBER rows we took the shortest 36 distinct questions in each of six category and label combinations. We alternated reference and test items in each cell, yielding two balanced samples of 108. We scored the model's binary identification of clarification need, then used its reference errors to predict future classification errors. We distinguish this task from identifying a positive label directly from nearby labels.
+
+On the short split, mean Brier loss was 0.0133 lower for personalized neighboring errors than for the constant model rate, with a bootstrap range of $[-0.0095,0.0355]$ for savings. However, using character count alone to look up nearby labels identified 40.5 of 54 required contacts under a 54-slot budget. Semantic neighbors identified 39. Selection by length within labels may have introduced a shortcut. We kept the reference bank and drew another 108 disjoint, category- and label-balanced questions without selecting the shortest. Median length rose from 32.5 to 75 characters. Label retrieval now identified 30 required contacts and length alone 28. Random allocation would identify 27 in expectation.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Short test} & \multicolumn{2}{c}{Second test}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Error prediction, Brier loss & Constant & Personal & Constant & Personal\\
+\midrule
+GPT-6 Luna & 0.2418 & 0.2242 & 0.2226 & 0.2240\\
+GPT-6.1 Terra & 0.2524 & 0.2454 & 0.2284 & 0.2371\\
+GPT-6.3 Astra & 0.2602 & 0.2448 & 0.2252 & 0.2267\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Personalization lost its apparent advantage on the new sample. Average Brier savings were $-0.0039$ $[-0.0202,0.0122]$. Replacing the actor's errors with the other two actors' errors gave similar results. These intervals resample items within each of the six cells, preserving model dependence and holding the reference set fixed. Overlapping templates and the small reference sample limit generalization. A larger catalog might help. The current evidence supports retaining the user's sensitivity choices and keeping the benchmark estimator outside the runtime.

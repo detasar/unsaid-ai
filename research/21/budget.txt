@@ -1,0 +1,40 @@
+Each allocation uses 26 simulated questions. Fractional ties are expectations.
+model | priority | expected correct out of 52 | settled contacts
+gpt-6-luna | random | 44.75 | 13.00
+gpt-6-luna | sparse | 44.00 | 15.00
+gpt-6-luna | short | 44.50 | 13.00
+gpt-6-luna | dense | 44.50 | 13.00
+gpt-6-luna | gain | 44.50 | 13.00
+gpt-6-luna | pooled | 45.00 | 12.00
+gpt-6-luna | swapped | 44.50 | 13.00
+gpt-6-luna | host | 48.41 | 4.48
+gpt-6-luna | hybrid | 49.00 | 4.00
+gpt-6-luna | hybrid-gain | 49.00 | 4.00
+gpt-6.1-terra | random | 44.50 | 13.00
+gpt-6.1-terra | sparse | 45.00 | 14.00
+gpt-6.1-terra | short | 44.50 | 13.00
+gpt-6.1-terra | dense | 44.00 | 13.00
+gpt-6.1-terra | gain | 44.00 | 13.00
+gpt-6.1-terra | pooled | 44.50 | 12.00
+gpt-6.1-terra | swapped | 45.00 | 11.00
+gpt-6.1-terra | host | 49.61 | 2.79
+gpt-6.1-terra | hybrid | 49.50 | 3.00
+gpt-6.1-terra | hybrid-gain | 49.50 | 3.00
+gpt-6.3-astra | random | 44.25 | 13.00
+gpt-6.3-astra | sparse | 42.50 | 17.00
+gpt-6.3-astra | short | 44.50 | 13.00
+gpt-6.3-astra | dense | 45.00 | 11.00
+gpt-6.3-astra | gain | 44.00 | 12.00
+gpt-6.3-astra | pooled | 44.50 | 12.00
+gpt-6.3-astra | swapped | 45.00 | 13.00
+gpt-6.3-astra | host | 48.40 | 6.07
+gpt-6.3-astra | hybrid | 48.50 | 4.00
+gpt-6.3-astra | hybrid-gain | 48.00 | 5.00
+Fixed-allocation cluster bootstrap. Mean difference in percentage points.
+dense minus random: -0.00 [-4.33, +4.17]
+dense minus pooled: -0.32 [-3.85, +2.88]
+dense minus swapped: -0.64 [-1.92, +0.00]
+gain minus random: -0.64 [-4.33, +3.04]
+host minus random: +8.28 [+6.33, +10.07]
+hybrid minus host: +0.37 [-1.55, +1.93]
+hybrid-gain minus host: +0.05 [-2.33, +1.89]

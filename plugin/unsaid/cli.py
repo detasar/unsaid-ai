@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 from .models import IMPACTS, OWNERS, SENSITIVITIES, STRATEGIES
-from .preferences import (STAGES, CHANNELS, ProfileStore, default_profile,
+from .preferences import (STAGES, CHANNELS, PRESETS, preset, ProfileStore, default_profile,
                           inspect_profile, read_profile_fd, validate_profile)
 
 
@@ -27,17 +27,21 @@ def _preferences(args: argparse.Namespace) -> int:
         print(json.dumps(inspect_profile(args.inbox), sort_keys=True))
         return 0
     interactive = sys.stdin.isatty() and sys.stderr.isatty()
-    if operation != "set" and not interactive:
+    if operation not in ("set", "first-use") and not interactive:
         raise ValueError("setup/edit require a human terminal. Use set --file PATH --confirm")
     with ProfileStore(args.inbox, create=True) as store:
         original = store.read()
-        if operation == "setup" and original is not None:
+        if operation in ("setup", "first-use") and original is not None:
             print("Preferences already exist. Use preferences edit to change them.", file=sys.stderr)
             return 0
         if operation == "edit" and original is None:
             raise ValueError("no saved profile. Use preferences setup")
         value = validate_profile(original) if original is not None else default_profile()
-        if operation == "set":
+        if operation == "first-use":
+            if not args.confirm:
+                raise ValueError("a personal selection is required")
+            value = preset(args.preset)
+        elif operation == "set":
             source = Path(args.file).expanduser()
             with ProfileStore(source) as source_store:
                 if source_store.fd is None:
@@ -52,11 +56,16 @@ def _preferences(args: argparse.Namespace) -> int:
             print("Low includes minor gaps. Medium covers meaningful decisions and high covers critical ones. "
                   "Practical checks the brief and named factual sources. Detailed adds local context. Research adds authorized external sources. Other channels need a host relay. "
                   "Ownership controls delegated choices, never permission for irreversible action.", file=sys.stderr)
-            mode = _choose("Human preferences", ("defaults", "customize", "later"),
+            print("Balanced: medium/practical at intake and delivery, high/detailed during work. "
+                  "Quiet: high/practical throughout. Sensitive: low/research throughout. "
+                  "Presets use the session. Customize for other choices.", file=sys.stderr)
+            mode = _choose("Human preferences", ("defaults", *PRESETS, "customize", "later"),
                            "customize" if operation == "edit" else "defaults")
             if mode == "later":
                 return 0
-            if mode == "defaults":
+            if mode in PRESETS:
+                value = preset(mode)
+            elif mode == "defaults":
                 value = default_profile()
             else:
                 for stage in STAGES:
@@ -71,7 +80,7 @@ def _preferences(args: argparse.Namespace) -> int:
                                                               fields["ownership"][impact])
                 value["channel"] = _choose("Preferred channel", CHANNELS, value["channel"])
         print(json.dumps(value, sort_keys=True), file=sys.stderr)
-        confirmed = operation == "set" and args.confirm
+        confirmed = operation in ("set", "first-use") and args.confirm
         if not confirmed:
             if not interactive:
                 raise ValueError("saving requires explicit --confirm from the human")
@@ -87,17 +96,25 @@ def main():
     parser = argparse.ArgumentParser(prog="unsaid")
     parser.add_argument("--inbox", type=Path, default=Path.home() / ".config" / "unsaid" / "inbox",
                         help="Settings live beside this file. The router never opens the inbox.")
-    sub = parser.add_subparsers(dest="cmd", required=True)
+    from . import __version__
+    parser.add_argument("--version", action="version", version=__version__)
+    sub = parser.add_subparsers(dest="cmd")
     sub.add_parser("instructions", help="Print the policy with the optional router call shape")
     sub.add_parser("mcp", help="Start the local read-only stdio server")
     options = sub.add_parser("preferences").add_subparsers(dest="preferences_op", required=True)
     for name in ("show", "setup", "edit"):
         options.add_parser(name)
+    first = options.add_parser("first-use", help="Save a chosen preset only if no profile exists")
+    first.add_argument("preset", choices=tuple(PRESETS))
+    first.add_argument("--confirm", action="store_true", required=True)
     put = options.add_parser("set")
     put.add_argument("--file", required=True)
     put.add_argument("--confirm", action="store_true")
     args = parser.parse_args()
     try:
+        if args.cmd is None:
+            args.preferences_op = "show" if inspect_profile(args.inbox)["available"] else "setup"
+            return _preferences(args)
         if args.cmd == "instructions":
             from .route import signature
             skill = Path(__file__).resolve().parents[1] / "skills" / "unsaid" / "SKILL.md"

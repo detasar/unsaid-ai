@@ -17,7 +17,7 @@ The optional [host callback](host.md) is a Python integration for host developer
 To try the plugin from a pinned checkout, run the following from a directory where you keep projects.
 
 ```sh
-git clone --depth 1 --branch v0.7.0 https://github.com/detasar/unsaid-ai.git
+git clone --depth 1 --branch v0.8.0 https://github.com/detasar/unsaid-ai.git
 cd unsaid-ai
 codex plugin marketplace add "$PWD"
 codex plugin add unsaid@unsaid-lab
@@ -25,7 +25,7 @@ codex plugin add unsaid@unsaid-lab
 
 Keep that checkout in place. Start a fresh session in your target project. Ask the host to list the Unsaid tool and run the smoke test below. A copied skill alone does not establish that the tool is available. See the [OpenAI plugin format](https://developers.openai.com/plugins/build/plugins).
 
-For a skill alone, unpack [unsaid-skill.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/unsaid-skill.zip) into the project's `.agents/skills/` directory. The resulting path is `.agents/skills/unsaid/SKILL.md`. Invoke `$unsaid` in a new session. Discovery and automatic activation vary by host.
+For a skill alone, unpack [unsaid-skill.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/unsaid-skill.zip) into the project's `.agents/skills/` directory. The resulting path is `.agents/skills/unsaid/SKILL.md`. Invoke `$unsaid` in a new session. Discovery and automatic activation vary by host.
 
 ## Claude Code
 
@@ -48,7 +48,7 @@ If your host supports local stdio MCP, register a server named `unsaid`, executa
 | --- | --- | --- |
 | Antigravity or another skill host | Load the skill body into a project rule, or point the host to the extracted skill | The Gemini and Claude transfer trials used text only |
 | Grok or a chat interface | Paste the skill body as an instruction, when supported | No native integration tested |
-| Ollama | Give the skill body to the client as a system instruction. A separate client must execute tools and handle replies | No local model benchmark in this release |
+| Ollama | Give the skill body to the client as a system instruction. A separate client must execute tools and handle replies | Two local builds completed synthetic text trials in [Study 21](../research/21/). No native client integration is implied |
 | ChatGPT | Use the instruction text in a conversation or project where supported | No hosted service, remote connector or directory listing is included |
 
 ## One minute smoke test
@@ -61,6 +61,6 @@ With a plugin, also check for a successful `unsaid_route` call on an open decisi
 
 ## Preferences and removal
 
-Run `python3 -I -B plugin/run.py preferences setup` interactively from the checkout. Then use `preferences show` or `preferences edit`. Setup never overwrites a profile. The [decision guide](decisions.md) explains what each setting controls.
+Run `python3 -I -B plugin/run.py` interactively from the checkout. Choose a preset, customize the stages, or defer setup. Later launches show the saved profile. MCP clients may display the server’s first-use hint. Automatic display depends on the host. The server cannot save a profile. Then use `preferences show` or `preferences edit`. Setup never overwrites a profile. The [decision guide](decisions.md) explains what each setting controls.
 
 For a plugin, disable or remove `unsaid@unsaid-lab` in the host's plugin manager. Remove the marketplace if you added it solely for this plugin. For a standalone skill, remove only the skill folder you installed. Restart the session. Settings remain separate at `~/.config/unsaid/inbox.preferences.json`. Keep them for reuse or remove that file after confirming it belongs to your installation.

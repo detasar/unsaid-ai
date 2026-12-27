@@ -44,26 +44,25 @@ pdfsubject={A research retrospective and controlled interface study of LLM assis
 \fancyhf{}
 \fancyhead[L]{\sffamily\footnotesize\color{sea}\textbf{UNSAID}\enspace / \enspace RESEARCH}
 \fancyhead[R]{\sffamily\footnotesize\color{faint}WHEN IS A CLARIFYING QUESTION WORTH ASKING?}
-\fancyfoot[L]{\sffamily\footnotesize\color{faint}Working paper\enspace / \enspace Studies through 20\enspace / \enspace December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{faint}Working paper\enspace / \enspace Studies through 21\enspace / \enspace December 2026}
 \fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newcommand{\entry}[1]{\textsf{\footnotesize\bfseries\color{sea}#1}}
 \newcommand{\metric}[3]{\par\noindent\makebox[.37\linewidth][l]{#1}\textcolor{sea}{\rule{#2\linewidth}{6.5pt}}\hspace{.75em}\textbf{#3}\par}
 \begin{document}
 \thispagestyle{empty}
-{\sffamily\bfseries\small\color{sea} UNSAID RESEARCH \hfill WORKING PAPER \quad 20}
+{\sffamily\bfseries\small\color{sea} UNSAID RESEARCH \hfill WORKING PAPER \quad 21}
 \par\smallskip\textcolor{sea}{\rule{\linewidth}{1.1pt}}
 \par\vspace{12pt}
 {\fontsize{31}{33}\selectfont\color{ink}\bfseries When Is a Clarifying Question\\Worth Asking?\par}
 \vspace{6pt}
 {\large\itshape Missing intent, interruption costs and the work AI assistants deliver\par}
 \vspace{9pt}
-{\sffamily\small Unsaid Research\hfill 27 December 2026\par}
+{\sffamily\small Unsaid Research\hfill 28 December 2026\par}
 \vspace{10pt}
 \entry{ABSTRACT}
 
-A common failure of AI assistance is a correct answer to a plausible interpretation the requester never intended. We trace the development of Unsaid, a skill and optional local policy router, from a prototype through twenty stages of research. We reconstruct failed promotion decisions, a false-positive question rubric, a receiver that missed valid questions and reviews that damaged correct work. We then test whether a host can check a policy and deliver one eligible question without an intervening model turn. In 720 English and Turkish sessions we varied tool structure, instructions and reasoning effort. Across the 216 matched jobs per main path, the ordinary host produced 187 usable results, the released policy 208 and the combined interface 199. Combining the operations reduced tool attempts from 604 to 458 and median within-pair elapsed time by 1.38 seconds. It preserved fewer successful deliveries. In a separate 72-session experiment, restoring an explicit condition on asking increased correct silent deliveries from 5/18 to 17/18. We retained the released default. The tasks used scripted requesters. They do not establish human acceptance.
-
+An assistant can produce a correct answer for the wrong use. We trace the development of Unsaid, an instruction and optional policy router, through 21 research stages. In Study 20, across 216 matched jobs per path, an ordinary host passed 187, the released policy 208 and a combined interface 199. Fewer calls came with fewer successes. In Study 21, imposing a finite decision structure produced 152 passes in 156 development jobs and 115 in 156 shorter transfer jobs. On those shorter tasks the released instruction helped two models and hurt a third relative to ordinary instructions. At a fixed simulated question budget, prioritizing open decisions over random contact improved expected field correctness by 8.28 percentage points. Benchmark similarity did not reliably improve that allocation. Synthetic requesters, small task families and repeated exploratory analyses limit inference. We retain the existing default. Human acceptance remains unmeasured.\par
 \vspace{6pt}
 \entry{KEYWORDS}\enspace clarification, human--AI interaction, decision theory, tool use, evaluation
 \par\vspace{5pt}
@@ -95,7 +94,7 @@ A local fact should be checked in authorized material before asking. An unresolv
 
 \subsection{The evidence in this paper}
 
-This is a retrospective research account followed by a prospective engineering experiment and exploratory probes. We reconstructed the earlier sequence from versioned technical reports, plans, tables and correction notes, including archived experiments that did not ship. We use the numbering of the original series, which began with release lines and continued as numbered studies. The released 0.6.0 package in Study 19 is distinct from an earlier experimental rewrite referred to as 0.6. The count of studies is an index of a research program. It does not represent twenty independent trials.
+This is a retrospective research account followed by controlled engineering experiments and exploratory probes. We reconstructed the earlier sequence from versioned technical reports, plans, tables and correction notes, including archived experiments that did not ship. We use the numbering of the original series, which began with release lines and continued as numbered studies. The released 0.6.0 package in Study 19 is distinct from an earlier experimental rewrite referred to as 0.6. The count of studies is an index of a research program. It does not represent 21 independent trials.
 
 We retain local study denominators. Reusing one brief with two scripted owners, several models and several scoring rules does not create a corresponding number of independent people. We use \emph{owner} for the simulated requester, \emph{actor} for the assistant model and \emph{usable} for passing a particular artifact and interaction rule. We did not recruit human participants. Historical aggregates are transcriptions checked against records, not wholesale reruns. Only the current synthetic instruments and explicitly released earlier materials can be recounted publicly. Private records and raw conversations are excluded.
 
@@ -653,6 +652,10 @@ We compared the combined adapter with the original deterministic router on 11,66
 The same observations produced the same policy payload. There were 1,233 callback dispatches and 10,431 silent outcomes. Repeating the operation within a decision revision produced no extra dispatches. Unit tests also cover concurrent callers, missing or malformed responses, permission gates and an unmodified read-only server surface. This validates a limited implementation property. It cannot establish whether models will submit the right observations or whether a real host will reconcile replies after a restart.
 
 
+\input{chapter21}
+\input{results21}
+\input{measurement}
+
 \section{Discussion}
 
 \subsection{A different target for the product}
@@ -715,7 +718,7 @@ One detail changes the next research question. In the 108 settled jobs the relea
 
 The release contains the skill, project instructions, local router, study protocol, new synthetic tasks, decision-level indicators and offline checks. The public record does not include raw conversations, credentials, host traces, personal profiles or participant-level data. The prior archive is summarized at aggregate level. Historical studies use model-generated responses, public assessments and technical checks. No identifiable private conversations were used as publishable examples.
 
-This working paper and the accompanying software were developed with substantial AI assistance. Codex supported the implementation, archive synthesis, analysis and writing. Gemini 4 Neon provided design critiques, including the suggestion for a crossed schema evaluation. Separate model contexts classified masked questions. Provider models acted as experimental subjects in synthetic tasks. These roles do not confer authorship or constitute human peer review. Human authorship, verification, disclosure review and any submission remain future steps. This manuscript is an evolving research record and has not been submitted to arXiv.
+This working paper and the accompanying software were developed with substantial AI assistance. Codex supported the implementation, archive synthesis, analysis and writing. Gemini 4 Neon provided design critiques, including the suggestion for a crossed schema evaluation. For Study 21, Gemini 4 Carbon challenged the benchmark-transfer hypothesis and recommended comparisons under equal question budgets and model-identity controls. Separate model contexts classified masked questions. Provider models acted as experimental subjects in synthetic tasks. These roles do not confer authorship or constitute human peer review. Human authorship, verification, disclosure review and any submission remain future steps. This manuscript is an evolving research record and has not been submitted to arXiv.
 
 
 \clearpage\appendix
@@ -787,10 +790,11 @@ Pilot and 0.1 & Persona simulation, partial and completed literature tasks\\
 18 & First save, two review paths and prefix sensitivity\\
 19 & Review selection, channel study and certificate probe\\
 20 & Matched sessions, transfer, first action and schema ablation\\
+21 & Reply-sensitive exports, equal budgets and benchmark transfer\\
 \bottomrule
 \end{tabular*}
 \end{center}
-\entry{REPRODUCTION}\par\smallskip The public record is at \url{https://github.com/detasar/unsaid-ai}. The Study 20 folder contains the protocols, synthetic task generator, anonymized outcome indicators, two masked grades per unique question, a recount and a separate audit. Rerunning the offline checks verifies the published arithmetic. Reproducing the live sessions would require compatible model access and would not guarantee the same outputs.
+\entry{REPRODUCTION}\par\smallskip The public record is at \url{https://github.com/detasar/unsaid-ai}. The Study 20 folder contains the protocols, synthetic task generator, anonymized outcome indicators, two masked grades per unique question, a recount and a separate audit. Study 21 provides additional protocols, numerical decision records, masked grades for the finite-choice arm, retrieval weights and resampling code. Rerunning the offline checks verifies the published arithmetic. Reproducing the live sessions would require compatible model access and would not guarantee the same outputs.
 
 \clearpage
 \phantomsection\addcontentsline{toc}{section}{References}

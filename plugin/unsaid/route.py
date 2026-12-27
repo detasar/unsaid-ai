@@ -44,7 +44,7 @@ def signature() -> str:
     return ("When routing, call unsaid_route before dependent work. Use exactly {stage: " +
             "|".join(STAGES) + ", basis: " + "|".join(BASIS_SCHEMA["enum"]) +
             ", observations: [{" + ", ".join(fields) + "}]}. Use 0 to 3 items, [] only to check "
-            "settings or possible holds. Omit job. The host keeps pending decisions and handles replies.")
+            "settings on explicit request. Omit job. The host keeps pending decisions and handles replies.")
 
 
 def validate_observations(value: Any) -> List[Dict[str, str]]:

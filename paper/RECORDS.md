@@ -39,5 +39,12 @@ We reconstructed the early account from experiment plans, release decisions, sav
 | 18 | No same-turn repair of 15 initial failures | A file read was a poor proxy for recovery |
 | [19](../research/19/) | 185/192 before extra review, 186/192 after it | Reviewing everything repaired four errors and introduced three |
 | [20](../research/20/) | 720 planned sessions, 98 text packets and 380 first-action probes | The paper gives separate denominators for end-to-end work and single actions |
+| [21](../research/21/) | 52 original tasks, 26 matched pairs, 390 forced exports, two external benchmark samples | The apparent development improvement did not transfer uniformly. Using model-specific benchmark errors did not reliably improve the equal-budget decision |
 
 The first 18 stages are retrospective. The public [Study 19 recount](../research/19/recount.py) and [Study 20 recount](../research/20/recount.py) operate on released indicators. They cannot reconstruct a private historical archive, independently judge withheld text, or establish an effect in actual human use.
+
+## Additional archive review
+
+A separate early prototype matrix attempted 176 episodes in each version and recorded 166 technically complete per version after supplemental runs. Among 49 shared model and task pairs, reported adequacy with and without instructions moved from 43 to 45 in one replay and 38 to 47 in another. The comparator changed across runs. The same archive recorded 17 local conversational configurations. This inventory describes the prototype era. We do not pool it with current local runs, small package diagnostics or the 52-task study.
+
+Private, uncontrolled use records motivated checking whether a host invoked a tool and whether a human saw a question. They cannot establish exposure, a causal comparison or acceptance. We exclude those records from public tables. In [Study 21](../research/21/), numerical outcomes come only from public benchmark items and synthetic requests.

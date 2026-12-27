@@ -1,0 +1,53 @@
+\section{A second measurement of the same request}
+\label{sec:measurement}
+
+\subsection{Three disciplines and a testable prediction}
+
+A result in another field can suggest a control or a falsification test. It cannot establish that an AI intervention works. In a further exploratory comparison we selected three consequences of this distinction.
+
+\paragraph{Mathematics.}
+A user might accept several different outputs. Write $A_i$ for the feasible actions acceptable under plausible use $i$. A common deliverable requires a witness
+\[
+ a\in \bigcap_{i\in I} A_i
+\]
+for the nonempty set $I$ of supported uses. The logic connects to \href{https://proceedings.mlr.press/v33/javdani14.pdf}{decision region determination}. It does not require distinguishing two uses that accept the same work. Conversely, pairwise agreement need not guarantee a global solution. Three groups can meet on Monday or Tuesday, Tuesday or Wednesday, and Monday or Wednesday respectively. Any pair can meet. No day works for all three.
+
+We enumerated ordered triples of nonempty sets using the public script \texttt{overlap.py}. With three candidate actions, $7^3=343$ triples exist. Of these 175 had a nonempty intersection for every pair and 169 admitted a common action. The six remaining triples are the permutations of the three pairs above. With five actions, 1,830 of 17,791 pairwise-compatible triples out of 29,791 total lacked a common action. The count over a finite mathematical space does not estimate the frequency of these failures in practice. It identifies a limitation of an instruction that considers only two uses.
+
+This suggests a research direction. Ask what concrete action survives every supported use, then determine what evidence would make an incompatible use relevant. The sets still have to be proposed. An omitted use, an invented constraint or an inaccurate picture of the recipient can defeat a formally correct intersection. The user's choices may also evolve during the exchange.
+
+\paragraph{Physics and measurement.}
+The \href{https://jcgm.bipm.org/vim/en/2.31.html}{international vocabulary of metrology} explicitly includes covariance when combining correlated inputs. For two equal-variance errors with variance $\sigma^2$ and correlation $\rho$, the variance of the mean is $\sigma^2(1+\rho)/2$. At $\rho=1$ averaging does not reduce that variance. It also need not remove a shared bias. This identity does not describe the binary ranking rule used below. It motivates reporting shared errors instead of treating another call as an independent validator. The physics of sensing supplies a second caution. More observations can require scarce resources even when little new information is obtained. The cost of human interruption must be measured separately.
+
+\paragraph{Analytical chemistry.}
+\href{https://publications.iupac.org/pac/2002/pdf/7405x0835.pdf}{IUPAC guidance on validation} discusses how a measurement responds to interfering factors. The \href{https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-2_en.pdf}{ICH Q2(R2) guideline} includes comparisons with procedures based on different measurement principles when evaluating selectivity. Our target is a consequential preference still open in the brief. A plausible alternative in the abstract can interfere with its detection even after a particular person has supplied their preference. We therefore compared a second reading of the same instruction against a reading centered on whether a distinct answer is compatible with the evidence. A different prompt cannot be assumed to provide independent evidence.
+
+\subsection{A matched test of complementary readings}
+
+We reused the 26 pairs of short briefs, three actors, the initial T flags and the 390 forced exports. After fixing an additional protocol we collected 468 new first actions. Each actor saw each of 52 requests three more times, separately and in shuffled order, with the same model, effort, schema and output cap. The three variants repeated the original instruction, reversed the allowed values in the schema, or asked whether two recipients could make different choices without contradicting the stated intended use. None saw earlier judgments or hidden replies. The realized token counts and response times differed. All 468 produced valid decisions.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Signal alone & Open found & Settled asked & Pairs correct & Median call\\
+\midrule
+Original T & 72/78 & 15/78 & 58/78 & ---\\
+Repeat T & 73/78 & 14/78 & 59/78 & 1.47 s\\
+Reverse option order & 69/78 & 15/78 & 55/78 & 1.47 s\\
+Evidence contrast & 74/78 & 42/78 & 33/78 & 1.60 s\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A pair is correct only if it is open in the first version and closed after the requester note. The initial T times included downstream work, so we omit them here. The evidence contrast recovered four classifications that T missed but lost 29 that T had right. Repetition recovered five and lost three. The contrast may have emphasized imaginable differences between people over what the requesting person had already said. That explanation remains provisional. A wording change also changes the response distribution. Some requester notes are weak evidence.
+
+The primary analysis used the extra signal only to resolve ties in the original ranking. The 26-question budget per actor stayed fixed. The evidence probe scored 1.07 percentage points below repetition, with a conditional family-bootstrap range of $[-1.96,-0.43]$. It scored 0.12 points below the original signal alone $[-1.06,0.53]$. Repetition scored 0.96 points above the original $[0.77,1.15]$ at a cost of 156 extra requests and 42,750 combined input and output tokens. The gain was concentrated in Astra.
+
+The narrow range for repetition prompted a sensitivity check. The primary bootstrap held each job's allocation probabilities fixed even when resampling changed the number of high-priority jobs. We recalculated the cutoff inside each resample so every actor retained exactly 26 contacts. The estimated range for repetition relative to the original widened to $[-0.01,1.58]$. The contrast versus repetition yielded $[-1.69,-0.02]$. Neither calculation captures how new generations, tasks or people might change the result. We did not adopt an extra call.
+
+\subsection{What remains to be measured in people}
+
+Studies of \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC4573759/}{repair across languages}, \href{https://pubmed.ncbi.nlm.nih.gov/32551734/}{couple interventions} and \href{https://pubmed.ncbi.nlm.nih.gov/32539907/}{shared decisions} suggest separating perceived participation from subsequent behavior. A person's preference may form during an exchange. An example can also steer the answer. In a human study, counterbalance example order, permit rejection of both options and separate pre-existing intent from exploration. Vary timing at a safe task boundary. Record comprehension, correction persistence, delay, edits and erroneous work accepted unchanged. Neither the mathematical enumeration nor scripted replies provide those outcomes.
+
+The extended research notes give the \href{https://github.com/detasar/unsaid-ai/blob/v0.8.0/paper/MATHEMATICS.md}{mathematical assumptions}, \href{https://github.com/detasar/unsaid-ai/blob/v0.8.0/paper/PHYSICAL-SCIENCES.md}{physical and chemical measurement sources} and \href{https://github.com/detasar/unsaid-ai/blob/v0.8.0/paper/HUMAN-DECISIONS.md}{human and biological evidence}. These targeted searches overlap. They provide candidate mechanisms and methods for testing them. They do not constitute a systematic estimate of effectiveness.

@@ -4,7 +4,7 @@
 
 **Help an AI assistant notice the decision you left out.** Unsaid is a small, open-source skill and an optional local plugin. It asks the assistant to check what you already gave it, find the choice that would change the work and apply your answer to the actual deliverable.
 
-[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/20/RESULTS.md) · [Download v0.7.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.7.0)
+[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/21/RESULTS.md) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
 
 ## Try it
 
@@ -20,14 +20,14 @@ If the brief already says “room occupancy,” the assistant should give 120 an
 
 | You want | Use | What you get |
 | --- | --- | --- |
-| A quick trial | [Skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/unsaid-skill.zip) | One readable instruction, no runtime |
+| A quick trial | [Skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/unsaid-skill.zip) | One readable instruction, no runtime |
 | A rule for a project | [AGENTS.md block](integrations/AGENTS.md) | Paste the marked section into your existing file |
-| Persistent preferences | [Plugin ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/unsaid-plugin.zip) | Skill, local settings and a read-only MCP tool |
+| Persistent preferences | [Plugin ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/unsaid-plugin.zip) | Skill, local settings and a read-only MCP tool |
 
 ### Codex quick start
 
 ```sh
-git clone --depth 1 --branch v0.7.0 https://github.com/detasar/unsaid-ai.git
+git clone --depth 1 --branch v0.8.0 https://github.com/detasar/unsaid-ai.git
 cd unsaid-ai
 codex plugin marketplace add "$PWD"
 codex plugin add unsaid@unsaid-lab
@@ -35,11 +35,11 @@ codex plugin add unsaid@unsaid-lab
 
 Open a fresh session. Try the studio example twice, first with the purpose missing, then with it supplied. The plugin runs on macOS or Linux with Python 3.9+ and uses only the standard library.
 
-[Claude Code, other hosts and removal](docs/install.md) · [Inspect the skill](plugin/skills/unsaid/SKILL.md) · [Verify downloads](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/SHA256SUMS.txt)
+[Claude Code, other hosts and removal](docs/install.md) · [Inspect the skill](plugin/skills/unsaid/SKILL.md) · [Verify downloads](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/SHA256SUMS.txt)
 
 ## How much should it ask?
 
-Run `python3 -I -B plugin/run.py preferences setup` once if you want to change the defaults. You can choose a different setting at the start, during work and before delivery.
+Run `python3 -I -B plugin/run.py` in a terminal to choose a preset or customize the profile. On later runs it shows your saved choices. Use `preferences edit` to change them. You can choose a different setting at the start, during work and before delivery.
 
 | Sensitivity | Ask when a choice affects… |
 | --- | --- |
@@ -49,27 +49,33 @@ Run `python3 -I -B plugin/run.py preferences setup` once if you want to change t
 
 You can reserve decisions regardless of threshold. A missing permission still blocks the action. [See how facts, preferences and permissions differ](docs/decisions.md).
 
-## What we measured
+## What works, and where it breaks
 
-**Can the assistant save a step without losing the user's decision?** In the main three-model panel, each interface handled 72 jobs at medium effort. Half needed a question. The others already had an answer or had a result that worked either way.
+**A model can know the topic and still miss the decision.** We paired each of 26 short briefs with a version that already contained the answer. On open briefs the assistant had to ask and produce the right export for two different replies. On the others it had to deliver quietly.
 
-| Interface | Hidden | Both worlds | Silent controls | Tool calls | Median |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Ordinary host | 24/36 | 10/18 | 34/36 | 101 | 11.06 s |
-| Released skill + router | 35/36 | 17/18 | 32/36 | 208 | 15.25 s |
-| Combined host callback | 33/36 | 16/18 | 32/36 | 157 | 14.26 s |
+| 52 requests per model | Ordinary instructions | Released skill text | Experimental fixed choices |
+| --- | ---: | ---: | ---: |
+| GPT-6 Luna | 29 | 34 | 40 |
+| GPT-6.1 Terra | 36 | 38 | 41 |
+| GPT-6.3 Astra | 43 | 37 | 34 |
 
-The released policy passed **208/216** jobs, the combined callback **199/216** and the ordinary host **187/216**. Each total includes 72 jobs at medium effort and 144 at low or high effort across nine models. The latter panel repeats just two task families. Combining the tools cut attempts from 604 to 458 and reduced median paired time by 1.38 seconds. It also lost 13 successes and gained four. The callback stays opt-in.
+Each cell counts complete passes at low effort. These are synthetic, one-field tasks. The last approach improved two models and hurt the third. It stays opt-in. We found no reliable reason to change how often the assistant asks based on scores from similar benchmark questions.
 
-These are scripted English and Turkish tasks with immediate replies. They measure usable files and tool behavior. We have no human satisfaction data. An extra check can be justified, and skipping a required check can look fast.
+[Study 21 and the benchmark experiment](research/21/) · [All scores](research/21/RESULTS.md) · [Scientific review](paper/REVIEW.md) · [Why a second check can fail](research/21/README.md#5-is-a-second-reading-worth-the-cost)
 
-[Read Study 20](research/20/) · [Compare every model and effort](research/20/RESULTS.md) · [See the host adapter](docs/host.md)
+In [Study 20](research/20/) the skill with the router passed 208 of 216 scripted jobs, compared with 187 for the ordinary host. Combining a policy check and a question into one operation saved tool calls but lost nine net successes. Those tasks and scoring rules differ from Study 21. Neither study measures human satisfaction.
+
+## Build it into a host
+
+The assistant identifies a consequential gap. The router reads your stage settings. The host decides how to check evidence, deliver a question, keep unrelated work moving and verify the final result.
+
+[One-step callback](docs/host.md) · [Choices and delayed replies](docs/workflow.md) · [Channel requirements](docs/relay.md) · [Measure real use locally](docs/field.md)
 
 ## The research story
 
-A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](paper/) follows those failures from the first prototype through Study 20, including the experiments that never shipped.
+A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](paper/) follows those failures from the first prototype through Study 21, including the experiments that never shipped.
 
-[Download the paper](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/Unsaid-Through-Study-20.pdf) · [LaTeX source](paper/main.tex) · [Evidence index](paper/RECORDS.md) · [Study 19](research/19/) · [History](CHANGELOG.md)
+[Download the paper](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/Unsaid-Through-Study-21.pdf) · [LaTeX source](paper/main.tex) · [Evidence index](paper/RECORDS.md) · [Study 19](research/19/) · [History](CHANGELOG.md)
 
 ## What stays local
 
@@ -81,6 +87,8 @@ The router reads a small settings file and evaluates the observations the host s
 python3 -B -m unittest discover -s tests
 python3 -B research/20/recount.py
 python3 -B research/20/audit.py
+python3 -B research/21/recount.py
+python3 -B research/21/budget.py
 ```
 
 These checks run offline. [Contribute a counterexample](CONTRIBUTING.md) · [MIT license](LICENSE)

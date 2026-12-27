@@ -3,7 +3,7 @@ import json
 import sys
 
 from . import __version__
-from .preferences import STAGES, _unique_object
+from .preferences import STAGES, _unique_object, inspect_profile
 from .route import BASIS_SCHEMA, OBSERVATIONS_SCHEMA, route
 
 PROTOCOLS = ("2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")
@@ -11,7 +11,7 @@ LIMIT = 65536
 TOOL = {
     "name": "unsaid_route",
     "description": (
-        "Recommend the next step for a decision that changes this job. Identify the dependent "
+        "Route unresolved choices only. Skip empty checks on settled work. Identify the dependent "
         "action. Order observations by dependency. Send only stage, basis and observations. "
         "Omit raw prompts and private details. The host owns the conversation and pending holds. "
         "This tool never contacts anyone or approves an action."
@@ -47,6 +47,20 @@ def handle(inbox, request):
         result = {"protocolVersion": version if version in PROTOCOLS else PROTOCOLS[0],
                   "serverInfo": {"name": "unsaid", "version": __version__},
                   "capabilities": {"tools": {"listChanged": False}}}
+        # Session startup can surface setup without extra tool calls or writes.
+        try:
+            configured = inspect_profile(inbox)["available"]
+        except (OSError, ValueError, RecursionError):
+            result["instructions"] = "Profile unavailable. Keep holds and ask the user to inspect settings."
+        else:
+            if not configured:
+                result["instructions"] = (
+                    "At first use, offer setup once in this session without blocking other work. "
+                    "Balanced asks at medium/practical for intake and delivery, high/detailed during work. "
+                    "Quiet uses high/practical and sensitive uses low/research throughout. "
+                    "Setup is optional. Use the local preferences first-use command only after "
+                    "the human chooses a preset. Silence keeps temporary defaults. Never infer consent."
+                )
     elif method == "ping":
         result = {}
     elif method == "tools/list":
