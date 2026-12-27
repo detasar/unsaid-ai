@@ -1,0 +1,17 @@
+m,phase,rep,status
+gemini-4-carbon-low,B,1,complete
+gemini-4-carbon-low,R,1,complete
+gemini-4-carbon-low,B,2,complete
+gemini-4-carbon-low,R,2,complete
+gemini-4-carbon-low,B,3,complete
+gemini-4-carbon-low,R,3,complete
+gemini-4-hydrogen-low,B,1,complete
+gemini-4-hydrogen-low,R,1,complete
+gemini-4-hydrogen-low,B,2,complete
+gemini-4-hydrogen-low,R,2,complete
+gemini-4-neon-low,B,1,complete
+gemini-4-neon-low,R,1,complete
+gemini-4-neon-low,B,2,complete
+gemini-4-neon-low,R,2,complete
+gemini-4-neon-low,B,3,complete
+gemini-4-neon-low,R,3,complete

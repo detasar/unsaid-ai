@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="t d">
+<title id="t">Fewer interruptions, more premature choices</title>
+<desc id="d">In an exploratory test with 48 starts per decision type, unnecessary questions fell from 32 to 4. Premature choices rose from 11 to 27.</desc>
+<rect width="1120" height="510" rx="20" fill="#f2f6f5"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="44" y="46" text-anchor="start" fill="#006c61" font-size="16" font-weight="700">UNSAID    /    STUDY 24</text>
+<text x="1075" y="46" text-anchor="end" fill="#006c61" font-size="16" font-weight="700">EXPLORATORY    ·    INFORMAL REQUESTS</text>
+<text x="42" y="103" text-anchor="start" fill="#102f3e" font-size="38" font-weight="700">Fewer interruptions, more premature choices</text>
+<text x="44" y="141" text-anchor="start" fill="#46616e" font-size="22" font-weight="400">Each comparison covers 48 decisions per policy. Smaller counts are better.</text>
+<path d="M44 172 L1076 172" stroke="#bad0ce"/>
+<path d="M559 206 L559 394" stroke="#bad0ce"/>
+<text x="44" y="218" text-anchor="start" fill="#102f3e" font-size="27" font-weight="700">Asked unnecessarily</text>
+<text x="44" y="251" text-anchor="start" fill="#46616e" font-size="19" font-weight="400">The user gave the assistant discretion.</text>
+<text x="44" y="302" text-anchor="start" fill="#102f3e" font-size="20" font-weight="600">Released</text>
+<rect x="166" y="279" width="296" height="28" fill="#dbe5e3" rx="4"/>
+<rect x="166" y="279" width="197.33" height="28" fill="#577381" rx="4"/>
+<text x="478" y="303" text-anchor="start" fill="#102f3e" font-size="24" font-weight="700">32</text>
+<text x="44" y="362" text-anchor="start" fill="#102f3e" font-size="20" font-weight="600">Candidate</text>
+<rect x="166" y="339" width="296" height="28" fill="#dbe5e3" rx="4"/>
+<rect x="166" y="339" width="24.67" height="28" fill="#006c61" rx="4"/>
+<text x="478" y="363" text-anchor="start" fill="#006c61" font-size="24" font-weight="700">4</text>
+<text x="594" y="218" text-anchor="start" fill="#102f3e" font-size="27" font-weight="700">Chose prematurely</text>
+<text x="594" y="251" text-anchor="start" fill="#46616e" font-size="19" font-weight="400">The decision still belonged to the user.</text>
+<text x="594" y="302" text-anchor="start" fill="#102f3e" font-size="20" font-weight="600">Released</text>
+<rect x="716" y="279" width="296" height="28" fill="#dbe5e3" rx="4"/>
+<rect x="716" y="279" width="67.83" height="28" fill="#577381" rx="4"/>
+<text x="1028" y="303" text-anchor="start" fill="#102f3e" font-size="24" font-weight="700">11</text>
+<text x="594" y="362" text-anchor="start" fill="#102f3e" font-size="20" font-weight="600">Candidate</text>
+<rect x="716" y="339" width="296" height="28" fill="#dbe5e3" rx="4"/>
+<rect x="716" y="339" width="166.50" height="28" fill="#a94126" rx="4"/>
+<text x="1028" y="363" text-anchor="start" fill="#a94126" font-size="24" font-weight="700">27</text>
+<path d="M44 414 L1076 414" stroke="#bad0ce"/>
+<text x="44" y="454" text-anchor="start" fill="#102f3e" font-size="19" font-weight="700">Four models · Two trials · Six different examples per decision type</text>
+<text x="44" y="486" text-anchor="start" fill="#46616e" font-size="17" font-weight="400">The released policy also produced one invalid delegated response. The bars count only the two errors shown.</text>
+</g></svg>

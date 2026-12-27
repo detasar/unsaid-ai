@@ -1,5 +1,10 @@
 # Changelog
 
+## Study 24 · 28 December 2026
+
+- Added the [decision ownership study](research/24/), the [interdisciplinary review](research/24/TRANSFER.md), and [all 100 adaptive proposals](research/24/ROUNDS.md). The method compares user-held, delegated and already settled choices in English and Turkish.
+- Recorded [review corrections](research/24/AUDIT.md), [an independent recount](research/24/crosscheck.py), [model results](research/24/RESULTS.md) and an expanded [working paper](paper/). The candidate missed consequential decisions on informal requests. The runtime, saved settings and published v0.8.0 packages are unchanged.
+
 ## Study 23 · 28 December 2026
 
 - Added the [three-stage experiment](research/23/) with 100 adaptive rounds, an amended paired comparison, a JSON import test and controlled reply histories. The study records a scheduling correction and withdrawal of a faulty test bank. The separated policy did not meet adoption criteria. Version 0.8.0, its downloads and saved preferences remain unchanged.

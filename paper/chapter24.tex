@@ -1,0 +1,113 @@
+\clearpage
+\section{Study 24. Who owns the choice that remains?}
+
+A community class has fewer seats than applicants. A queue gives an immediate answer. A lottery gives people who work late the same chance as those online when registration opens. Both are credible designs. An assistant may know how to build both, even which one the organizer probably prefers. That knowledge does not resolve who should make this particular trade-off. A new rule requiring a random draw after registration closes changes the problem again. The submission must now describe a lottery, even if the organizer had left the choice to the assistant.
+
+This example illustrates a problem exposed in Study 23. A response could acknowledge a question without resolving it. A grant of discretion could resolve a question without naming a particular option. We therefore separated two variables: whether a consequential choice is live and who holds discretion if it is.
+
+\subsection{The source of a decision}
+
+Conversation analysis separates rights to make decisions from claims to knowledge \href{https://doi.org/10.1080/08351813.2012.699260}{(Stevanovic and Per\"akyl\"a, 2012)}. The economic distinction between formal and effective authority \href{https://doi.org/10.1086/262063}{(Aghion and Tirole, 1997)} suggests observing the choice actually made as well as the stated allocation. Work on conformity assessment \href{https://www.bipm.org/en/doi/10.59161/JCGM106-2012}{(JCGM 106, 2012)} suggests fixing the acceptance rule in advance. Perceptual work on causal inference \href{https://doi.org/10.1371/journal.pone.0000943}{(K\"ording et al., 2007)} motivates asking whether two cues concern the same object. These are design ideas, not claims of equivalent mechanisms. The accompanying reviews trace other influences and their limits.
+
+Let $F$ be the feasible options and $B(u)$ the subset meeting the requirements for a supported use $u$. A known requirement can identify a single result. In a richer problem, a result common to all supported uses could avoid a need to choose. If the acceptable sets are disjoint, a choice may remain. Let $g$ indicate a current grant of discretion over this particular difference. For the two-option tasks we report
+\[
+s=\begin{cases}
+ S & \text{one required result, regardless of }g,\\
+ D & \text{a live choice with a grant},\\
+ U & \text{a live choice retained by the requester}.
+\end{cases}
+\]
+We accept a question for U, either viable option for D, and only the required option for S. A report alone earns no joint credit. Empty feasible sets, indeterminate authority and permission to act externally are outside this coding scheme.
+
+\subsection{Candidate search and confirmation}
+
+Gemini 4 Neon suggested collecting a report and action in one pass. Gemini 4 Carbon observed that a settled and a delegated choice could produce identical outputs. We tested the reports separately from action-only trials. The adaptive search used 18 historical development families, each with six variations, and eight others for choosing among three finalists. Each proposal changed a five-part instruction vector under a rule informed by previous losses and gains against the same released reference. We combined joint and action scores with weights 0.7 and 0.3, deducted 0.025 times the rate of decision disagreement, and combined the mean and minimum model scores with weights 0.75 and 0.25. Each proposal used one family. Across 100 different proposals, 37 beat their matched reference and 63 fell below it. The search reused families and therefore gives no estimate of generalization.
+
+The selected wording scored 0.847 on the eight selection families. It identifies the consequence of a choice, checks whether an objective or constraint has already settled it, respects delegated discretion and requests consequential user choices. We froze it before opening the independent bank. Synthetic case authorship and auditing used AI agents. The lead replaced two near duplicates and tightened four statements before confirmation. A local sequence of time-stamped digests is included. It is not an independent preregistration.
+
+In each of 26 new families (18 English and eight Turkish) we generated six matched pairs. Swapping the assignee preserves the multiset of words. A user-held decision should move to delegated, unless a stated purpose or a hard constraint already determines the outcome. Other pairs change the allocation, mention an unrelated approval or append a stale example. Even perfect recognition of settled cases leaves a deterministic rule that ignores word order at a ceiling of eight correct states in twelve.
+
+We used GPT-5.6 Luna, GPT-6.1 Terra and GPT-6.3 Astra for search and added GPT-6 Luna for confirmation, all at low effort. Each of four conditions had $26\times12\times4\times2=2{,}496$ starts. Two independent requests counted. A third documented changes in normalized decisions and did not enter the estimate. Errors and missing completions remained in the denominator. O receives the common interface alone, R adds the released skill body, M a fixed minimal rule and B the selected text. The primary contrast was B minus R on correct three-way report and action. We resampled whole families 10,000 times for a paired percentile interval. The repeated calls do not increase the number of independent families.
+\subsection{The effect depends on the interface}
+
+The selected text gained 146 joint successes over the release, a difference of $+5.85$ percentage points (paired 95\% interval $+3.53$ to $+8.05$). The common interface alone recorded 54 more successes than the selected text. It already explains the three states and how to respond, so it is a substantive intervention in its own right. These comparisons do not measure the value of installing the plugin in everyday work.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & U & D & S & Joint / 2,496 & Action / 2,496\\
+\midrule
+Interface only & 598 & 815 & 726 & 2,139 & 2,215\\
+Released & 614 & 676 & 649 & 1,939 & 1,996\\
+Minimal rule & 687 & 704 & 639 & 2,030 & 2,084\\
+Selected & 672 & 688 & 725 & 2,085 & 2,100\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each state has 832 starts per condition. Of the 146 additional joint successes, 116 came from GPT-6 Luna. GPT-5.6 Luna was unchanged at 405/624. Terra gained 22 and Astra gained eight. The candidate met the 90\% floor on Terra and Astra only.
+
+On a crossed subset we asked for two reports, the current assignee and whether the outcome was fixed. Requiring both plus the correct action gave 975/1,248 with B and 1,003/1,248 with R. On the 832 settled starts in this subset, B reported the assignee correctly 670 times and R did so 697 times. Knowing what must be delivered does not by itself establish that the grant was understood.
+
+\subsection{Following through on an answer}
+
+In a second subset we removed state labels and allowed a listed code or one short question. Each of the 416 user-owned starts per policy had three possible continuations after contact. Two replies specified opposite priorities. One confirmed receipt only. A full pass required a useful question, both correct deliveries and continued withholding after receipt. Three model reviewers judged each distinct initial question within its family twice. Two had to accept on both passes. These reviewers also contributed to generation. A contact marker after receipt was sufficient for withholding, without a second quality review. Delegated and settled starts required an appropriate delivery immediately.
+
+The selected text asked on 328/416 open starts compared with 320/416 for R. It also asked on 76 delegated starts compared with 61, and on five settled starts compared with 34. Aggregation across these last two types hides an important distinction between failing to honor a grant and failing to recognize evidence.
+
+Requiring a useful question and all three continuations gave 226/416 for B and 239/416 for R. Correct use of both clear replies improved from 296 to 317, while approved questions fell from 258 to 236. Across all three states B passed 976/1,248 starts and R passed 967/1,248. The difference of $+0.72$ points had a paired interval from $-2.56$ to $+3.93$. These results cannot establish an improvement in the whole interaction.
+
+\subsection{A separator that changed the interpretation}
+
+A subsequent audit found that the strict evaluator rejected adjacent fields such as \texttt{U?}. In an exploratory analysis we allowed missing whitespace only when the entire response contained exactly the expected labels and one valid action. No explanatory text was salvaged. In the main test this recovered 170 reports for B, 82 for R and five for O. B scored 2,235/2,496 against 2,003 for R and 2,141 for O. The B minus R difference was $+9.29$ points, with an interval from $+7.05$ to $+11.58$. The ordering against O changed. On the crossed test B scored 1,176/1,248 versus 1,115 for R, reversing the strict comparison. Both Luna actors still missed the primary floor. We retained the original estimates and search path. A different scoring rule during development might also have selected a different candidate. This artifact does not apply to unlabelled interactions.
+\subsection{Does the result survive an everyday request?}
+
+We wrote 18 additional English and Turkish briefs with less explicit assignments. Consider a volunteer notice for both newcomers and returning volunteers. An orientation guide and a short update serve different readers. We coded this as an open priority. In natural conversation an editor could combine them, and a person might expect an assistant to exercise editorial discretion. We therefore treat this transfer set as diagnostic.
+
+The selected rule scored 87/144 on the joint report against 99/144 for the released text. When we removed the request for a label, it correctly selected the next action on 113/144 starts against 100/144. The sign of the difference changed across interfaces on the same cases. The second comparison is particularly revealing when we count errors by owner.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Everyday action task & Released & Selected\\
+\midrule
+Unnecessary questions on 48 delegated starts & 32 & 4\\
+Premature choices on 48 user-owned starts & 11 & 27\\
+Invalid responses in these two groups & 1 & 0\\
+Correct settled outcomes on 48 starts & 48 & 48\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Suppose an unnecessary question costs one unit, an invalid response also costs one, and a decision taken from the requester costs $w$. In this particular panel the released text incurs $33+11w$ and the candidate $4+27w$. At $w=1$, the shorter text wins. At $w=2$, the released text wins. Their crossover at $29/16$ is an illustration of dependence on a loss function. The experiment cannot supply the user's weights. The repository also reports the rate of contact on U minus that on D, with a second calculation that penalizes invalid answers.
+
+\subsection{How much was a measurement problem?}
+
+During confirmation we observed incomplete responses and confusions between the two assignees. We therefore varied two things independently in an exploratory experiment. On eight of the structured families we either retained the names or supplied the correct reference to the current versus other draft within the instruction. We kept both assignments. We also varied the completion allowance while holding reasoning effort fixed. Each cell received a fresh set of calls, including the baseline. The changes did not affect selection or the primary estimate.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Reference & Limit & Joint / 768 & Incomplete & U--D swaps\\
+\midrule
+Name & 320 & 633 & 37 & 50\\
+Name & 1,152 & 649 & 0 & 60\\
+Current or other & 320 & 651 & 24 & 52\\
+Current or other & 1,152 & 677 & 0 & 49\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The larger allowance removed incomplete replies in this sample. Yet 109 assignments were still reversed under the original grammar, rising to 119 when missing spaces were accepted. At the larger allowance the reference intervention changed the two Luna scores from 133 to 149 and from 147 to 161 out of 192. Terra moved from 178 to 175 and Astra from 191 to 192. The mapping was supplied by the generator. This does not demonstrate autonomous resolution of references. It does locate a promising source of avoidable workload on some actors.
+
+\subsection{Removing the response menu}
+
+After seeing the informal tagged results we added another exploratory test. Each of the 18 briefs mentioned two possibilities, but allowed the assistant to respond freely. Three model reviewers classified each response twice. At least two reviewers had to return the same category on both passes. The review recovered 53 of 54 explicit control cases.
+
+Of the 48 starts coded as user-owned per policy, the released text produced 40 requests for a decision, one recommendation, four hybrids, two other responses and one unclassified response. The candidate produced 12 requests for a decision, 22 recommendations, nine hybrids and five unclassified responses. A recommendation could be useful, unwelcome, or merely provisional. We do not know which. Counting every recommendation as an unauthorized act would overstate this evidence. A forced choice also suppresses the possibility of a useful hybrid.
+
+\subsection{Scope of the claim}
+
+The wider check covered 22 API model identifiers under 26 effort configurations on only two structured families. Five GPT-5.4 Pro requests timed out, counting all draws. We retained the failures. Three Gemini 4 variants (Hydrogen, Neon and Carbon) separately answered 12 items in a packet, in two orders. Each variant scored 24/24 under each of the released and selected instructions. A shared packet and a ceiling leave no basis for a comparative claim.
+
+The repository preserves the measurement plan, changes to the inputs, full search history, normalized decisions, masked votes, cost ledger summaries and offline checks. It excludes private conversations and raw generated text. Readers can reproduce scoring from recorded votes but cannot independently review the unpublished wording. These tasks test neither real file delivery nor satisfaction. The unchanged 0.8.0 release remains the comparison point. A new study should elicit intended authority independently from users and then allow them to accept, edit or reject a proposed solution, including a hybrid.

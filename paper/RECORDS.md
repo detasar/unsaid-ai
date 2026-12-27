@@ -60,3 +60,9 @@ A fixed search vocabulary produced 100 distinct proposals. The first two runs de
 [Design and results](../research/23/) · [Protocol change](../research/23/AMENDMENT.md) · [Analysis](../research/23/RESULTS.md) · [Offline checks](../research/23/DATA.md) · [Prior paper](Unsaid-Through-Study-22.pdf)
 
 A second 100-round search produced a design with no additional execution instructions. After excluding a bank with missing evidence, the separated design passed 376/416 versus 375/416 for draft and revision and 387/416 for the released text. On the separate JSON test, the same design applied clear replies on all 62 open contacts and also committed on 16 acknowledgements. The report separates the effect of changing the response policy on fixed histories from the ability to discover a missing decision in the first place.
+
+## Study 24. Who owns the choice that remains?
+
+[Design](../research/24/) · [Cross-disciplinary map](../research/24/TRANSFER.md) · [Diary](../research/24/NOTEBOOK.md) · [Counts](../research/24/RESULTS.md) · [Earlier paper](Unsaid-Through-Study-23.pdf)
+
+The study separates authority over a choice from the evidence that fixes its outcome. The main comparison changes the assignee while holding the vocabulary constant. Further tests remove the reporting labels and even the demand for a single action. On 18 everyday requests, asking less resolved a large number of needless interruptions but also caused more unrequested commitments. The [loss analysis](../research/24/TRADEOFF.md) quantifies how assumptions about the cost of those mistakes change the decision.
