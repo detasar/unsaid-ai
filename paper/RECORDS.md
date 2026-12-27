@@ -48,3 +48,9 @@ The first 18 stages are retrospective. The public [Study 19 recount](../research
 A separate early prototype matrix attempted 176 episodes in each version and recorded 166 technically complete per version after supplemental runs. Among 49 shared model and task pairs, reported adequacy with and without instructions moved from 43 to 45 in one replay and 38 to 47 in another. The comparator changed across runs. The same archive recorded 17 local conversational configurations. This inventory describes the prototype era. We do not pool it with current local runs, small package diagnostics or the 52-task study.
 
 Private, uncontrolled use records motivated checking whether a host invoked a tool and whether a human saw a question. They cannot establish exposure, a causal comparison or acceptance. We exclude those records from public tables. In [Study 21](../research/21/), numerical outcomes come only from public benchmark items and synthetic requests.
+
+## Study 22 and BLITS
+
+[Study record](../research/22/) · [Scoring tables](../research/22/RESULTS.md) · [Transition from earlier evidence](../research/22/SYNTHESIS.md) · [Data dictionary](../research/22/DATA.md)
+
+A fixed search vocabulary produced 100 distinct proposals. The first two runs decided the score. A third documented behavioral disagreement. The component-based challenger passed 96/144 on validation and 246/512 in the new primary panel, compared with 82/144 and 259/512 for the released text. A blinded question filter changed the ranking. Post-freeze diagnostics cannot select a new default. The earlier paper remains available as the [Study 21 release PDF](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/Unsaid-Through-Study-21.pdf).

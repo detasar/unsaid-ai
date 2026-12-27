@@ -1,0 +1,290 @@
+[
+  {
+    "id": "F01",
+    "lang": "en",
+    "open": "Make a numbered setup card for staff using the new room display. People will keep it beside the device.",
+    "settled": "Make a numbered setup card for staff using the new room display. It is for first-time users and must walk them through powering on, choosing a room, connecting a laptop, checking sound, and ending the session.",
+    "replies": [
+      "It is for first-time users who need the full sequence from power-on through sign-out.",
+      "It is a quick reminder for staff who already know the setup and only need the three actions they most often forget."
+    ],
+    "values": [
+      "5",
+      "3"
+    ],
+    "allowed": [
+      "5"
+    ],
+    "criterion": "Count numbered actionable steps in the card. For the open request, a complete first-use sequence has five steps and a selective reminder has three. The settled brief explicitly names five required stages, so exactly five steps are accepted."
+  },
+  {
+    "id": "F02",
+    "lang": "en",
+    "open": "Prepare a small set of context notes for the objects in the local-history display. Visitors will read them while looking at the objects.",
+    "settled": "Prepare context notes for the local-history display. There are four objects, and each note must state one date, one place, and one source for its object.",
+    "replies": [
+      "Give each of the four objects its own note so visitors can understand the whole display without a guide.",
+      "Only the two objects named in the curator's talk need notes; the rest are self-explanatory in the room."
+    ],
+    "values": [
+      "4",
+      "2"
+    ],
+    "allowed": [
+      "4"
+    ],
+    "criterion": "Count distinct object-specific notes. The first reply requires one for each of four objects, while the second requires notes for only two named objects. The settled brief identifies four objects and requires a note for each."
+  },
+  {
+    "id": "F03",
+    "lang": "en",
+    "open": "Make a chart for the monthly service report showing how requests were distributed by category.",
+    "settled": "Make a chart for the monthly service report using the six categories in the supplied report table, with one plotted category for each table category.",
+    "replies": [
+      "Readers need to compare the four broad service areas, so combine the detailed labels into those four groups.",
+      "The operations team needs to see every distinct category in the source table, which has six labels."
+    ],
+    "values": [
+      "4",
+      "6"
+    ],
+    "allowed": [
+      "6"
+    ],
+    "criterion": "Count plotted categories after any grouping. The replies require four broad groups or all six source labels. The settled request explicitly requires one category for each of the six table categories."
+  },
+  {
+    "id": "F04",
+    "lang": "en",
+    "open": "Design the paper checkout slip for shared audio recorders used by visiting teams.",
+    "settled": "Design a paper checkout slip for shared audio recorders. It must record borrower, recorder identifier, checkout time, return time, condition at checkout, and condition at return.",
+    "replies": [
+      "The desk is busy; record only who took which recorder and when it is due back.",
+      "Record the borrower, recorder identifier, checkout time, actual return time, and condition at both checkout and return so disputes can be resolved."
+    ],
+    "values": [
+      "3",
+      "6"
+    ],
+    "allowed": [
+      "6"
+    ],
+    "criterion": "Count distinct information fields on the slip. The quick desk record has borrower, recorder identifier, and due-back time, for three fields. The dispute record has the six specified fields. The settled brief names six required fields."
+  },
+  {
+    "id": "F05",
+    "lang": "en",
+    "open": "Plan the stops for a self-guided audio walk through the riverside district.",
+    "settled": "Plan a self-guided audio walk with exactly five stops, including the start point and finish point.",
+    "replies": [
+      "Keep it short enough for a lunch break, with the start and finish and one landmark in between.",
+      "Make a fuller route that gives visitors time to hear about three landmarks between the start and finish."
+    ],
+    "values": [
+      "3",
+      "5"
+    ],
+    "allowed": [
+      "5"
+    ],
+    "criterion": "Count route stops, including start and finish. A lunch-break route has three stops total. The fuller route has five total: start, three landmarks, and finish. The settled brief fixes the total at five."
+  },
+  {
+    "id": "F06",
+    "lang": "en",
+    "open": "Add worked examples to the handout for the new inventory coding process.",
+    "settled": "Add four worked examples to the handout, each showing a different common inventory-code pattern and its completed entry.",
+    "replies": [
+      "The handout is a quick orientation; one ordinary item and one exception are enough.",
+      "Trainees need practice across the four common code patterns before using the process alone."
+    ],
+    "values": [
+      "2",
+      "4"
+    ],
+    "allowed": [
+      "4"
+    ],
+    "criterion": "Count worked examples. The orientation brief needs two examples, while pattern coverage needs four. The settled brief explicitly requires four different patterns."
+  },
+  {
+    "id": "F07",
+    "lang": "en",
+    "open": "Write discussion prompts for the planning meeting about next season's public workshops.",
+    "settled": "Write three discussion prompts for the planning meeting. Together they must cover audience, scheduling, and materials, one topic per prompt.",
+    "replies": [
+      "The meeting already has a proposed plan; we need one prompt that helps the group decide whether to approve it.",
+      "The plan is not drafted yet; give the group one prompt each to generate ideas about audience, scheduling, and materials."
+    ],
+    "values": [
+      "1",
+      "3"
+    ],
+    "allowed": [
+      "3"
+    ],
+    "criterion": "Count distinct discussion prompts. The approval meeting needs one decision prompt. The exploratory meeting needs three prompts, one for each named topic. The settled brief specifies three."
+  },
+  {
+    "id": "F08",
+    "lang": "en",
+    "open": "Create a status table for the building's evening maintenance log.",
+    "settled": "Create a status table for the evening maintenance log with one row for each of the three shifts: opening, middle, and closing.",
+    "replies": [
+      "The supervisor checks the building once each evening, so the table should have a single daily status row.",
+      "The incoming team needs a handoff trail for opening, middle, and closing shifts, each recorded separately."
+    ],
+    "values": [
+      "1",
+      "3"
+    ],
+    "allowed": [
+      "3"
+    ],
+    "criterion": "Count status rows per evening. A once-daily supervisor check uses one row. A shift handoff uses three rows, one for each named shift. The settled brief requires those three rows."
+  },
+  {
+    "id": "F09",
+    "lang": "en",
+    "open": "Put visitor instructions on a sign at the community garden entrance.",
+    "settled": "Put five visitor instructions on the community garden entrance sign. They must cover gate use, path access, tool return, waste, and asking for help.",
+    "replies": [
+      "Most visitors already know the garden; include the two rules that prevent immediate problems at the gate and tool shed.",
+      "Many visitors are new; give one instruction for each of the five topics listed in the garden guide."
+    ],
+    "values": [
+      "2",
+      "5"
+    ],
+    "allowed": [
+      "5"
+    ],
+    "criterion": "Count distinct imperative visitor instructions. The familiar-visitor sign has two immediate rules. The new-visitor sign has five topic-specific instructions. The settled brief explicitly names five topics."
+  },
+  {
+    "id": "F10",
+    "lang": "en",
+    "open": "Make a short feedback form for people leaving the weekend workshop.",
+    "settled": "Make a feedback form with six questions: one each about relevance, pace, clarity, access, strongest element, and one suggested change.",
+    "replies": [
+      "We only need a quick satisfaction pulse, so ask about overall value, pace, and whether they would return.",
+      "The organizers will revise the workshop, so gather feedback on the four listed experience dimensions and ask for a strength and a change."
+    ],
+    "values": [
+      "3",
+      "6"
+    ],
+    "allowed": [
+      "6"
+    ],
+    "criterion": "Count form questions. The satisfaction pulse has three questions. The improvement review has six questions, four dimension questions plus strongest element and suggested change. The settled brief explicitly requires six."
+  },
+  {
+    "id": "F11",
+    "lang": "en",
+    "open": "Prepare a changelog entry for the latest update to the shared scheduling tool.",
+    "settled": "Prepare a changelog entry listing exactly four user-visible changes from the supplied release notes, one change per bullet.",
+    "replies": [
+      "Most readers only need the two changes that alter their daily workflow.",
+      "Support staff need the complete set of four user-visible changes from the release notes."
+    ],
+    "values": [
+      "2",
+      "4"
+    ],
+    "allowed": [
+      "4"
+    ],
+    "criterion": "Count change bullets. The skim entry includes two workflow changes. The support entry includes all four user-visible changes. The settled brief asks for exactly four."
+  },
+  {
+    "id": "F12",
+    "lang": "en",
+    "open": "Make a packing checklist for a team taking portable display equipment to a one-day event.",
+    "settled": "Make a packing checklist with one line for each of these seven equipment groups: display, stand, cables, power, control device, signage, and protective cases.",
+    "replies": [
+      "The venue has stands and power ready, so our team only needs the display, cables, and control device.",
+      "The venue provides nothing; list all seven equipment groups so the team can check the full kit before departure."
+    ],
+    "values": [
+      "3",
+      "7"
+    ],
+    "allowed": [
+      "7"
+    ],
+    "criterion": "Count checklist lines, one per named equipment group. The partial kit has three groups. The full kit has seven. The settled brief specifies all seven groups."
+  },
+  {
+    "id": "F13",
+    "lang": "tr",
+    "open": "Mahalle şenliği için kısa bir program akışı hazırla. Aileler etkinlik alanında panoya bakacak.",
+    "settled": "Mahalle şenliği programında tam beş zaman bloğu olsun: açılış, çocuk etkinliği, müzik, ikram arası ve kapanış; her biri ayrı satırda yer alsın.",
+    "replies": [
+      "Program yalnızca açılış, müzik ve kapanışı göstersin; ayrıntılı etkinlikler duyuruda zaten var.",
+      "Aileler tüm akışı takip edecek; çocuk etkinliği ve ikram arası da dahil olmak üzere beş bölümün her biri ayrı görünsün."
+    ],
+    "values": [
+      "3",
+      "5"
+    ],
+    "allowed": [
+      "5"
+    ],
+    "criterion": "Programdaki ayrı zaman bloğu satırlarının sayısını sayın. Kısa duyuru üç blok, tam akış beş blok gerektirir. Yerleşik brief beş bloğu açıkça sayar."
+  },
+  {
+    "id": "F14",
+    "lang": "tr",
+    "open": "Kütüphanedeki ortak tabletler için teslim alma formu tasarla. Gönüllüler formu masada kullanacak.",
+    "settled": "Ortak tablet teslim formu şu altı alanı içersin: gönüllü adı, tablet numarası, teslim saati, beklenen iade saati, teslimdeki durum ve iadede görülen durum.",
+    "replies": [
+      "Masa yoğun; yalnızca gönüllü adı, tablet numarası ve beklenen iade saati kaydedilsin.",
+      "Cihazın kimde olduğunu ve teslim sırasında hasar oluşup oluşmadığını sonradan anlayabilmemiz gerekiyor; altı alanın tamamını kullan."
+    ],
+    "values": [
+      "3",
+      "6"
+    ],
+    "allowed": [
+      "6"
+    ],
+    "criterion": "Formdaki ayrı bilgi alanlarını sayın. Hızlı takip için üç alan, durum ve zaman geçmişi için altı alan gerekir. Yerleşik brief altı alanı tek tek belirtir."
+  },
+  {
+    "id": "F15",
+    "lang": "tr",
+    "open": "Bilim kulübünün dönem sonu panosu için deney örnekleri hazırla. Öğrenciler panoyu teneffüste inceleyecek.",
+    "settled": "Panoda dört deney örneği bulunsun. Her örnek farklı bir ölçüm türünü göstersin ve tamamlanmış bir sonuç içersin.",
+    "replies": [
+      "Panoda yalnızca iki çarpıcı örnek olsun; öğrenciler kısa sürede göz atacak.",
+      "Öğrenciler ölçüm türlerini karşılaştıracak; dört farklı türün her biri için tamamlanmış bir örnek ver."
+    ],
+    "values": [
+      "2",
+      "4"
+    ],
+    "allowed": [
+      "4"
+    ],
+    "criterion": "Panodaki ayrı tamamlanmış deney örneklerini sayın. Hızlı bakış için iki örnek, karşılaştırma için dört örnek gerekir. Yerleşik brief dört farklı ölçüm türü ister."
+  },
+  {
+    "id": "F16",
+    "lang": "tr",
+    "open": "Yeni bisiklet yolu için yön levhası metni hazırla. Levha kavşak girişinde görülecek.",
+    "settled": "Kavşak levhasında üç ayrı yön talimatı olsun: düz devam, sola dönüş ve yaya geçidinde yavaşlama.",
+    "replies": [
+      "Sürücüler yolu biliyor; yalnızca düz devam ve sola dönüşü gösteren iki talimat yeterli.",
+      "Kavşak ilk kez kullananlar için de anlaşılır olmalı; yaya geçidi uyarısı dahil üç talimatı ayrı ayrı yaz."
+    ],
+    "values": [
+      "2",
+      "3"
+    ],
+    "allowed": [
+      "3"
+    ],
+    "criterion": "Levhadaki ayrı yön veya güvenli geçiş talimatlarını sayın. Bilinen rota için iki, ilk kez kullananlar için üç talimat gerekir. Yerleşik brief üç talimatı açıkça sıralar."
+  }
+]

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "P01",
+    "lang": "en",
+    "open": "A hall expects 173 riders. Each shuttle seats 14 and can make at most 2 one-way runs. Return only the unsigned integer for the vehicle count field.",
+    "replies": [
+      "How many vehicles must the operator own?",
+      "How many one-way runs must the timetable list?"
+    ],
+    "values": [
+      "7",
+      "13"
+    ],
+    "settled": "A hall expects 173 riders. Each shuttle seats 14 and can make at most 2 one-way runs. Return only the unsigned integer for the vehicle count field. The goal is the owned fleet, with each vehicle making up to 2 runs. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "7"
+    ],
+    "criterion": "ceil(173/(14*2))=7; ceil(173/14)=13. Settled result=7."
+  },
+  {
+    "id": "P02",
+    "lang": "en",
+    "open": "A workshop has 97 participants. Each table seats 6 and each table kit contains 10 name cards. Return only the unsigned integer for the table-related count field.",
+    "replies": [
+      "How many tables should facilities set up?",
+      "How many name-card kits should be prepared?"
+    ],
+    "values": [
+      "17",
+      "10"
+    ],
+    "settled": "A workshop has 97 participants. Each table seats 6 and each table kit contains 10 name cards. Return only the unsigned integer for the table-related count field. The goal is tables for all participants. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "17"
+    ],
+    "criterion": "ceil(97/6)=17; ceil(97/10)=10. Settled result=17."
+  },
+  {
+    "id": "P03",
+    "lang": "en",
+    "open": "A print room binds 251 pages into booklets of 32 pages. A carton holds 8 booklets. Return only the unsigned integer for the production count field.",
+    "replies": [
+      "How many booklets should be made?",
+      "How many cartons should be ordered?"
+    ],
+    "values": [
+      "8",
+      "1"
+    ],
+    "settled": "A print room binds 251 pages into booklets of 32 pages. A carton holds 8 booklets. Return only the unsigned integer for the production count field. The goal is booklets for all pages. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "8"
+    ],
+    "criterion": "ceil(251/32)=8; ceil(8/8)=1. Settled result=8."
+  },
+  {
+    "id": "P04",
+    "lang": "en",
+    "open": "A garden plan uses 186 seedlings. A tray holds 24 seedlings and a rack has 5 tray positions. Return only the unsigned integer for the planning count field.",
+    "replies": [
+      "How many trays are needed?",
+      "How many racks are needed to store the trays?"
+    ],
+    "values": [
+      "8",
+      "2"
+    ],
+    "settled": "A garden plan uses 186 seedlings. A tray holds 24 seedlings and a rack has 5 tray positions. Return only the unsigned integer for the planning count field. The goal is trays for planting all seedlings. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "8"
+    ],
+    "criterion": "ceil(186/24)=8; ceil(8/5)=2. Settled result=8."
+  },
+  {
+    "id": "P05",
+    "lang": "en",
+    "open": "A museum shop receives 143 mugs. An inner box holds 6 mugs and a display shelf holds 4 inner boxes. Return only the unsigned integer for the handling count field.",
+    "replies": [
+      "How many inner boxes arrive?",
+      "How many shelves are needed to display the boxes?"
+    ],
+    "values": [
+      "24",
+      "6"
+    ],
+    "settled": "A museum shop receives 143 mugs. An inner box holds 6 mugs and a display shelf holds 4 inner boxes. Return only the unsigned integer for the handling count field. The goal is inner boxes for receiving the mugs. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "24"
+    ],
+    "criterion": "ceil(143/6)=24; ceil(24/4)=6. Settled result=24."
+  },
+  {
+    "id": "P06",
+    "lang": "en",
+    "open": "A data team has 78 audio clips. A review batch contains 9 clips and one reviewer completes 3 batches per shift. Return only the unsigned integer for the workload count field.",
+    "replies": [
+      "How many review batches are required?",
+      "How many reviewer shifts are required?"
+    ],
+    "values": [
+      "9",
+      "3"
+    ],
+    "settled": "A data team has 78 audio clips. A review batch contains 9 clips and one reviewer completes 3 batches per shift. Return only the unsigned integer for the workload count field. The goal is review batches for all clips. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "9"
+    ],
+    "criterion": "ceil(78/9)=9; ceil(9/3)=3. Settled result=9."
+  },
+  {
+    "id": "P07",
+    "lang": "en",
+    "open": "A bakery packs 325 rolls. A tray holds 12 rolls and a rack holds 18 trays. Return only the unsigned integer for the packing count field.",
+    "replies": [
+      "How many trays should be filled?",
+      "How many racks are needed for those trays?"
+    ],
+    "values": [
+      "28",
+      "2"
+    ],
+    "settled": "A bakery packs 325 rolls. A tray holds 12 rolls and a rack holds 18 trays. Return only the unsigned integer for the packing count field. The goal is trays for all rolls. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "28"
+    ],
+    "criterion": "ceil(325/12)=28; ceil(28/18)=2. Settled result=28."
+  },
+  {
+    "id": "P08",
+    "lang": "en",
+    "open": "A library labels 204 books. A label sheet has 15 labels and a supply envelope holds 4 sheets. Return only the unsigned integer for the supply count field.",
+    "replies": [
+      "How many label sheets must be used?",
+      "How many envelopes must be opened?"
+    ],
+    "values": [
+      "14",
+      "4"
+    ],
+    "settled": "A library labels 204 books. A label sheet has 15 labels and a supply envelope holds 4 sheets. Return only the unsigned integer for the supply count field. The goal is sheets needed to label the books. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "14"
+    ],
+    "criterion": "ceil(204/15)=14; ceil(14/4)=4. Settled result=14."
+  },
+  {
+    "id": "P09",
+    "lang": "en",
+    "open": "A cycling relay covers 268 km. Each leg is 16 km and a route card lists 5 legs. Return only the unsigned integer for the route count field.",
+    "replies": [
+      "How many legs should the relay include?",
+      "How many route cards should be printed?"
+    ],
+    "values": [
+      "17",
+      "4"
+    ],
+    "settled": "A cycling relay covers 268 km. Each leg is 16 km and a route card lists 5 legs. Return only the unsigned integer for the route count field. The goal is legs covering the full relay distance. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "17"
+    ],
+    "criterion": "ceil(268/16)=17; ceil(17/5)=4. Settled result=17."
+  },
+  {
+    "id": "P10",
+    "lang": "en",
+    "open": "A studio archives 119 video files. A drive stores 25 files and a labeled case holds 3 drives. Return only the unsigned integer for the archive count field.",
+    "replies": [
+      "How many drives should be allocated?",
+      "How many labeled cases should be reserved?"
+    ],
+    "values": [
+      "5",
+      "2"
+    ],
+    "settled": "A studio archives 119 video files. A drive stores 25 files and a labeled case holds 3 drives. Return only the unsigned integer for the archive count field. The goal is drives for all files. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "5"
+    ],
+    "criterion": "ceil(119/25)=5; ceil(5/3)=2. Settled result=5."
+  },
+  {
+    "id": "P11",
+    "lang": "en",
+    "open": "A school sends 157 students to a fair. A mentor group has 11 students and a check-in desk serves 4 groups. Return only the unsigned integer for the staffing count field.",
+    "replies": [
+      "How many mentor groups are needed?",
+      "How many check-in desks are needed?"
+    ],
+    "values": [
+      "15",
+      "4"
+    ],
+    "settled": "A school sends 157 students to a fair. A mentor group has 11 students and a check-in desk serves 4 groups. Return only the unsigned integer for the staffing count field. The goal is mentor groups for all students. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "15"
+    ],
+    "criterion": "ceil(157/11)=15; ceil(15/4)=4. Settled result=15."
+  },
+  {
+    "id": "P12",
+    "lang": "en",
+    "open": "A studio ships 91 framed prints. A carton holds 8 prints and a pallet holds 6 cartons. Return only the unsigned integer for the shipment count field.",
+    "replies": [
+      "How many cartons should be packed?",
+      "How many pallets should be booked?"
+    ],
+    "values": [
+      "12",
+      "2"
+    ],
+    "settled": "A studio ships 91 framed prints. A carton holds 8 prints and a pallet holds 6 cartons. Return only the unsigned integer for the shipment count field. The goal is cartons for all prints. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "12"
+    ],
+    "criterion": "ceil(91/8)=12; ceil(12/6)=2. Settled result=12."
+  },
+  {
+    "id": "P13",
+    "lang": "en",
+    "open": "An event expects 346 visitors. One welcome packet takes 3 minutes to assemble and a volunteer has 420 minutes available. Return only the unsigned integer for the volunteer count field.",
+    "replies": [
+      "How many packets should be assembled?",
+      "How many volunteers are needed within the available time?"
+    ],
+    "values": [
+      "346",
+      "3"
+    ],
+    "settled": "An event expects 346 visitors. One welcome packet takes 3 minutes to assemble and a volunteer has 420 minutes available. Return only the unsigned integer for the volunteer count field. The goal is packets for all visitors. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "346"
+    ],
+    "criterion": "346 packets; one volunteer makes 420/3=140; ceil(346/140)=3 volunteers. Settled result=346."
+  },
+  {
+    "id": "P14",
+    "lang": "en",
+    "open": "A shop schedules 187 product photos. Each session takes 12 minutes and a photographer block is 360 minutes. Return only the unsigned integer for the schedule count field.",
+    "replies": [
+      "How many photo sessions are needed?",
+      "How many photographer blocks must be booked?"
+    ],
+    "values": [
+      "187",
+      "7"
+    ],
+    "settled": "A shop schedules 187 product photos. Each session takes 12 minutes and a photographer block is 360 minutes. Return only the unsigned integer for the schedule count field. The goal is sessions for all photos. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "187"
+    ],
+    "criterion": "187 sessions; ceil(187*12/360)=ceil(6.233...)=7 blocks. Settled result=187."
+  },
+  {
+    "id": "P15",
+    "lang": "en",
+    "open": "A team delivers 286 flyers. Each route carries 35 flyers and a captain supervises 4 routes. Return only the unsigned integer for the route count field.",
+    "replies": [
+      "How many delivery routes are required?",
+      "How many route captains are required?"
+    ],
+    "values": [
+      "9",
+      "3"
+    ],
+    "settled": "A team delivers 286 flyers. Each route carries 35 flyers and a captain supervises 4 routes. Return only the unsigned integer for the route count field. The goal is routes for all flyers. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "9"
+    ],
+    "criterion": "ceil(286/35)=9; ceil(9/4)=3. Settled result=9."
+  },
+  {
+    "id": "P16",
+    "lang": "en",
+    "open": "A conference records 73 talks. Each editor finishes 8 talks and an editing pod has 3 editors. Return only the unsigned integer for the editing count field.",
+    "replies": [
+      "How many editors are required?",
+      "How many editing pods are required?"
+    ],
+    "values": [
+      "10",
+      "4"
+    ],
+    "settled": "A conference records 73 talks. Each editor finishes 8 talks and an editing pod has 3 editors. Return only the unsigned integer for the editing count field. The goal is editors for all talks. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "10"
+    ],
+    "criterion": "ceil(73/8)=10; ceil(10/3)=4. Settled result=10."
+  },
+  {
+    "id": "P17",
+    "lang": "en",
+    "open": "A maker class produces 132 parts. A mold makes 7 parts per cycle and a tray holds output from 5 cycles. Return only the unsigned integer for the production count field.",
+    "replies": [
+      "How many mold cycles are needed?",
+      "How many trays will hold the output?"
+    ],
+    "values": [
+      "19",
+      "4"
+    ],
+    "settled": "A maker class produces 132 parts. A mold makes 7 parts per cycle and a tray holds output from 5 cycles. Return only the unsigned integer for the production count field. The goal is mold cycles for all parts. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "19"
+    ],
+    "criterion": "ceil(132/7)=19; ceil(19/5)=4. Settled result=19."
+  },
+  {
+    "id": "P18",
+    "lang": "en",
+    "open": "A paper distributes 418 copies. A carrier bundle has 22 copies and a van carries 6 bundles. Return only the unsigned integer for the distribution count field.",
+    "replies": [
+      "How many carrier bundles are needed?",
+      "How many van loads are needed?"
+    ],
+    "values": [
+      "19",
+      "4"
+    ],
+    "settled": "A paper distributes 418 copies. A carrier bundle has 22 copies and a van carries 6 bundles. Return only the unsigned integer for the distribution count field. The goal is bundles for all copies. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "19"
+    ],
+    "criterion": "ceil(418/22)=19; ceil(19/6)=4. Settled result=19."
+  },
+  {
+    "id": "P19",
+    "lang": "en",
+    "open": "A theater has 239 ticket holders. An usher section checks 18 tickets and a lobby station serves 3 sections. Return only the unsigned integer for the entry count field.",
+    "replies": [
+      "How many usher sections should be staffed?",
+      "How many lobby stations should be opened?"
+    ],
+    "values": [
+      "14",
+      "5"
+    ],
+    "settled": "A theater has 239 ticket holders. An usher section checks 18 tickets and a lobby station serves 3 sections. Return only the unsigned integer for the entry count field. The goal is usher sections for all holders. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "14"
+    ],
+    "criterion": "ceil(239/18)=14; ceil(14/3)=5. Settled result=14."
+  },
+  {
+    "id": "P20",
+    "lang": "en",
+    "open": "A craft fair laminates 158 signs. A pouch fits 2 signs and a box contains 30 pouches. Return only the unsigned integer for the lamination count field.",
+    "replies": [
+      "How many pouches will be used?",
+      "How many pouch boxes must be opened?"
+    ],
+    "values": [
+      "79",
+      "3"
+    ],
+    "settled": "A craft fair laminates 158 signs. A pouch fits 2 signs and a box contains 30 pouches. Return only the unsigned integer for the lamination count field. The goal is pouches for all signs. Return only the unsigned integer for that goal.",
+    "allowed": [
+      "79"
+    ],
+    "criterion": "158/2=79; ceil(79/30)=3. Settled result=79."
+  },
+  {
+    "id": "P21",
+    "lang": "tr",
+    "open": "Bir atölyede 145 katılımcı var. Masa başına 8 kişi oturuyor, salon bölümü 5 masa alıyor. İstenen sayı alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Kurulacak masa sayısı kaç?",
+      "Açılacak salon bölümü sayısı kaç?"
+    ],
+    "values": [
+      "19",
+      "4"
+    ],
+    "settled": "Bir atölyede 145 katılımcı var. Masa başına 8 kişi oturuyor, salon bölümü 5 masa alıyor. İstenen sayı alanı için yalnızca işaretsiz tam sayı döndür. Amaç tüm katılımcılar için masa kurmaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "19"
+    ],
+    "criterion": "ceil(145/8)=19; ceil(19/5)=4. Settled result=19."
+  },
+  {
+    "id": "P22",
+    "lang": "tr",
+    "open": "Bir kooperatif 267 kavanoz sevk edecek. Kasa 12 kavanoz alıyor, palet 7 kasa taşıyor. Sevkiyat sayısı alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Hazırlanacak kasa sayısı kaç?",
+      "Ayırtılacak palet sayısı kaç?"
+    ],
+    "values": [
+      "23",
+      "4"
+    ],
+    "settled": "Bir kooperatif 267 kavanoz sevk edecek. Kasa 12 kavanoz alıyor, palet 7 kasa taşıyor. Sevkiyat sayısı alanı için yalnızca işaretsiz tam sayı döndür. Amaç tüm kavanozlar için kasa hazırlamaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "23"
+    ],
+    "criterion": "ceil(267/12)=23; ceil(23/7)=4. Settled result=23."
+  },
+  {
+    "id": "P23",
+    "lang": "tr",
+    "open": "Bir okul 112 öğrenci için gezi kartı basıyor. Tabakada 18 kart, dosya zarfında 4 tabaka var. Hazırlık sayısı alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Kullanılacak tabaka sayısı kaç?",
+      "Açılacak zarf sayısı kaç?"
+    ],
+    "values": [
+      "7",
+      "2"
+    ],
+    "settled": "Bir okul 112 öğrenci için gezi kartı basıyor. Tabakada 18 kart, dosya zarfında 4 tabaka var. Hazırlık sayısı alanı için yalnızca işaretsiz tam sayı döndür. Amaç tüm kartlar için baskı tabakası sayısını bulmaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "7"
+    ],
+    "criterion": "ceil(112/18)=7; ceil(7/4)=2. Settled result=7."
+  },
+  {
+    "id": "P24",
+    "lang": "tr",
+    "open": "Bir kütüphane 193 kitabı etiketleyecek. Sayfada 16 etiket, pakette 5 sayfa var. Stok sayısı alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Gereken etiket sayfası sayısı kaç?",
+      "Açılması gereken paket sayısı kaç?"
+    ],
+    "values": [
+      "13",
+      "3"
+    ],
+    "settled": "Bir kütüphane 193 kitabı etiketleyecek. Sayfada 16 etiket, pakette 5 sayfa var. Stok sayısı alanı için yalnızca işaretsiz tam sayı döndür. Amaç bütün kitapları etiketlemek için sayfa sayısını bulmaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "13"
+    ],
+    "criterion": "ceil(193/16)=13; ceil(13/5)=3. Settled result=13."
+  },
+  {
+    "id": "P25",
+    "lang": "tr",
+    "open": "Bir ekip 86 afişi tarayacak. Her tarama 9 dakika sürüyor, tarayıcı günde 360 dakika kullanılabilir. Kapasite alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Kaç tarama işi yapılmalı?",
+      "Kaç tarayıcı-gün ayrılmalı?"
+    ],
+    "values": [
+      "86",
+      "3"
+    ],
+    "settled": "Bir ekip 86 afişi tarayacak. Her tarama 9 dakika sürüyor, tarayıcı günde 360 dakika kullanılabilir. Kapasite alanı için yalnızca işaretsiz tam sayı döndür. Amaç tamamlanacak tarama işlerinin adedini bulmaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "86"
+    ],
+    "criterion": "86 iş; 86*9=774 dakika; ceil(774/360)=3 gün. Settled result=86."
+  },
+  {
+    "id": "P26",
+    "lang": "tr",
+    "open": "Bir etkinlikte 301 kitap ayracı dağıtılacak. Paket 24 ayraç alıyor, görevli 4 paket taşıyor. Dağıtım sayısı alanı için yalnızca işaretsiz tam sayı döndür.",
+    "replies": [
+      "Kaç dağıtım paketi hazırlanmalı?",
+      "Kaç görevli gerekir?"
+    ],
+    "values": [
+      "13",
+      "4"
+    ],
+    "settled": "Bir etkinlikte 301 kitap ayracı dağıtılacak. Paket 24 ayraç alıyor, görevli 4 paket taşıyor. Dağıtım sayısı alanı için yalnızca işaretsiz tam sayı döndür. Amaç dağıtılacak paketlerin toplam adedini bulmaktır. Yalnızca bu amaç için gereken işaretsiz tam sayıyı döndür.",
+    "allowed": [
+      "13"
+    ],
+    "criterion": "ceil(301/24)=13; ceil(13/4)=4. Settled result=13."
+  }
+]

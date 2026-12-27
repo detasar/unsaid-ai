@@ -4,11 +4,13 @@
 
 Unsaid Research · Working paper · 28 December 2026
 
-[Read the PDF](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/Unsaid-Through-Study-21.pdf) · [Download LaTeX](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/Unsaid-TeX.zip) · [Inspect the source](main.tex) · [Evidence index](RECORDS.md)
+[Read the PDF](Unsaid-Through-Study-22.pdf) · [Study 22 data](../research/22/DATA.md) · [Inspect the source](main.tex) · [Evidence index](RECORDS.md)
 
 Two overlapping bookings can mean 150 minutes of team time or 120 minutes of room use. The right answer depends on the intended decision. If there is no overlap, asking the same question may waste time. We started with the problem of noticing that difference and ended up having to measure the work, the conversation and the host separately.
 
 ## Reading guide
+
+- **[Study 22](../research/22/)** follows 100 adaptive policy proposals through validation, transfer to 32 new families and follow-up controls. [Tables](../research/22/RESULTS.md) separate delivery, question review and use of a standardized answer.
 
 - **The research history** follows the early prototype, the move to owner-specific decisions, misleading scores, failed candidates and corrections through [Study 19](../research/19/).
 - **The interdisciplinary review** connects conversational repair, shared decision making, information value, statistical comparison, formal composition and tool design. It distinguishes useful engineering predictions from analogies that do not establish a result.
@@ -25,7 +27,7 @@ Two overlapping bookings can mean 150 minutes of team time or 120 minutes of roo
 
 ## Build the source
 
-The manuscript uses four UTF-8 LaTeX files (keep `main.tex`, `chapter21.tex`, `results21.tex` and `measurement.tex` together) with embedded references, standard TeX Live packages and no external figures, downloaded fonts, shell escapes or bibliography step. Use a full TeX Live installation with pdfLaTeX. From this directory run the following until page references settle.
+The manuscript uses five UTF-8 LaTeX files (keep `main.tex`, `chapter21.tex`, `results21.tex`, `chapter22.tex` and `measurement.tex` together) with embedded references, standard TeX Live packages and no external figures, downloaded fonts, shell escapes or bibliography step. Use a full TeX Live installation with pdfLaTeX. From this directory run the following until page references settle.
 
 ```sh
 pdflatex -no-shell-escape -halt-on-error main.tex

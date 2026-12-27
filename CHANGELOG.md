@@ -1,5 +1,9 @@
 # Changelog
 
+## Research update · 28 December 2026
+
+- Published [Study 22](research/22/) with the 100-step BLITS trace, primary comparison, evaluator checks, transfer results and working paper. The challenger missed the advancement criteria. Runtime, installable skill, downloads and saved choices stay at 0.8.0.
+
 ## 0.8.0 · 28 December 2026
 
 - Added terminal first use, three optional presets, stage editing and a setup hint for compatible MCP hosts. Existing profiles remain in place. No default sensitivity changes.

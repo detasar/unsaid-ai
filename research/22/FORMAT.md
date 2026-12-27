@@ -1,0 +1,7 @@
+# Is the format constraint hiding the decision?
+
+This is the last diagnostic of this study. It was specified while the computation run was in flight, after the menu and integer results and before any computation success counts were read. The computation requests include an integer-only directive in the brief. The common harness allows a question before final output. Obeying the narrower instruction can therefore look like poor discovery.
+
+Use [one deterministic change](format_probe.py) to leave the integer contract in the common interface and remove its repetition inside the brief. Retain purpose, values, replies and keys. Use the same actors, arms, both states, two runs and diagnostic thirds. Freeze text before inference. Focus on the number of open contacts and the effect on full passes, including a masked question check. These rows are correlated with the computation test, not extra independent families.
+
+The arithmetic bank remains a narrow test of planning counts. In all 26 cases the settled variant selects the first world. The assistant sees neither the world order nor the alternatives. Some names suggest one interpretation more strongly. The scripted replies can resemble new requests. A zero-loss strategy that asks every time is unavailable because the settled version penalizes needless contact. A format effect in this interface is not a license to ignore an explicit user instruction.

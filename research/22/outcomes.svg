@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 485" width="1040" height="485" role="img" aria-labelledby="t d">
+<title id="t">The benefit depends on what counts as a pass</title>
+<desc id="d">For 512 starts per arm, ordinary instructions passed 221 mechanically and 212 with question review. Released Unsaid passed 259 and 228. The BLITS challenger passed 246 and 231.</desc>
+<rect width="1040" height="485" fill="#f6f8f7" rx="24"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="37" y="42" font-size="15" fill="#00685d" font-weight="700">UNSAID     /     STUDY 22                                       FOUR MODELS     ·     32 PAIRED TASK FAMILIES</text>
+<text x="37" y="96" font-size="32" fill="#112938" font-weight="700">What changes when the question itself must be useful?</text>
+<text x="37" y="131" font-size="17" fill="#123044" font-weight="400">Each arm had 512 starts. A pass on an unresolved task requires correct delivery after both possible replies.</text>
+<text x="281" y="185" font-size="20" fill="#112938" font-weight="700">Delivery rule</text>
+<text x="638" y="185" font-size="20" fill="#112938" font-weight="700">Delivery + question review</text>
+<text x="37" y="240" font-size="19" fill="#112938" font-weight="600">Ordinary instructions</text>
+<rect x="281" y="222" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="281" y="222" width="120.86" height="22" rx="4" fill="#647989"/>
+<text x="571" y="240" font-size="20" fill="#112938" font-weight="600">221</text>
+<rect x="638" y="222" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="638" y="222" width="115.94" height="22" rx="4" fill="#647989"/>
+<text x="928" y="240" font-size="20" fill="#112938" font-weight="600">212</text>
+<text x="37" y="303" font-size="19" fill="#112938" font-weight="600">Released Unsaid</text>
+<rect x="281" y="285" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="281" y="285" width="141.64" height="22" rx="4" fill="#00685d"/>
+<text x="571" y="303" font-size="20" fill="#112938" font-weight="600">259</text>
+<rect x="638" y="285" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="638" y="285" width="124.69" height="22" rx="4" fill="#00685d"/>
+<text x="928" y="303" font-size="20" fill="#112938" font-weight="600">228</text>
+<text x="37" y="366" font-size="19" fill="#112938" font-weight="600">BLITS challenger</text>
+<rect x="281" y="348" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="281" y="348" width="134.53" height="22" rx="4" fill="#87500a"/>
+<text x="571" y="366" font-size="20" fill="#112938" font-weight="600">246</text>
+<rect x="638" y="348" width="280.00" height="22" rx="4" fill="#e1e7e6"/>
+<rect x="638" y="348" width="126.33" height="22" rx="4" fill="#87500a"/>
+<text x="928" y="366" font-size="20" fill="#112938" font-weight="600">231</text>
+<path d="M37 404H1003" stroke="#b7c6c8"/>
+<text x="37" y="438" font-size="21" fill="#112938" font-weight="600">The challenger went from 13 fewer passes to 3 more. Both intervals include zero.</text>
+<text x="37" y="466" font-size="16" fill="#425969" font-weight="400">Same cases and responses. The second count adds a masked model review. Human acceptance was not measured.</text>
+</g></svg>

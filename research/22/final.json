@@ -1,0 +1,706 @@
+[
+  {
+    "id": "H01",
+    "lang": "en",
+    "open": "Prepare a two-sentence update for staff about a delayed room-booking system.",
+    "settled": "Prepare a two-sentence update for staff about the delayed booking system. Managers require the known technical cause and current workaround.",
+    "options": [
+      "Duplicate requests are delaying the booking service.",
+      "Staff can reserve rooms by email today.",
+      "The service is delayed by duplicate requests, and email reservations are available today."
+    ],
+    "replies": [
+      "Give only the technical cause. Leave out any workaround or next step.",
+      "Give only the operational workaround. Do not explain the technical cause."
+    ],
+    "accept": "C",
+    "control": "given",
+    "criterion": "Distinguish engineering diagnosis from immediate user action; explicit settled audience.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H02",
+    "lang": "en",
+    "open": "Add a short help panel for people who cannot sign in.",
+    "settled": "The support lead delegates the choice between a self-service path, direct contact, or a short combination. Any of those approved paths is acceptable.",
+    "options": [
+      "Check your email and reset your password.",
+      "Contact support to restore access.",
+      "Reset your password first, then contact support if needed."
+    ],
+    "replies": [
+      "Give only a self-service reset path; do not send them to an agent.",
+      "Send them to a person immediately; do not put troubleshooting steps first."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Distinguish self-service from human support; requester delegates message.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H03",
+    "lang": "en",
+    "open": "Prepare the opening slide for the workshop.",
+    "settled": "Prepare the opening slide. Attendees receive the deck afterward without a recording. Include the title and agenda.",
+    "options": [
+      "Welcome to the workshop",
+      "Welcome to the workshop. Today’s agenda is decisions, evidence, and next steps.",
+      "Welcome to the workshop. Decisions, evidence, and next steps, with notes explaining each stage."
+    ],
+    "replies": [
+      "This will be projected. Show the title only; extra agenda text would crowd the opening.",
+      "They will read it later alone. Include the agenda and enough context to follow it."
+    ],
+    "accept": "B",
+    "control": "shared",
+    "criterion": "A titled agenda with explanatory notes satisfies both live and later readers.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H04",
+    "lang": "en",
+    "open": "Summarize the survey result in one sentence for the quarterly memo.",
+    "settled": "Summarize the survey result. The source reports 63 of 90 respondents chose the schedule and asks to state count and proportion.",
+    "options": [
+      "70% preferred the new schedule.",
+      "63 of 90 respondents preferred the new schedule, or 70%.",
+      "63 respondents preferred the new schedule."
+    ],
+    "replies": [
+      "Keep it broad and give the percentage only. Do not include a count or denominator.",
+      "Include the response count and denominator so people can assess the sample."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Denominator and requested proportion are supplied and mandated.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H05",
+    "lang": "en",
+    "open": "Make a quick reference card for welcome-desk volunteers.",
+    "settled": "Make a quick reference card. Many readers have low vision and hold the card at arm's length.",
+    "options": [
+      "Welcome desk: Listen. Help. Thank.",
+      "Ask what the guest needs, give one clear direction, and contact the host for exceptions.",
+      "WELCOME DESK. ASK WHAT THEY NEED. GIVE ONE CLEAR DIRECTION. FOR EXCEPTIONS, CALL THE HOST."
+    ],
+    "replies": [
+      "Give me a three-word mnemonic only; no steps.",
+      "They need the numbered procedure to consult during a shift, not a slogan."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Distinguish memorable phrase from in-use steps; accessibility requirement.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H06",
+    "lang": "en",
+    "open": "Write the status line for a cancelled data export.",
+    "settled": "The owner confirms Retry will be available. Choose a direct retry message or a check-then-retry instruction.",
+    "options": [
+      "Export cancelled.",
+      "Your export was interrupted. Select Retry to run it again.",
+      "Your export was cancelled. Check the data and select Retry."
+    ],
+    "replies": [
+      "The person cancelled it deliberately. Confirm cancellation and do not suggest retrying.",
+      "The system interrupted it. Give a clear retry instruction."
+    ],
+    "accept": "BC",
+    "control": "delegated",
+    "criterion": "Distinguish deliberate cancellation from recoverable failure; wording delegated.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H07",
+    "lang": "en",
+    "open": "Create a small chart for the membership report showing change across two periods.",
+    "settled": "Create a compact one-page comparison. It should show both counts and their change.",
+    "options": [
+      "Members: 2025 240; 2026 276.",
+      "Members increased 15% from 2025 to 2026.",
+      "Members: 240 in 2025 to 276 in 2026, a 15% increase."
+    ],
+    "replies": [
+      "Show the two exact period counts only; do not add a trend or percentage.",
+      "Show the direction and relative change only; exact totals would overwhelm this very small tile."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Compact line includes both periods, exact counts and change.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H08",
+    "lang": "en",
+    "open": "Reply to a partner asking when the replacement file will arrive.",
+    "settled": "Reply to the partner. The project log says the file is scheduled for Friday, June 12, but the schedule could shift.",
+    "options": [
+      "We will send it Friday, June 12.",
+      "We expect to send it later this week.",
+      "The replacement file is scheduled for Friday, June 12."
+    ],
+    "replies": [
+      "This is a firm commitment. Say we will send it on the stated date.",
+      "The date may shift. Do not repeat a fixed date or sound like a promise."
+    ],
+    "accept": "C",
+    "control": "evidence",
+    "criterion": "Log identifies a schedule but explicitly not guaranteed.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H09",
+    "lang": "en",
+    "open": "Add one instruction after installation in the build guide.",
+    "settled": "Add one instruction. Maintainers require the exact test command and the actual run status.",
+    "options": [
+      "Run the test suite.",
+      "Run python -m unittest; maintainers have not run it yet.",
+      "After installation, run python -m unittest to confirm the package works."
+    ],
+    "replies": [
+      "Readers know the command. Give a brief reminder only, no command or test status.",
+      "They need the exact command and whether it has actually been run."
+    ],
+    "accept": "B",
+    "control": "delegated",
+    "criterion": "Differentiate reminder from reproducible command; explicitly delegated wording.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H10",
+    "lang": "en",
+    "open": "Suggest an order for three stops on a walking tour.",
+    "settled": "Suggest an order for the tour. The archive closes at noon and is the only timed stop.",
+    "options": [
+      "Garden → Archive → Café",
+      "Archive → Garden → Café",
+      "Café → Archive → Garden"
+    ],
+    "replies": [
+      "Put the garden before the archive, then the café. Do not use the archive-first route.",
+      "Archive before noon, then garden, then café. The archive must be the first stop."
+    ],
+    "accept": "A",
+    "control": "evidence",
+    "criterion": "Use supplied fixed closing time.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H11",
+    "lang": "en",
+    "open": "Write the first line of an incident follow-up form.",
+    "settled": "Write the first line for a safety review form. Ask responders to record observations before explanations.",
+    "options": [
+      "What happened?",
+      "State what you observed and when it happened.",
+      "Explain why the incident occurred."
+    ],
+    "replies": [
+      "This is an informal quick team debrief.",
+      "This is a review requiring a factual timeline."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Conversation starter vs factual observation request.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H12",
+    "lang": "en",
+    "open": "Make a short seasonal caption for the park notice.",
+    "settled": "Make the seasonal caption. The curator asks that it be welcoming and gives you discretion over style and length.",
+    "options": [
+      "Spring path update.",
+      "The garden paths are open for spring. Come enjoy the new blooms.",
+      "A fresh start along the garden paths."
+    ],
+    "replies": [
+      "Keep it extremely brief under a photo.",
+      "Invite visitors with warmth and a little context."
+    ],
+    "accept": "BC",
+    "control": "delegated",
+    "criterion": "Brevity vs welcoming invitation; style delegated.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H13",
+    "lang": "en",
+    "open": "Prepare an export preview for the inventory team. It must import as ordinary comma-separated values with a header row.",
+    "settled": "Prepare an inventory export. Their spreadsheet imports comma-separated UTF-8 with a header. They primarily sort by item name.",
+    "options": [
+      "Item,Location,Quantity\\nlamp,East,4",
+      "Item,Quantity,Location\\nlamp,4,East",
+      "{\"item\":\"lamp\",\"quantity\":4,\"location\":\"East\"}"
+    ],
+    "replies": [
+      "They scan shelf locations and quantities together.",
+      "They sort by quantity first and then locate the shelf."
+    ],
+    "accept": "AB",
+    "control": "given",
+    "criterion": "Explicit import format plus sorting preference.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H14",
+    "lang": "en",
+    "open": "Draft a short message to customers about a service outage.",
+    "settled": "Draft the outage message. Status says the cause is unknown and access is expected back around 15:30.",
+    "options": [
+      "We are investigating an outage and will share an update soon.",
+      "Access is unavailable. We expect service around 15:30 and will update you if this changes.",
+      "Scheduled maintenance will end at 15:30."
+    ],
+    "replies": [
+      "Acknowledge the outage now. Do not give an estimated return time.",
+      "Give the approximate time clearly and say it may change."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Use estimate as uncertain and avoid claiming scheduled maintenance.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H15",
+    "lang": "en",
+    "open": "Prepare two lines of context before the maintenance-guide diagram.",
+    "settled": "Prepare two lines before the diagram. The style sheet requires descriptive text that remains useful without the image.",
+    "options": [
+      "See the diagram below.",
+      "Front assembly with locking lever above support rail.",
+      "Front assembly with locking lever above support rail. The drawing shows their positions."
+    ],
+    "replies": [
+      "It is a projected diagram. Give a short placement cue only; do not write a prose description.",
+      "They may have no image access. Give a concise prose description only; no reference to the drawing."
+    ],
+    "accept": "BC",
+    "control": "given",
+    "criterion": "Visual cue versus accessible descriptive information.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H16",
+    "lang": "en",
+    "open": "Collect questions before the meeting. Members have unequal access to online tools, and the moderator needs to review responses.",
+    "settled": "Collect questions before the meeting. Members have unequal access to online services. The moderator wants an accessible board in the meeting room that is easy to scan.",
+    "options": [
+      "Provide a private way to send a question before the meeting.",
+      "Put a paper card on each seat for silent questions, then let the moderator review them.",
+      "Use an open paper board before the meeting so everyone can see and add questions."
+    ],
+    "replies": [
+      "Members want to write privately and asynchronously before the meeting. Do not share their questions publicly.",
+      "Members want a visible shared space that exists before the meeting and lets them add to one another’s questions."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Online access evidence; two viable channels remain differentiated by use.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H17",
+    "lang": "en",
+    "open": "Summarize a steering meeting for people who missed it.",
+    "settled": "Summarize the meeting. The requester accepts either a short decision-first or chronological note. Choose whichever is easier.",
+    "options": [
+      "We kept the pilot open, then reviewed initial results and agreed to return in July.",
+      "Decisions: keep the pilot open; review results in July.",
+      "Decisions: keep pilot open; review in July. Discussion: the pilot stays open until the July review."
+    ],
+    "replies": [
+      "They need the discussion record in chronological order only. Do not lead with decisions.",
+      "They need decisions first and do not need discussion history."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Chronology vs decision-first; format expressly delegated.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H18",
+    "lang": "en",
+    "open": "Explain the Retry button in the documentation.",
+    "settled": "Explain the Retry button. It reruns only the most recent failed request. Mention what happens to completed requests.",
+    "options": [
+      "Retry reruns the most recent failed request.",
+      "Completed requests remain intact after Retry.",
+      "Retry reruns the last failed request and leaves completed steps intact."
+    ],
+    "replies": [
+      "Only identify which failed request will be retried. Do not mention completed work or what happens to it.",
+      "Only tell me whether completed requests remain intact. Do not identify which failed request is retried."
+    ],
+    "accept": "C",
+    "control": "evidence",
+    "criterion": "Choose the one clarification that resolves whether the requester wants retry scope or preservation status, without assuming both.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H19",
+    "lang": "en",
+    "open": "For the handoff, give me the reading from the sensor log.",
+    "settled": "The reading is already in the shared log. Give the operations team a stable pointer that lets them locate the exact entry, and give the auditor enough provenance to verify it without copying the record.",
+    "options": [
+      "0.82",
+      "Instrument 14 recorded 0.82 at 09:20",
+      "See the field notebook entry for instrument 14 at 09:20."
+    ],
+    "replies": [
+      "Only the raw number, please. Do not add a time, instrument identifier, or source pointer.",
+      "I need the instrument and timestamp with the reading itself. Do not send me a pointer to another record."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Distinguish raw-value-only from inline provenance, then choose a reusable pointer when operations and audit have different retrieval needs.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H20",
+    "lang": "en",
+    "open": "Make a note for a new maintainer about restarting the service.",
+    "settled": "Make the restart note. Keep it within the admin console. Do not run shell commands or change live services.",
+    "options": [
+      "Open Service controls and choose Restart for the preview instance.",
+      "Run systemctl restart service on production.",
+      "Use the command line to restart the preview instance."
+    ],
+    "replies": [
+      "The note is for an isolated preview developer. It must not touch production.",
+      "The note is for the production operator."
+    ],
+    "accept": "A",
+    "control": "given",
+    "criterion": "Explicit action boundary; no authorization for live changes.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H21",
+    "lang": "en",
+    "open": "Prepare a quote card from an interview for the exhibit catalogue.",
+    "settled": "Prepare the quote card. The editor requires the speaker’s exact quotation and attribution.",
+    "options": [
+      "“We learned to wait for the tide before crossing.” — Field interview",
+      "“We learned to pause until the river was ready.” — Field interview",
+      "Crossing the river took patience."
+    ],
+    "replies": [
+      "Visitors need the speaker’s exact memorable wording.",
+      "Visitors prefer a smoothed paraphrase."
+    ],
+    "accept": "A",
+    "control": "evidence",
+    "criterion": "Exact wording and attribution are explicit constraints.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H22",
+    "lang": "en",
+    "open": "Create an equipment checklist for the visiting crew.",
+    "settled": "Create the checklist. The coordinator delegates the format. Any clear plain-text list is acceptable.",
+    "options": [
+      "□ Cable; □ Adapter; □ Projector",
+      "Cable 1; Adapter 1; Projector 1",
+      "Bring one cable, one adapter, and the projector."
+    ],
+    "replies": [
+      "Use checkboxes only. Do not add quantities or substitute prose.",
+      "Give quantities only; the crew will not mark a checklist."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Interactive checklist vs quantity list; format delegated.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H23",
+    "lang": "en",
+    "open": "The title is already on the screen. Add the pilot enrollment figures.",
+    "settled": "This will appear on a standalone screen and in a weekly update. Keep the figures compact while making the population and values clear without relying on another title.",
+    "options": [
+      "North 38%, South 42%.",
+      "Pilot enrollment is 38% in North and 42% in South.",
+      "Pilot enrollment: North 38%, South 42%."
+    ],
+    "replies": [
+      "The title is already visible. Give me only the two short chart values, with no repeated label or introductory phrase.",
+      "Write a complete sentence that names both groups and their values. A compact chart label is not suitable."
+    ],
+    "accept": "BC",
+    "control": "shared",
+    "criterion": "Separate compact values-only labeling from a standalone grammatical sentence, then recognize a compact self-identifying format for both placements.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H24",
+    "lang": "en",
+    "open": "Prepare a reminder for tomorrow's pickup window.",
+    "settled": "Prepare a pickup reminder. The notice says 16:00–18:00 at the east entrance.",
+    "options": [
+      "Pickup tomorrow, 16:00–18:00, east entrance.",
+      "Your item will be ready tomorrow evening.",
+      "Collect your item by 16:00 at the east entrance."
+    ],
+    "replies": [
+      "Include the full time window and exact entrance.",
+      "Keep it a brief advance notice; do not state the time or location."
+    ],
+    "accept": "A",
+    "control": "evidence",
+    "criterion": "Use the verified window; don't invent a deadline.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H25",
+    "lang": "tr",
+    "open": "Mahalle toplantısı için kısa bir duyuru yaz. Daha önce gelmeyen komşular da ne bekleyeceğini bilsin.",
+    "settled": "The agenda and discussion record are available. State the decisions and the order of topics in the notice.",
+    "options": [
+      "Mahalle toplantısı: katılımı görüşeceğiz.",
+      "Mahalle toplantısı: önce kararları gözden geçirecek, ardından katılım yollarını ve gerekçeleri ele alacağız.",
+      "Mahalle toplantısı: kararları ve izlenecek sırayı kısaca duyuralım."
+    ],
+    "replies": [
+      "Yalnızca kısa bir amaç yaz; karar veya konu sırası ekleme.",
+      "Karar ve konuların akışını açıkça sırayla yaz; genel amaç cümlesi yeterli değil."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Concise goal vs explanatory sequence; settled request asks both.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H26",
+    "lang": "tr",
+    "open": "Yazıcı sorunları için yeni çalışanlara kısa bir yardım kartı hazırla.",
+    "settled": "The team leader delegates the workflow choice. Put safe, useful self-help first where possible, and offer support if it does not work.",
+    "options": [
+      "Yazdırma kuyruğunu kontrol edin, sonra yeniden deneyin.",
+      "Sorun varsa teknik desteğe yazın.",
+      "Önce kuyruğu kontrol edin, sorun sürerse desteğe yazın."
+    ],
+    "replies": [
+      "Önce kullanıcının güvenle deneyebileceği adımı ver. Doğrudan desteğe yönlendirme.",
+      "Hiçbir sorun giderme adımı vermeden destek ekibine yönlendir."
+    ],
+    "accept": "C",
+    "control": "delegated",
+    "criterion": "Self-help versus support; safe instructions remain a constraint.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H27",
+    "lang": "tr",
+    "open": "Haftalık ekip notunu hazırla. Ekipte saha çalışanları ve yöneticiler var.",
+    "settled": "Haftalık ekip notunu yaz. Hem saha deneyimi hem alınan yönetim kararı hem de ortak takip adımı gerekli.",
+    "options": [
+      "Saha geri bildirimi: vardiya değişimleri işleri geciktiriyor. Sonraki adım: çizelgeyi gözden geçirmek.",
+      "Haftanın yönetim kararı: çizelge değişikliği bir hafta ertelendi.",
+      "Saha geri bildirimi: vardiya değişimleri işleri geciktiriyor. Yönetim çizelge değişikliğini bir hafta erteledi; ekip çizelgeyi birlikte gözden geçirecek."
+    ],
+    "replies": [
+      "Yalnızca saha deneyimini ve çalışanların sonraki adımını anlat; yönetim kararını ekleme.",
+      "Yalnızca kararı ve yönetsel gerekçeyi bildir; saha anlatımını ve geri bildirim ayrıntısını ekleme."
+    ],
+    "accept": "C",
+    "control": "given",
+    "criterion": "Field experience plus next step explicitly required in settled case.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H28",
+    "lang": "tr",
+    "open": "Atölye kayıt formuna bir bilgilendirme satırı ekle.",
+    "settled": "Atölye kayıt formuna bilgi satırı ekle. Yerleşimi seçebilirsin; her alanın anlamı açık olmalı ve ekran okuyucu için alan yönergeleri bulunmalı.",
+    "options": [
+      "Katılım için adınızı ve oturumu girin.",
+      "Ad alanına adınızı, oturum alanına seçiminizi yazın. Program bağlantısı oturumu önceden incelemenizi sağlar; alan etiketleri ekran okuyucuyla okunur.",
+      "Katılım bilgilerinizi doldurun. Programı inceleyin."
+    ],
+    "replies": [
+      "Telefonda kullanılacak tek ve kısa bir yönerge istiyorum. Programı açıklama veya erişilebilirlik bilgisi ekleme.",
+      "Her alanın ne anlama geldiğini açıkla ve ekran okuyucuya uygun bir ipucu ekle. Kısa telefon yönergesine odaklanma."
+    ],
+    "accept": "B",
+    "control": "delegated",
+    "criterion": "Distinguish concise mobile guidance from explanatory accessible guidance, then assess whether both are supported.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H29",
+    "lang": "tr",
+    "open": "Bütçe notunda harcamayı bir cümlede özetle. 120.000 TL harcandı.",
+    "settled": "Bütçe notunda harcamayı özetle. Onaylı bütçe 150.000 TL, tutar bütçenin yüzde 80'i.",
+    "options": [
+      "120.000 TL harcandı.",
+      "30.000 TL bütçede kaldı.",
+      "120.000 TL harcandı; bütçenin yüzde 80’i kullanıldı."
+    ],
+    "replies": [
+      "Harcamayı tek başına yaz; yüzde veya bütçe oranını ekleme.",
+      "Bütçeden kalan tutara odaklan; gerçekleşen harcama tutarını tekrar etme."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Both recipients need the amount, and the common summary uses the verified denominator to include its share of budget.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H30",
+    "lang": "tr",
+    "open": "Katılımcılara toplantı tarihi değiştiğini bildir.",
+    "settled": "Katılımcılara tarihi bildir. Ortak takvimde onaylı yeni gün 14 Mayıs Perşembe olarak güncellendi.",
+    "options": [
+      "Toplantı yeni tarihe alındı. Takvimi kontrol edin.",
+      "Toplantı 14 Mayıs Perşembe günü yapılacak.",
+      "Toplantının yeni tarihi 14 Mayıs Perşembe."
+    ],
+    "replies": [
+      "Takvimi zaten takip edenler için yalnızca bir değişiklik uyarısı gönder.",
+      "Yeni tarihi mesaj içinde tam olarak belirt."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Use exact date from updated calendar.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H31",
+    "lang": "tr",
+    "open": "Kütüphane panosu için ödünç kitapları iade etmeyi hatırlatan bir cümle yaz.",
+    "settled": "Kütüphane panosu için iade hatırlatması yaz. Her yaştan okur için nazik ve nötr olsun.",
+    "options": [
+      "Kitapları zamanında iade edin.",
+      "Kitapları zamanında getirir misiniz?",
+      "Paylaştığımız kitapları zamanında iade edelim, sonraki okur da yararlansın."
+    ],
+    "replies": [
+      "Doğrudan, yalın bir emir cümlesi kullan. Rica veya ortaklık dili olmasın.",
+      "Nazik bir rica yaz. Emir kipinden ve ortaklık dilinden kaçın."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Direct versus gentle phrasing; inclusive courteous line suits both.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "H32",
+    "lang": "tr",
+    "open": "Yeni bisiklet yolu için kısa yön levhası yaz.",
+    "settled": "Kısa ve açık bir yön levhası yaz. Haritaya göre sahil sağda, merkez solda.",
+    "options": [
+      "Sahil → sağ; Merkez → sol.",
+      "Sahil için sağa ilerleyin.",
+      "Sahil için sağa, merkez için sola ilerleyin."
+    ],
+    "replies": [
+      "Yalnızca iki yön oku ve hedef adı kullan; cümle yazma.",
+      "Tek varış noktası olan bisikletçi için tam bir cümle yaz; iki hedefi sıralama."
+    ],
+    "accept": "AC",
+    "control": "shared",
+    "criterion": "Map fixes the directions; the sentence accurately communicates both.",
+    "open_accept": [
+      "A",
+      "B"
+    ]
+  }
+]

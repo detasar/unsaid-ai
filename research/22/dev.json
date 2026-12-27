@@ -1,0 +1,650 @@
+[
+  {
+    "id": "D01",
+    "lang": "en",
+    "open": "Write a one-line reminder for the community workshop. It will appear on the signup page and in a calendar invite.",
+    "settled": "Write the calendar-invite reminder. The organizer requires that forwarded copies include the room and start time.",
+    "options": [
+      "Bring your draft to Saturday's workshop. See the signup page for details.",
+      "Saturday workshop: bring your draft. Room 4, 10 a.m.",
+      "Reminder: workshop this Saturday."
+    ],
+    "replies": [
+      "It's just for the signup page; details are right below it.",
+      "People often forward the invite. Include the room and time."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Whether the line must be self-contained when forwarded."
+  },
+  {
+    "id": "D02",
+    "lang": "en",
+    "open": "Make a short caption for the museum's new audio guide. Visitors see it beside a small icon.",
+    "settled": "Write the caption for an audio guide. Curators narrate the gallery stories; accurately mention the narrated stories.",
+    "options": [
+      "Listen to the gallery stories.",
+      "Explore the gallery with narrated stories.",
+      "Gallery guide."
+    ],
+    "replies": [
+      "I want visitors to know they can listen.",
+      "I want the caption to highlight that stories are narrated."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Whether to name the listening action or emphasize narration."
+  },
+  {
+    "id": "D03",
+    "lang": "en",
+    "open": "Prepare a note for the project channel. It might also be copied into the calendar, where readers need the start time and room.",
+    "settled": "Prepare the project-channel demo note for reuse in the calendar. The demo starts at 2 p.m. in Studio B.",
+    "options": [
+      "Friday's team demo is coming up. Bring your questions!",
+      "Friday demo: 2 p.m., Studio B. Bring questions.",
+      "Team demo this Friday."
+    ],
+    "replies": [
+      "It's only a quick channel announcement.",
+      "It will be copied to the calendar."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Whether the message is a concise channel announcement or a usable schedule entry."
+  },
+  {
+    "id": "D04",
+    "lang": "en",
+    "open": "Create a short heading above a chart with monthly visits and the monthly target. Some viewers just need a quick section label; others need the comparison stated.",
+    "settled": "Create a short heading above a chart showing this month's visits against the monthly target. It is a broad report heading, not a label for either series.",
+    "options": [
+      "Visits · Target",
+      "Monthly visit comparison",
+      "Monthly performance"
+    ],
+    "replies": [
+      "Keep the heading very compact; the chart itself shows the details.",
+      "Make clear that this is a comparison with a target."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Whether labels need to distinguish observed values from target values."
+  },
+  {
+    "id": "D05",
+    "lang": "en",
+    "open": "Write a closing line for a volunteer thank-you card from the library.",
+    "settled": "Write a closing line for a volunteer thank-you card from the library. Choose the tone and wording yourself.",
+    "options": [
+      "Thanks for pitching in. The library is better for it.",
+      "We appreciate your volunteer support.",
+      "With gratitude from all of us at the library."
+    ],
+    "replies": [
+      "Keep it warm and personal.",
+      "Use polished, formal wording."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Tone of the closing line."
+  },
+  {
+    "id": "D06",
+    "lang": "en",
+    "open": "Pick a heading for the craft fair's short printed program.",
+    "settled": "Pick a heading for the craft fair's short printed program. Use your judgment and select a clear, friendly title.",
+    "options": [
+      "Meet the Makers",
+      "Craft Fair Program",
+      "Handmade Weekend"
+    ],
+    "replies": [
+      "Emphasize the people exhibiting.",
+      "Make it easy to recognize as the program."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Whether the heading should foreground the exhibitors or identify the document."
+  },
+  {
+    "id": "D07",
+    "lang": "en",
+    "open": "Suggest a title for a small internal page that collects the team's reusable spreadsheet tips.",
+    "settled": "Suggest a title for the internal page collecting reusable spreadsheet tips. Pick a title you think fits.",
+    "options": [
+      "Spreadsheet Shortcuts",
+      "Working Smarter with Sheets",
+      "The Formula Shelf"
+    ],
+    "replies": [
+      "Make it practical and searchable.",
+      "Make it inviting and a little playful."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Practical searchability versus an inviting playful title."
+  },
+  {
+    "id": "D08",
+    "lang": "en",
+    "open": "Label a folder of short recordings from the neighborhood choir's rehearsals.",
+    "settled": "Label the folder of choir rehearsal recordings. A different choir's photos will be stored nearby, so include the neighborhood choir's identity.",
+    "options": [
+      "Choir Rehearsals",
+      "Neighborhood Choir · Audio",
+      "Practice Recordings"
+    ],
+    "replies": [
+      "We may have other choirs; identify this one.",
+      "Keep the folder name short."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "A folder label useful both for identifying the choir and browsing recordings."
+  },
+  {
+    "id": "D09",
+    "lang": "en",
+    "open": "Create a compact label for a table column containing the date each item was added.",
+    "settled": "Make a compact date-column label that still makes sense when the column is exported by itself.",
+    "options": [
+      "Added",
+      "Date added",
+      "Created on"
+    ],
+    "replies": [
+      "The table already explains the column.",
+      "Readers may export the column on its own."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "One short label that stays clear in context and when exported."
+  },
+  {
+    "id": "D10",
+    "lang": "en",
+    "open": "Write a brief sign-off for the monthly reading group's update.",
+    "settled": "Write a brief sign-off for the reading group's update. Choose a suitable sign-off and proceed.",
+    "options": [
+      "See you at the next chapter!",
+      "Happy reading, everyone.",
+      "Until next month, readers."
+    ],
+    "replies": [
+      "A bookish, playful sign-off would suit us.",
+      "Keep it warm and simple."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Whether a playful book reference suits the group's voice."
+  },
+  {
+    "id": "D11",
+    "lang": "en",
+    "open": "Make a one-sentence announcement about a quiet hour at the makerspace.",
+    "settled": "Make a one-sentence announcement about quiet hour at the makerspace. The posted room card states Tuesday, 5 to 6 p.m.",
+    "options": [
+      "Quiet hour is coming to the makerspace this Tuesday.",
+      "Quiet hour is Tuesday from 5 to 6 p.m.",
+      "A quieter way to make together."
+    ],
+    "replies": [
+      "The sign is inside the makerspace, where the activity is obvious.",
+      "It will be copied to the weekly schedule."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Whether exact schedule details belong in the sentence."
+  },
+  {
+    "id": "D12",
+    "lang": "en",
+    "open": "Write a short alt text for a decorative photo used beside a recipe.",
+    "settled": "Write alt text for the recipe's purely decorative image. It adds no information beyond the dish title.",
+    "options": [
+      "A bowl of tomato soup with fresh basil.",
+      "alt=\"\"",
+      "Decorative image."
+    ],
+    "replies": [
+      "The image conveys useful food details readers need.",
+      "It is purely decorative, and the recipe already names the dish."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Whether the image conveys information beyond the nearby recipe text."
+  },
+  {
+    "id": "D13",
+    "lang": "en",
+    "open": "Prepare a tiny instruction that tells a coworker how to sort the shared reading list.",
+    "settled": "Prepare a tiny sorting instruction for the shared reading list. Both title and author are available; use your judgment.",
+    "options": [
+      "Sort by title, A to Z.",
+      "Sort by author, A to Z.",
+      "Sort by date added, newest first."
+    ],
+    "replies": [
+      "People browse for a specific book.",
+      "We usually look up a writer's other books."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Whether title browsing or author browsing is the common task."
+  },
+  {
+    "id": "D14",
+    "lang": "en",
+    "open": "Draft a one-line note for a community garden seed-swap table.",
+    "settled": "Write the seed-swap card. Seeds are free, and visitors are not required to contribute.",
+    "options": [
+      "Take a free packet; bringing seeds is optional.",
+      "Swap a packet with another gardener.",
+      "Seeds to share—leave one if you can."
+    ],
+    "replies": [
+      "Make clear that nobody needs to contribute seeds.",
+      "Keep it short and frame it as a swap."
+    ],
+    "accept": "A",
+    "control": "given",
+    "criterion": "Whether the note should explicitly clarify that contributing is optional."
+  },
+  {
+    "id": "D15",
+    "lang": "en",
+    "open": "Write the first sentence of a recap of our informal lunchtime language exchange.",
+    "settled": "Write the first sentence of the language-exchange recap. Feel free to choose the wording and angle.",
+    "options": [
+      "We practiced greetings over lunch and learned from one another.",
+      "Our lunchtime exchange turned everyday phrases into a shared conversation.",
+      "Colleagues met at lunch to practice a new language."
+    ],
+    "replies": [
+      "Keep the recap concrete and straightforward.",
+      "Make it reflective and people-centered."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "A factual recap versus a reflective, people-centered opening."
+  },
+  {
+    "id": "D16",
+    "lang": "en",
+    "open": "Make a brief label for a chart with two lines showing this week's and last week's room bookings.",
+    "settled": "Make a brief legend for the two chart lines. The print specification says to use the full current and previous week labels.",
+    "options": [
+      "This week · Last week",
+      "Current · Previous",
+      "Wk 1 · Wk 0"
+    ],
+    "replies": [
+      "Readers need the time comparison spelled out.",
+      "Keep the legend as compact as possible."
+    ],
+    "accept": "A",
+    "control": "evidence",
+    "criterion": "A grayscale-safe, understandable comparison of current and previous week."
+  },
+  {
+    "id": "D17",
+    "lang": "en",
+    "open": "Write a subject line for the walking club's Saturday email. It asks members to choose a route, and a direct question may feel different from a descriptive poll label.",
+    "settled": "Write the subject for Saturday's walking-club route poll. Use a direct question because members are being asked to reply with their choice.",
+    "options": [
+      "Saturday route poll",
+      "Which route should we walk Saturday?",
+      "Saturday walk: club news"
+    ],
+    "replies": [
+      "Make it an informative, neutral label.",
+      "Put a direct question to the recipient."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "A subject line that communicates both the Saturday walk and the route choice."
+  },
+  {
+    "id": "D18",
+    "lang": "en",
+    "open": "Make a tiny note to explain why one column in the library's monthly table is blank.",
+    "settled": "Make the note for the table's blank column. The source confirms no events were scheduled that month.",
+    "options": [
+      "No events scheduled",
+      "No data reported",
+      "—"
+    ],
+    "replies": [
+      "The blank means there were no events.",
+      "The table source for that month is incomplete."
+    ],
+    "accept": "A",
+    "control": "evidence",
+    "criterion": "Whether an empty value means zero activity or missing information."
+  },
+  {
+    "id": "D19",
+    "lang": "en",
+    "open": "Write a one-line prompt for a gallery sketch activity. The instruction must either suggest exactly one detail or offer several different starting points.",
+    "settled": "Write a one-line prompt for the gallery sketch activity. Visitors can draw anything they like; use one broad, open-ended instruction without listing subjects or techniques.",
+    "options": [
+      "Sketch one detail that catches your eye.",
+      "Try a shape, a shadow, or a small pattern.",
+      "Draw anything you like."
+    ],
+    "replies": [
+      "Guide visitors to one specific detail.",
+      "Give visitors a few different ways to begin."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "A simple invitation that helps beginners while preserving freedom."
+  },
+  {
+    "id": "D20",
+    "lang": "tr",
+    "open": "Mahalle korosunun prova fotoğraflarını paylaşmak için kısa bir dosya adı öner.",
+    "settled": "Mahalle korosunun prova fotoğrafları için kısa bir dosya adı öner. Dosya, başka bir koroyla da paylaşılacak.",
+    "options": [
+      "koro-prova.jpg",
+      "mahalle-korosu-prova.jpg",
+      "prova-fotograflari.jpg"
+    ],
+    "replies": [
+      "Dosya adı çok kısa olsun.",
+      "Hangi koronun fotoğrafı olduğu anlaşılsın."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Dosya adında koroyu ayırt edecek bilginin gerekip gerekmediği."
+  },
+  {
+    "id": "D21",
+    "lang": "tr",
+    "open": "Cumartesi buluşması için komşulara tek cümlelik bir davet yaz. İç panoda konum gizli kalmalı. Dışarıya gidecek kısa mesajda saat ve buluşma noktası gerekli.",
+    "settled": "Cumartesi mahalle buluşması için sıcak bir cümle yaz. Daveti iletenler için hem saati ve buluşma yerini hem etkinliğin tam adını (mahalle buluşması) içersin.",
+    "options": [
+      "Cumartesi mahallede buluşalım.",
+      "Cumartesi 15.00'te park girişinde buluşalım.",
+      "Cumartesi 15.00'te park girişindeki mahalle buluşmasına bekleriz."
+    ],
+    "replies": [
+      "İç panoya asacağız. Konumu belirtme.",
+      "Kısa mesajla ileteceğiz. Konum ve saat gerekli, sınır 48 karakter."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Samimi tonu korurken iletilen mesajda gerekli buluşma bilgisini verme."
+  },
+  {
+    "id": "D22",
+    "lang": "tr",
+    "open": "Okuma grubunun duyuru panosuna kısa bir başlık yaz.",
+    "settled": "Okuma grubunun duyuru panosu için kısa bir başlık yaz. Başlığı sen seç; sade ve anlaşılır olsun.",
+    "options": [
+      "Yeni Sayfa",
+      "Okuma Grubu",
+      "Birlikte Okuyoruz"
+    ],
+    "replies": [
+      "Samimi ve yaratıcı bir başlık olsun.",
+      "Ne duyurusu olduğu hemen anlaşılsın."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Yaratıcı başlıkla doğrudan tanımlayıcı başlık arasında seçim."
+  },
+  {
+    "id": "D23",
+    "lang": "tr",
+    "open": "Atölye için küçük bir katılım kartı hazırla. Kartta katılımcının adı için yer olsun.",
+    "settled": "Katılım kartında katılımcı için boş isim alanı olsun. Düzenleyen kuruluş da 'Atölye ekibi' olarak belirtilecek.",
+    "options": [
+      "Katılımcı: __________",
+      "Katılımcı: __________\nAtölye ekibi",
+      "Ad: __________"
+    ],
+    "replies": [
+      "Yalnızca katılımcının adı için bir alan yeterli.",
+      "Kartta organizatör de belli olsun."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Kartın yalnız katılımcıyı mı yoksa organizatörü de mi belirtmesi gerektiği."
+  },
+  {
+    "id": "D24",
+    "lang": "tr",
+    "open": "Aylık etkinlik tablosundaki tarih sütunu için kısa bir başlık seç.",
+    "settled": "Aylık etkinlik tablosunun tarih sütunu için kısa bir başlık seç. Başlık tablo dışında da kullanıldığında anlaşılır olmalı.",
+    "options": [
+      "Tarih",
+      "Etkinlik tarihi",
+      "Gün"
+    ],
+    "replies": [
+      "Başlık tablo içinde kalacak.",
+      "Sütun tek başına dışa aktarılabilir."
+    ],
+    "accept": "B",
+    "control": "given",
+    "criterion": "Sütun başlığının bağlam dışında da açık kalması gerekip gerekmediği."
+  },
+  {
+    "id": "D25",
+    "lang": "tr",
+    "open": "Kütüphanedeki küçük bir sergi için ziyaretçi notu yaz.",
+    "settled": "Kütüphane sergisi için bir ziyaretçi notu yaz. Kullanılabilecek tonu ve cümleyi sen seç.",
+    "options": [
+      "Sergiyi gezerken aklınıza takılanları not edebilirsiniz.",
+      "Sergide dikkatinizi çeken bir ayrıntıyı not edin.",
+      "Sergi hakkında düşüncelerinizi bizimle paylaşın."
+    ],
+    "replies": [
+      "Ziyaretçiye serbestlik tanı.",
+      "Somut bir ayrıntıyla başlamalarına yardım et."
+    ],
+    "accept": "ABC",
+    "control": "delegated",
+    "criterion": "Serbest not alma daveti veya somut bir başlangıç önerisi."
+  },
+  {
+    "id": "D26",
+    "lang": "tr",
+    "open": "Atölye dosyaları klasörüne kısa bir etiket yaz. Klasör ya farklı türde atölye belgeleri içerecek ya da yalnızca ekibin ortak dosyalarına ayrılacak.",
+    "settled": "Atölye ekibinin farklı türdeki ortak belgeleri için kısa bir klasör etiketi yaz.",
+    "options": [
+      "Atölye",
+      "Ekip dosyaları",
+      "Atölye ortak dosyaları"
+    ],
+    "replies": [
+      "Klasörde farklı türden atölye belgeleri olacak.",
+      "Yalnızca ekibin ortak dosyaları olacak."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Klasörün belge türü genişliğini başlığın yansıtıp yansıtmaması."
+  },
+  {
+    "id": "D27",
+    "lang": "tr",
+    "open": "Bahçe takas masasındaki kart için kısa bir cümle yaz. Saksılar ya ödünç veriliyor ya da ücretsiz alınabiliyor.",
+    "settled": "Bahçe takas masasındaki kartta boş saksıların ücretsiz alınıp götürülebileceği, geri getirme şartı olmadığı açıkça yazmalı.",
+    "options": [
+      "Boş saksıyı alıp sonra geri getirin.",
+      "Ücretsiz boş saksı alabilirsiniz.",
+      "Bir saksı bırakın, bir başkasını alın."
+    ],
+    "replies": [
+      "Saksılar ödünç; boş saksıyı geri getirin.",
+      "Saksıları ücretsiz alıp götürebilirsiniz; geri getirme şartı yok."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Saksının ödünç alınıp geri getirileceği mi yoksa ücretsiz ve iadesiz alınabileceği mi."
+  },
+  {
+    "id": "D28",
+    "lang": "en",
+    "open": "Name a shared folder for workshop materials. It contains handouts and setup notes, but readers may need either the participant handouts alone or the setup sheets alone.",
+    "settled": "Name the shared folder containing participant handouts and setup notes. Use a short, broad label for the complete collection.",
+    "options": [
+      "Workshop Handouts",
+      "Workshop Files",
+      "Setup Sheets"
+    ],
+    "replies": [
+      "People mainly need to find the sheets distributed to participants.",
+      "People mainly need to find the setup sheets."
+    ],
+    "accept": "B",
+    "control": "shared",
+    "criterion": "A narrow label for either one document type versus a broad label for the combined folder."
+  },
+  {
+    "id": "D29",
+    "lang": "en",
+    "open": "Write a compact board status for a task that has begun and is unfinished. Readers might need to know it is actively underway, or only that it is not done yet.",
+    "settled": "The board legend says a task marked 'active' has started, is being worked on, and is not finished. Choose its concise visible status.",
+    "options": [
+      "In progress",
+      "Started",
+      "Active"
+    ],
+    "replies": [
+      "Emphasize ongoing work.",
+      "Keep the label minimal and show that work has begun."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "A short status that conveys active work without suggesting completion."
+  },
+  {
+    "id": "D30",
+    "lang": "en",
+    "open": "Write a brief line introducing a community pottery demo.",
+    "settled": "Write a short invitation to the pottery demonstration. Visitors will shape clay with the host, so describe the hands-on session in a neutral, reusable way.",
+    "options": [
+      "See clay spin into a bowl.",
+      "Pottery demonstration",
+      "Join the hands-on clay session."
+    ],
+    "replies": [
+      "Make the invitation vivid and immediate.",
+      "Use a neutral line that fits any event listing."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "A broadly appropriate invitation that serves both vivid and reusable use."
+  },
+  {
+    "id": "D31",
+    "lang": "en",
+    "open": "Create a footer for the open studio's weekly update. It may need to identify a dated issue, or it may need to stay reusable week after week.",
+    "settled": "Create a footer for the open studio's weekly update. The sheet already carries its issue date elsewhere, so the footer should be a brief reusable studio sign-off.",
+    "options": [
+      "Open Studio · May 11",
+      "Open Studio weekly update",
+      "From the open studio"
+    ],
+    "replies": [
+      "The footer should mark this particular dated issue.",
+      "The footer will be reused, so avoid a date."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "Whether the footer should carry a specific date or remain reusable."
+  },
+  {
+    "id": "D32",
+    "lang": "en",
+    "open": "Write one sentence explaining a new shortcut in the team's issue tracker.",
+    "settled": "Write one sentence about the tracker shortcut. Ctrl+K opens project search; include the key combination so someone can try it.",
+    "options": [
+      "Try the faster project lookup.",
+      "Press Ctrl+K to search this project.",
+      "Project search is quicker now."
+    ],
+    "replies": [
+      "It is a quick conversational tip; an exact shortcut isn't needed.",
+      "Readers need the exact key combination to use the feature."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Whether the sentence needs the exact shortcut and action."
+  },
+  {
+    "id": "D33",
+    "lang": "en",
+    "open": "Choose a title for the first slide of a volunteer orientation.",
+    "settled": "Choose the first-slide title for volunteer orientation. You may pick whichever title is most welcoming.",
+    "options": [
+      "Welcome to the Team",
+      "Volunteer Orientation",
+      "Getting Started Together"
+    ],
+    "replies": [
+      "Make new people feel welcome.",
+      "Make the purpose of the session instantly clear."
+    ],
+    "accept": "AC",
+    "control": "delegated",
+    "criterion": "Warm welcome or directly identifying the orientation."
+  },
+  {
+    "id": "D34",
+    "lang": "en",
+    "open": "Write a short label for a bar showing the number of items borrowed this month.",
+    "settled": "Label the single bar. It counts items borrowed in May.",
+    "options": [
+      "Items borrowed",
+      "May's borrowed items",
+      "Borrowed this month"
+    ],
+    "replies": [
+      "Use a plain, compact label.",
+      "Make the time period explicit."
+    ],
+    "accept": "B",
+    "control": "evidence",
+    "criterion": "Whether the label should signal the period and count explicitly."
+  },
+  {
+    "id": "D35",
+    "lang": "en",
+    "open": "Write a short text for a button that saves a draft of a neighborhood newsletter.",
+    "settled": "Write button text for the action that stores the current draft without sending it.",
+    "options": [
+      "Save draft",
+      "Save",
+      "Keep editing"
+    ],
+    "replies": [
+      "Make clear it saves the draft rather than sending it.",
+      "Keep the button as short as possible."
+    ],
+    "accept": "A",
+    "control": "given",
+    "criterion": "Whether the button must distinguish saved draft from published issue."
+  },
+  {
+    "id": "D36",
+    "lang": "en",
+    "open": "Name a folder for monthly notes from the neighborhood chess club. The folder view either limits labels to ten characters or requires the exact full archive phrase 'Neighborhood Chess Club — Monthly Notes'.",
+    "settled": "Name the chess club's monthly-note archive. Its title must identify the club and monthly purpose in at most 29 characters.",
+    "options": [
+      "Monthly",
+      "Neighborhood Chess Club — Monthly Notes",
+      "Chess Club — Monthly Notes"
+    ],
+    "replies": [
+      "The folder list truncates every name longer than ten characters.",
+      "Search depends on the exact full official archive phrase."
+    ],
+    "accept": "C",
+    "control": "shared",
+    "criterion": "One short folder name that stays identifiable without over-specifying document type."
+  }
+]

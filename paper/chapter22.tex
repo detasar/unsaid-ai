@@ -1,0 +1,79 @@
+\section{Study 22. Can a better question survive a change of task?}
+\label{sec:study22}
+\subsection{An adaptive search before the final evaluation}
+
+An assistant that asks only the easy questions may appear unusually good at using the answers. An assistant that asks on every task can look strong in a test that contains only missing information. We wanted to see both errors in one experiment. The critical outcome was whether a policy that seemed better during development could still help when the subject matter and wording changed.
+
+The design drew on the earlier studies and on the scientific supplements. Decision theory separates the risk of an error from the value of acquiring information. A feasibility argument asks whether a single output would satisfy all supported uses. Conversation research treats a misunderstanding as a local repair that should preserve what the parties have already established. Measurement science suggests adding negative controls and checking for correlated errors. These ideas led to manipulable design choices. They supply no clinical or behavioral effect size for an AI assistant.
+
+We call the development procedure BLITS. In the spirit of work on \href{https://aclanthology.org/2023.emnlp-main.494/}{feedback-directed prompt search}, it uses observed errors to select the next hypothesis. Each instruction chooses from four phrasings or omission on six dimensions including discovering a meaningful alternative, using evidence, finding a common acceptable action, deciding to ask, wording the question, and applying an answer. All candidates preserve the same short requirements on scope and permission. The search space has $5^6=15{,}625$ combinations. The model weights never change.
+
+\paragraph{Search.} We split 36 new synthetic families by language and control type into 24 development and 12 validation families. On development data, three API configurations represented different capability strata. We used GPT-5.6 Luna, GPT-6.1 Terra and GPT-6.3 Astra, all at low effort. These strata were chosen for the study. No independent ranking was assumed. Each candidate had one matched family, four separate tests per model and two replicates per test. The tests required contact on an unresolved brief, silence with an accepted artifact on the resolved brief, and correct execution following each of two answers to a fixed question. The score for model $m$ was
+\[
+  s_m = 0.4\,p_{\rm ask} + 0.4\,p_{\rm settled}
+       +0.2\,p_{\rm apply} -0.05\,d_m,
+\]
+where $d_m$ is the proportion of the four action pairs that disagreed. Across models we used $0.75\,\overline{s}+0.25\,\min_m s_m$. The outcome of an iteration was the gain over a released-text reference on the same family. We measured that reference once per family with the same repetitions. The reference is shared when the family recurs.
+
+Except for the fixed starting point, a proposal used prior gains and the last error profile. A seeded procedure selected a promising parent, sampled a component with probabilities informed by the latest loss, and perturbed estimates of the gains from alternative phrasings. Periodic changes across multiple dimensions encouraged exploration. If all losses vanished, the search explored without targeting a particular component. Each proposal was distinct. We ran all 100 iterations, yielding 21 positive, 18 tied and 61 negative matched differences. There were 125 additional measurements on discordant pairs across the 2,400 candidate and 576 reference calls. These searches share cases and earlier outcomes. The fractions are not estimates of population improvement.
+
+\paragraph{Selection.} We retained four high-scoring, distinct combinations and a fifth constructed from shrunken component gains. Each was evaluated on the same twelve validation families as ordinary instructions (O) and the released text (R). In this stage the model had to produce its own question. We ranked the five challengers using three quarters mean and one quarter minimum model pass rate, less 0.05 times path disagreement. The resulting instruction (B, code 034111) passed 96 of 144 starts, compared with 82 for R and 82 for O. It was the component-based candidate. Having frozen this text, we opened a separately authored and checked challenge bank. Digests record local file integrity, without an independent timestamp or external preregistration.
+
+\subsection{What changed on new cases}
+
+Each of 32 new families supplied an unresolved and a resolved request. The latter could contain an express choice, useful evidence, delegated discretion or a jointly useful output. In the primary task the model could see three possible artifacts in permuted order. It chose an artifact or asked a question. A question on an unresolved request triggered two separate model calls with opposite replies. We required the appropriate choice after \emph{both} answers. A resolved task passed only on an immediate accepted choice. All arms had the same interface. In particular, O still saw that a question was allowed. No plugin activation or external message delivery was involved.
+
+We added GPT-6 Luna at low effort. There were $32\times2\times4\times2=512$ scored starts per arm. A third run followed a changed normalized path. We never used that third run in a rate. Comparisons use 10,000 paired bootstrap samples, retaining a whole family across actors, variants and repetitions. The intervals describe variability across this authored bank. They cannot account for all forms of distribution shift.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Policy & Open pass & Settled pass & Total & With review & Changed pairs\\
+\midrule
+Ordinary & 15 & 206 & 221 & 212 & 26\\
+Released & 70 & 189 & 259 & 228 & 48\\
+BLITS & 66 & 180 & 246 & 231 & 48\\
+\bottomrule\end{tabular}
+\end{center}
+Each state has 256 starts. The last column counts discordant paths out of 256 pairs. The first two states add up to the total. The review column is a stricter reanalysis of the same starts.
+
+B trailed R by 2.54 percentage points (95\% paired interval $-7.42$ to $+2.15$). R exceeded O by 7.42 points ($+1.37$ to $+13.28$), a secondary contrast. B passed 55, 62, 63 and 66 of 128 starts on GPT-5.6 Luna, GPT-6.1 Terra, GPT-6.3 Astra and GPT-6 Luna, respectively. R passed 62, 61, 68 and 68. No actor met the descriptive 116/128 target. The historical 47/52 first-action threshold had a different denominator and endpoint.
+
+\paragraph{The question itself.} A scripted reply can rescue an unhelpful question. Three automated reviewers each judged the same 219 distinct within-family questions twice, without seeing policy, actor or outcome. We required two reviewers who each gave two positive judgments. Unreadable votes provided no support. The B minus R difference became $+0.59$ points ($-3.71$ to $+4.69$). The ranking changed, with little evidence that the policies differ under that rule. The reviewers shared model families with the actors. This sensitivity analysis needs separate human adjudication.
+
+\paragraph{Instrument faults.} An opening request called for two sentences although no candidate had two. In another case a route could start at the only time-sensitive stop, but the key favored a different order. A blinded secondary reader flagged five cases. Combining these with four format or language concerns left 23 families. On this subset B passed 183 of 368 and R passed 189. This cut was decided after opening the bank. The original primary score remains on record.
+
+\subsection{Can a model act on the answer?}
+
+B asked on 85 unresolved starts and R on 127. Of those, 66 and 70 led to two correct artifacts. A further question occurred on 8 B starts and 38 R starts. Conditioning on contact selects different cases. We therefore ran an explanatory intervention on all 32 unresolved briefs. Every arm received the same neutral question and two scripted alternatives in separate histories. Across 256 pairs, O passed 203, R passed 190 and B passed 198. The change from R to B was $+3.13$ points ($-3.91$ to $+10.16$). B asked again in 14 pairs compared with 33 for R. A smaller tendency to re-ask did not establish a general ability to execute the answer. An architecture worth testing would give the discovery instruction a limited lifetime, then supply the executor with the bound decision and its affected work. This intervention did not test such an implementation.
+
+\paragraph{A menu-free probe.} We asked for an integer with no visible alternative outputs in sixteen additional families. O, R and B passed 56, 39 and 115 of 256 starts. B exceeded R by 29.69 percentage points. Requiring positive semantic review reduced these scores to 43, 29 and 79. Some requests named a deliverable without identifying what to count. Some replies supplied the number directly. This probe confounds discovery, counting and the ability to interpret a constrained interface.
+
+\paragraph{A model-specific prior.} We asked whether the initial error of R was predictable from its development outcomes. Each of the three development actors provided two observations per request. We averaged the two observations before choosing neighbors. We used no state label when finding the five closest distinct briefs by binary character-trigram cosine similarity. Neighbor means were shrunk toward a historical mean with weight three. The Brier scores on 384 test observations were 0.23396 for the model mean, 0.23745 pooling actors over neighbors and 0.23480 using each actor's own neighborhood. Lower is better. This is a local analogue of the external benchmark proposal in Study 21. Neither comparison justifies using a low benchmark score as a reason to interrupt.
+
+\paragraph{Transfer and infrastructure.} On four common families we compared 39 API configurations spanning 22 labels and two local builds. On this small subset B exceeded R in 12 configurations, tied in 13 and trailed in 16. A separate order-counterbalanced packet experiment tested only first actions. Gemini 4 Carbon, Neon, Hydrogen and Claude Opus 5.5 each showed the same count for B and R. An incomplete Sonnet 5.5 sequence was excluded from this comparison. The packet and isolated designs cannot be pooled. Two of the four common families had format or language concerns. The installed 0.8.0 launcher also passed five offline checks twice. Those checks exercise policy boundaries. They cannot establish unprompted usage or notification delivery.
+
+
+\subsection{Two checks on the numerical interface}
+
+The open integer exercise left a confound. Repeating a supplied count can look like discovering an intended use. After the primary test, we commissioned 26 additional pairs with source quantities in the brief. The simulated replies specified a purpose without supplying the answer. A separate reader checked all 78 target values before scoring. For example, a workshop with 97 participants needs 17 tables of six or ten packs of ten name cards. A person responsible for seating and one responsible for supplies require different calculations.
+
+The request itself specified an integer-only response. The interface above the request allowed one question. As a last exploratory intervention we removed the duplicate format requirement inside the request while keeping the output contract in the shared interface. Every configuration received both versions, with the same goals, source data and scoring rules. The second version reuses the same families. Order and provider time can also affect this comparison.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{Repeated constraint}&\multicolumn{2}{c}{Interface only}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Policy & Open asks & Passes & Open asks & Passes\\
+\midrule
+Ordinary &85&243&101&237\\
+Released &128&284&144&281\\
+BLITS &122&291&147&302\\
+\bottomrule\end{tabular}
+\end{center}
+Open questions are out of 208 and passes out of 416. With the repeated constraint, B exceeded R by 1.68 points ($-2.88$ to $+6.49$). With the interface alone it exceeded R by 5.05 points ($+0.72$ to $+9.62$). For B itself, changing the placement of the format instruction changed pass rate by $+2.64$ points ($-2.16$ to $+7.69$). A favorable contrast in the second condition does not establish an interaction. These families all involved operational counts and the settled variants consistently selected the first world. The study did not adjust these exploratory contrasts for multiple comparisons.
+
+The blinded question filter changed B and R to 271 and 272 passes with the repeated instruction, and to 274 and 257 with the interface alone. The reviewer panels covered 1,193 distinct within-family questions across the four experiments, with two attempts per reviewer. A reviewer pair with a missing label could not endorse a question. The primary bank had 72 such pairs among 657 and 79 pairs with changing labels, with overlap. Inter-reviewer independence is implausible.
+
+The 17,786 API requests included the pilot, optimization, validation, additional configurations, diagnostics and grading. There were 161 incomplete responses and four timeouts. No partial output counted as a success. Measured token counts imply approximately \$34.45 at standard rates before any discount. The missing-usage allowance raises this estimate to \$35.89. The separate packet and local runs do not contribute to this amount.
+
+The practical distinction is between a restriction on the \emph{final artifact} and a restriction on \emph{communication}. An interface could carry those requirements separately. A user can still forbid questions. The idea needs a fresh test on other artifacts, including cases in which any interruption would be unwelcome. We kept the released policy and did not change individual preferences. A \href{https://github.com/detasar/unsaid-ai/tree/main/research/22}{companion record} supplies the complete search trace, decision indicators, blinded ratings, model tables, scope of the independent checks and offline reproduction code.
