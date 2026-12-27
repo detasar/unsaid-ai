@@ -1,0 +1,41 @@
+--- a/plugin/unsaid/route.py
++++ b/plugin/unsaid/route.py
+@@ -28,7 +28,12 @@
+     "question": {"type": "string", "minLength": 1, "maxLength": 320, "pattern": r"\S"},
+     "dependent_action": {"type": "string", "minLength": 1, "maxLength": 200, "pattern": r"\S"},
+ }
++PENDING = ("Observations are unresolved decisions, never a history. Remove settled items after a reply. "
++           "Open needs at least one item. Only open can contain preferences. "
++           "With nothing pending, skip the call unless checking settings or holds.")
++
+ OBSERVATIONS_SCHEMA = {
++    "description": PENDING,
+     "type": "array", "maxItems": 3,
+     "items": {"type": "object", "properties": OBSERVATION_PROPERTIES,
+               "required": list(OBSERVATION_PROPERTIES), "additionalProperties": False},
+@@ -43,8 +48,8 @@
+         fields.append(name + ": " + "|".join(rule.get("enum", [example])))
+     return ("When routing, call unsaid_route before dependent work. Use exactly {stage: " +
+             "|".join(STAGES) + ", basis: " + "|".join(BASIS_SCHEMA["enum"]) +
+-            ", observations: [{" + ", ".join(fields) + "}]}. Use 0 to 3 items, [] only to check "
+-            "settings or possible holds. Omit job. The host keeps pending decisions and handles replies.")
++            ", observations: [{" + ", ".join(fields) + "}]}. Up to three items. " + PENDING +
++            " Omit job. The host keeps pending decisions and handles replies.")
+
+
+ def validate_observations(value: Any) -> List[Dict[str, str]]:
+--- a/plugin/unsaid/server.py
++++ b/plugin/unsaid/server.py
+@@ -22,6 +22,12 @@
+                        "basis": BASIS_SCHEMA, "observations": OBSERVATIONS_SCHEMA},
+         "required": ["stage", "basis", "observations"],
+         "additionalProperties": False,
++        "allOf": [{
++            "if": {"properties": {"basis": {"const": "open"}}},
++            "then": {"properties": {"observations": {"minItems": 1}}},
++            "else": {"properties": {"observations": {"items": {
++                "properties": {"kind": {"enum": ["fact", "permission"]}}}}}},
++        }],
+     },
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": False},
+ }

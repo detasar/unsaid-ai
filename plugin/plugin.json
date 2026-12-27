@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unsaid",
+  "version": "0.6.0",
+  "description": "Find the missing choice that changes the work. Ask once, apply the answer and check the delivery.",
+  "author": {
+    "name": "Unsaid contributors"
+  },
+  "license": "MIT"
+}

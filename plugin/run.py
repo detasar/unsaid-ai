@@ -1,0 +1,8 @@
+"""Entry point for hosts running Python in isolated mode."""
+from pathlib import Path
+import sys
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from unsaid.cli import main
+    raise SystemExit(main())

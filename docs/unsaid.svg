@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">Unsaid. What does an hour mean?</title>
+  <desc id="desc">Two teams use one studio from 9 to 10 and 9:30 to 11. Counting team time gives 150 minutes. Counting the studio once gives 120. The difference is a question worth asking.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#101e2a"/><stop offset="1" stop-color="#112e34"/>
+    </linearGradient>
+    <pattern id="overlap" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path d="M0 0V8" stroke="#c8f7ed" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="430" rx="24" fill="url(#night)"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f7f7ef">
+    <g transform="translate(58 60)" fill="none" stroke-width="6" stroke-linejoin="round">
+      <path d="M1 2h39v31H20L9 43V33H1Z" stroke="#8ce6c8"/>
+      <path d="M26 19h36v29H52v10L40 48H26Z" fill="#132832" stroke="#ffca8e"/>
+    </g>
+    <text x="54" y="222" font-family="Georgia,serif" font-size="106" letter-spacing="-5">Unsaid</text>
+    <circle cx="372" cy="214" r="8" fill="#86ebc1"/>
+    <g font-size="32" letter-spacing="-.6">
+      <text x="58" y="304">One booking report.</text>
+      <text x="58" y="348" fill="#a3ebd4">Two valid answers.</text>
+    </g>
+    <rect x="465" y="32" width="621" height="366" rx="19" fill="#203c42"/>
+    <text x="505" y="90" font-size="29" font-weight="bold">Should the overlap count twice?</text>
+    <g font-size="18" fill="#c0d5db" text-anchor="middle">
+      <text x="530" y="141">09:00</text><text x="654" y="141">09:30</text>
+      <text x="778" y="141">10:00</text><text x="902" y="141">10:30</text>
+      <text x="1026" y="141">11:00</text>
+    </g>
+    <path d="M530 155v104M654 155v104M778 155v104M902 155v104M1026 155v104" stroke="#547279" stroke-width="1.5"/>
+    <rect x="530" y="166" width="248" height="33" rx="7" fill="#92e7cc"/>
+    <rect x="654" y="212" width="372" height="33" rx="7" fill="#ffcb92"/>
+    <rect x="654" y="154" width="124" height="103" fill="url(#overlap)" opacity=".5"/>
+    <g fill="#122f38" font-size="18" font-weight="bold">
+      <text x="545" y="189">Team A</text><text x="934" y="235">Team B</text>
+    </g>
+    <path d="M505 281h543" stroke="#547279"/>
+    <text x="505" y="329" font-size="19" fill="#c0d5db">Team time</text>
+    <text x="505" y="370" font-size="38" font-weight="bold" fill="#92e7cc">150 min</text>
+    <text x="800" y="329" font-size="19" fill="#c0d5db">Studio time</text>
+    <text x="800" y="370" font-size="38" font-weight="bold" fill="#ffcb92">120 min</text>
+  </g>
+</svg>

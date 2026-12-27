@@ -1,0 +1,13 @@
+# Changelog
+
+## 0.6.0 · 27 December 2026
+
+First public edition in this repository.
+
+- The same short policy is available as a skill, an AGENTS.md block and a local plugin.
+- The optional router reads human-selected stage preferences and returns one next decision. The host owns questions, replies and pending work.
+- The plugin ships with local Codex and Claude Code marketplace manifests. The installed Codex package passed a live routing smoke test. Claude Code installation was verified separately from the text study.
+- [Study 19](research/19/) reports the change from the earlier instruction, the cost of asking, unsuccessful review strategies, a restricted certificate experiment and a rejected contract variation.
+- The release includes an offline recount, a separate SQLite check and reproducible ZIP archives.
+
+Earlier experimental systems kept additional state and could be connected to external delivery channels. This release leaves that responsibility to the host. It does not include a background service, automatic contact or a second reviewer.

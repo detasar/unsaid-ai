@@ -1,0 +1,20 @@
+{
+  "name": "unsaid",
+  "version": "0.6.0",
+  "description": "Find the missing choice that changes the work. Ask once, apply the answer and check the delivery.",
+  "author": {
+    "name": "Unsaid contributors"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "unsaid": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "-B",
+        "${CLAUDE_PLUGIN_ROOT}/run.py",
+        "mcp"
+      ]
+    }
+  }
+}
