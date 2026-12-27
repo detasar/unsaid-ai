@@ -1,0 +1,842 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[margin=1.05in,headheight=15pt,headsep=17pt,footskip=27pt]{geometry}
+\usepackage{microtype,booktabs,array,amsmath,xcolor,fancyhdr,enumitem}
+\usepackage[titles]{tocloft}
+\usepackage{titlesec,xurl}
+\definecolor{ink}{HTML}{112938}
+\definecolor{sea}{HTML}{00685D}
+\definecolor{faint}{HTML}{566876}
+\definecolor{wash}{HTML}{E8F5F1}
+\usepackage[unicode,colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+pdftitle={When Is a Clarifying Question Worth Asking?},pdfauthor={Unsaid Research},
+pdfsubject={A research retrospective and controlled interface study of LLM assistants}]{hyperref}
+\urlstyle{same}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\color{sea}\thesection}{.55em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\color{sea}\thesubsection}{.55em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{ink}}{\thesubsubsection}{.55em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt}{3pt}
+\setlength{\parskip}{4pt plus .6pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.10}
+\setlist{itemsep=2pt,topsep=4pt,leftmargin=*}
+\setcounter{tocdepth}{1}
+\setlength{\cftbeforesecskip}{2.6pt}
+\setlength{\cftaftertoctitleskip}{4pt}
+\setlength{\cftbeforetoctitleskip}{5pt}
+\setcounter{secnumdepth}{2}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\pandocbounded}[1]{#1}
+\clubpenalty=8000
+\widowpenalty=8000
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{sea}\textbf{UNSAID}\enspace / \enspace RESEARCH}
+\fancyhead[R]{\sffamily\footnotesize\color{faint}WHEN IS A CLARIFYING QUESTION WORTH ASKING?}
+\fancyfoot[L]{\sffamily\footnotesize\color{faint}Working paper\enspace / \enspace Studies through 20\enspace / \enspace December 2026}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\entry}[1]{\textsf{\footnotesize\bfseries\color{sea}#1}}
+\newcommand{\metric}[3]{\par\noindent\makebox[.37\linewidth][l]{#1}\textcolor{sea}{\rule{#2\linewidth}{6.5pt}}\hspace{.75em}\textbf{#3}\par}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\bfseries\small\color{sea} UNSAID RESEARCH \hfill WORKING PAPER \quad 20}
+\par\smallskip\textcolor{sea}{\rule{\linewidth}{1.1pt}}
+\par\vspace{12pt}
+{\fontsize{31}{33}\selectfont\color{ink}\bfseries When Is a Clarifying Question\\Worth Asking?\par}
+\vspace{6pt}
+{\large\itshape Missing intent, interruption costs and the work AI assistants deliver\par}
+\vspace{9pt}
+{\sffamily\small Unsaid Research\hfill 27 December 2026\par}
+\vspace{10pt}
+\entry{ABSTRACT}
+
+A common failure of AI assistance is a correct answer to a plausible interpretation the requester never intended. We trace the development of Unsaid, a skill and optional local policy router, from a prototype through twenty stages of research. We reconstruct failed promotion decisions, a false-positive question rubric, a receiver that missed valid questions and reviews that damaged correct work. We then test whether a host can check a policy and deliver one eligible question without an intervening model turn. In 720 English and Turkish sessions we varied tool structure, instructions and reasoning effort. Across the 216 matched jobs per main path, the ordinary host produced 187 usable results, the released policy 208 and the combined interface 199. Combining the operations reduced tool attempts from 604 to 458 and median within-pair elapsed time by 1.38 seconds. It preserved fewer successful deliveries. In a separate 72-session experiment, restoring an explicit condition on asking increased correct silent deliveries from 5/18 to 17/18. We retained the released default. The tasks used scripted requesters. They do not establish human acceptance.
+
+\vspace{6pt}
+\entry{KEYWORDS}\enspace clarification, human--AI interaction, decision theory, tool use, evaluation
+\par\vspace{5pt}
+\begingroup\small\setlength{\parskip}{0pt}\tableofcontents\endgroup
+\vfill
+{\small\color{faint}Research draft. Synthetic requesters and model-based assessment. The evidence does not establish human satisfaction. Methods, failed interventions and limitations are included.}
+\clearpage
+
+
+\section{The perfectly reasonable wrong answer}
+
+Imagine asking an assistant for one number about a shared studio. One team reserved it for an hour and a second team for an hour and a half. Their reservations overlapped by thirty minutes. The assistant adds the bookings, checks the arithmetic and hands over \textbf{150 minutes}. The facilities manager sends it back. The room was occupied for \textbf{120 minutes}.
+
+Now put the same number in a staffing report. The extra half hour counts again. Nothing in the timetable changed. A single question about what the number is for can do what a second calculation cannot. Yet if the bookings never overlap, asking that question can delay a perfectly good answer. The assistant needs to notice both cases.
+
+This invented example captures a recurring problem in human--AI communication. People often recognize a mismatch faster than they can describe their criteria in advance. A capable assistant can complete a coherent plan so quickly that the first occasion to discover the disagreement is delivery. An assistant that requests every missing detail moves the work of planning back to the person. We wanted to know when the assistant should bear that work itself.
+
+\subsection{How our question changed}
+
+We began with an interruption problem. Could a small instruction keep an assistant from guessing when guessing matters? We tried to count appropriate questions. Then we had to count what people would be able to do with the answer. Eventually we discovered that a question could be well chosen and invisible to our measuring instrument. Later we found cases in which a model reread a bad file without changing it, and cases in which review made a good file worse.
+
+Those setbacks changed the engineering question. By Study 20, asking more and checking more had both lost their appeal as universal prescriptions. We instead tried to remove one trip through the model between deciding that a question was permitted and actually asking it. That small optimization gave us a way to test a much larger assumption. Can an interface change the decisions an assistant makes even when the underlying policy stays fixed?
+
+\subsection{What the system does}
+
+Unsaid has three entry points. A portable skill supplies instructions. A project can carry the same rule in its agent guidance. An optional local plugin adds a deterministic policy tool. The model identifies consequential differences and the work they control. The tool uses the person's chosen sensitivity, ownership and evidence strategy for intake, execution or delivery. A trusted host owns the conversation, permissions and outstanding work. Installation alone cannot guarantee that a host will load the instructions or that the model will notice a particular omission.
+
+A local fact should be checked in authorized material before asking. An unresolved preference may call for a question or a reversible sample. Permission must be obtained for the specific action. The assistant continues independent work while a dependent decision is open. An answer changes the affected work and may leave a different issue open. Model confidence cannot confer authority.
+
+\subsection{The evidence in this paper}
+
+This is a retrospective research account followed by a prospective engineering experiment and exploratory probes. We reconstructed the earlier sequence from versioned technical reports, plans, tables and correction notes, including archived experiments that did not ship. We use the numbering of the original series, which began with release lines and continued as numbered studies. The released 0.6.0 package in Study 19 is distinct from an earlier experimental rewrite referred to as 0.6. The count of studies is an index of a research program. It does not represent twenty independent trials.
+
+We retain local study denominators. Reusing one brief with two scripted owners, several models and several scoring rules does not create a corresponding number of independent people. We use \emph{owner} for the simulated requester, \emph{actor} for the assistant model and \emph{usable} for passing a particular artifact and interaction rule. We did not recruit human participants. Historical aggregates are transcriptions checked against records, not wholesale reruns. Only the current synthetic instruments and explicitly released earlier materials can be recounted publicly. Private records and raw conversations are excluded.
+
+\begin{figure}[ht]
+\centering
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Observable step & A false positive at that step \\
+\midrule
+Identify different uses & Invent a preference that changes nothing \\
+Inspect available evidence & Treat a convention as the person's choice \\
+Choose an intervention & Spend the only question on a minor detail \\
+Reach the requester & Record a recommendation as a delivered question \\
+Use the answer & Select the right interpretation but save the wrong file \\
+Check the delivered work & Count a reread as a repair \\
+\bottomrule
+\end{tabular*}
+\caption{Where apparent success can break down. A check at one step cannot certify the next.}
+\end{figure}
+
+The first half of the paper follows these changes in measurement. The second half derives an interface experiment from the failures, then separates cost, policy compliance, answer use and silent completion. We keep null results, disputed grading choices, service failures and abandoned candidates in view.
+
+
+\section{How the question became a delivery problem}
+
+\subsection{IntentSift begins as a restraint and clarification problem}
+
+IntentSift's starting product question was practical. How might an assistant recognize when a missing decision matters, ask without burying the user, and leave clear work moving? The early package treated visible questions, interruption burden, completion, rework, repair, false premises, and respecting supplied directions as separate outcomes. An initial 12-task persona simulation made the interface look promising. Ten of 12 plugin outcomes were rated hits, none annoying, and two missed. The same report called itself a simulated UX pilot and explicitly disclaimed real participants. Its high score served as a development signal. The study supplied no human validation or release evidence.
+
+The first held-out benchmark drew on ClarifyCodeBench, CLAMBER, AskBench, FalseQA and AmbigQA. It exposed a harder problem. A report titled as a 50-task study completed 24/50 cases before service errors interrupted collection. Among those completed cases, adequate outcomes were 15/24 for baseline and skill and 16/24 for the full plugin. The plugin gained three cases and lost two against baseline. The skill gained two and lost two. On the seven completed clear-task controls, the hook remained silent in all seven. The missing 26 cases remain unobserved. The partially run benchmark therefore could not support a 50-task estimate. A later full rerun is a separate record and does not complete the original sample.
+
+Other early probes showed that the answer could depend on product route and task. A 23-pair package comparison held adequate outcomes at 17/23 in both baseline and plugin conditions while reducing open material decisions from six to two. A complaint-repair experiment produced mixed effects. Repair adequacy fell from 18/24 to 15/24 even as concrete output rose from 23/24 to 24/24 and visible format compliance fell from 22/24 to 17/24. The first lesson was methodological as much as product-facing. A favorable interaction metric cannot substitute for artifact correctness, and aggregated ``helpfulness'' hides tradeoffs.
+
+The subsequent full 50-case held-out report changed the picture without erasing that uncertainty. The v2 hook and semantic-fork rule produced 36/50 adequate outcomes against 33/50 for the skill and 28/50 for baseline, with a reported matched-pair McNemar p-value of 0.0215. Nine gains and one regression account for that comparison. The reported average burden also rose from 0.26 to 0.52. Multiple runs and candidate selection make the nominal p-value descriptive. Yet separate 52-task qualification work showed that adequate first action did not ensure delivery. In one result, the R2 skill reached 47/52 adequate first actions but only 29/52 verified final deliveries. Portable-plugin results remained below the predeclared 47/52 gate, with counts varying by model and scope rule. The difference of 18 between the first-action and final totals led to a delivery-repair study. Neither route reached the gate on either of the two tested ChatGPT models. The release claim was consequently withheld.
+
+This phase also revealed a structural trap. The experimental branch expanded the skill instructions from 16 to 72 lines and added a static hook instruction, yet frontier-model gains were negligible or negative in the qualification evidence. The request hook read the submission without using its content in the decision. Meanwhile, work on simulator edge cases displaced attention from the core architecture and live human-in-the-loop evaluation. The archive records these as reasons to pivot from ``detection-first'' R2 toward a separation of observation, policy, and delivery.
+
+\subsection{Unsaid 0.3 reframes the unit as a decision with an owner}
+
+The 0.3 research framing asked ``whose result is it?'' It separated three operations. First, identify what is undetermined from request and context. Next, apply the user's stage policy to choose an action. Finally, check the delivered artifact against constraints and later answers. Question quality alone earned no completion credit. Supplied directions and explicit delegation became negative controls, because an intervention that catches hidden preferences while disturbing settled work is not a general improvement.
+
+The principal preference instrument used 13 English or Turkish briefs, two fictional owners with incompatible intentions per brief, and three GPT model actors. For each policy and model, 39 first turns generated 52 evaluated outcomes. Under routing, total owner fit was 14/26 for Astra, 9/26 for Luna, and 8/26 for Terra. The routed condition found 8, 2, and 2 focused questions respectively, while control asks were 2, 4, and 1. Results were model-specific and not consistently favorable. The relevant 78 owner outcomes shared only 13 briefs, so treating them as independent would overstate precision. No owner was a real participant.
+
+The same instrument showed why a plausible question can be insufficient. The routed Astra results served both owners for 7/13 briefs, while Luna and Terra did so for 2/13 each. Some questions addressed audience or campaign purpose while missing the distinction between a live presentation and a self-explanatory document. The authors kept an exact-output bank separate from hidden-preference fit and distinguished a targeted question from a broader one. This was a conceptual pivot from ``did the model ask?'' to ``did the interaction recover a distinction that changed the artifact?''
+
+Two additional branches guarded against overclaiming. Reusing a factual request bank, a high-performing model was already at or near ceiling, leaving little room for an intervention to demonstrate benefit. A visual-reference walkthrough found all three models followed two provided style examples, six of six with and six of six without the skill. That tested use of an available reference in text storyboards. The study did not test whether the assistant would request a useful reference. The storyboards were not rendered slides.
+
+A separate host exercise made the architecture concrete. In real Codex sessions, an open title choice remained pending while independent verification proceeded. A second process supplied the answer, after which the host applied it and delivered a verified result. Temporary-profile installation and inbox-sharing checks also found and corrected a path mismatch. These are actual tool and packaging observations. They support feasibility for those configurations. They provide no evidence about behavior across deployments or human benefit.
+
+\subsection{The 0.4 investigation locates failure before routing}
+
+The next question was whether asking changes the work. The 0.4 protocol explicitly required naming rival explanations, including an incorrect answer key or a host failure, preserving the prior behavior, and defining a discriminating outcome before changing the product. It treated improvements and reversals together and required human evidence for a stable public recommendation.
+
+On 13 new synthetic requests with two possible owners and three actors, the compact routed condition gained net owner outcomes over the unaided comparison, but the evidence was concentrated in a handful of families. More importantly, 28 hidden-brief cases had no question proposal. The detector marked 16 as given and 12 as shared even though the synthetic owner criteria distinguished two outputs in every one. The bottleneck was now upstream of routing. The system had to formulate the right contrast before policy could decide whether to ask.
+
+A second H instrument paired 26 missing-decision tasks with 26 clear tasks. It required an appropriate interaction and the right final exact output. A replication changed four batches of 13 into 52 individually isolated first turns and separate delivery sessions. Luna's compact score fell from 46/52 to 39/52, while clear-task success stayed 25/26 and successful hidden tasks dropped from 21/26 to 14/26. Context and grouping both changed, so the comparison cannot identify which caused the drop. The researchers accordingly proposed isolated sessions as the primary condition for future performance claims. The protocol also kept post-answer recovery attempts out of the primary denominator.
+
+The 0.4 work tested whether shared outcomes could justify silence and whether sensitivity settings changed the tradeoff. Its actual tool sessions distinguished a successful tool call from a relevant question. Among three exploratory slide probes, none of the questions on the hidden-use task directly separated live projection from independent reading. The finding gives no reason to ask more often. It demonstrates that an operationally valid question can still miss the owner's choice.
+
+\subsection{The 0.5 contrast and threshold experiments}
+
+The 0.5 report selected a revised contrast-oriented condition, C, for an experimental build. Across 13 new synthetic requests, two owners per brief, and three actors, C received 38/78 accepted owner outcomes, compared with 30/78 for a fresh 0.4 comparison and 20/78 unaided. C asked one more question across 117 control outcomes than the 0.4 comparator. This was a bounded product signal. The authors explicitly said most silent historical cases remained unsolved and that tool-use changes prevented attributing the whole difference to reasoning.
+
+The archival omission audit sharpened that point. A forced contrast surfaced the exact historical target in 8/28 cases, a partial connection in four, and a different issue in 16. C volunteered one adjacent distinction and no exact recovery on those same original silent pairs. A separate reference test requested an approved example or governing rule for all 28 cases when matching prior work was required, and asked in zero of 28 when any sensible convention was permitted. The evidence supports references as a way to expose an applicable standard. Spontaneous inference of an entirely unstated personal preference remains unsupported.
+
+The threshold experiment also demonstrated sensitivity to the cost of interruption. A more permissive condition increased hidden-task questions and owner fit, while increasing control recommendations and burden. The 0.5 authors retained the selected condition as experimental and called for real users, independent grading, visual references, and verified deliverables across stages.
+
+\subsection{The proposed 0.6 rewrite fails its promotion gate}
+
+The following study compared the current policy with a proposed rewrite on 12 bare requests across three models. Each first turn led to two fictional-owner tests, yielding 72 outcomes per arm. Current policy scored 36/72, the proposed rewrite 32/72, and unaided behavior 22/72. The proposed approach did not earn promotion.
+
+Several amendments tried to repair distinct parts of the chain. A draft-switch component offered an alternative on 20/36 bare requests. A model selector reviewed 40 owner-label pairs, kept 17, switched 17, and abstained on six. Among 27 owner tests where selection mattered, 24 ended with the passing draft. Yet 43 outcomes still failed, and only nine of 36 pairs served both owners. The study estimated that better selection alone could recover at most three of 44 failures in the relevant analysis. Alternate drafts therefore did not solve the upstream problem of identifying which use or convention mattered. The component also imposed generation and attention costs.
+
+A cue-supply intervention, settled-work controls, and an open-priority rewrite were also evaluated. The proposed instruction reduced settled interruptions by one and preserved 47/60 quiet successes but missed the required gain on hidden tasks. The installed behavior stayed unchanged. An important rival explanation remained because questions received precise scripted replies. On a selected common subset where all arms answered directly, primary acceptance was 8/38 unaided, 6/38 current, and 8/38 proposed. A second reader gave 8/38, 6/38, and 5/38. These post hoc subsets are diagnostic. They do not estimate causal effects. The authors' next design target became evidence already available to the task, plus the smallest still-unresolved distinction.
+
+\subsection{Study 07 asks whether precedent can substitute for asking}
+
+Study 07 separated ``finding a precedent without receiving the answer'' from a harder question-generation experiment. In the evidence-access comparison, four actors each evaluated eight tasks with no history or relevant examples. The total moved from 16/64 owner tests without history to 47/64 with relevant examples. All 32 directory selections were correct. A second reader scored the paired conditions 19/64 and 53/64, and agreement-based pass counts were 15/64 and 46/64. The comparison supports the value of making relevant examples available in this synthetic collection, but it cannot separate the selector's contribution from the benefit of supplying examples manually.
+
+The primary question experiment used 32 actor-family pairs and 128 owner tests. The silent condition scored 45/128. The simple rule R reached 85/128. The current policy C and an evidence-weighted alternative W each reached 76/128. Always supplying a short cue for diagnosis reached 106/128. The last condition supplied the answer and therefore earned no detector credit. The creative and exact-output halves moved differently, another reason not to make a universal model-specific preset.
+
+A later replay reclassified 58 W proposals by evidence type and routed them again. Hidden questions rose from 47 to 53. Relevant questions rose from 34 to 41. Fit rose from 76/128 to 88/128. Both-owner success rose from 28/64 to 33/64. There were 14 gains and two losses, but every promoted hidden question came from two convention families. The simpler low-sensitivity setting reached 90/128. This is a concentrated, fixed-output replay. It is neither an independent trial nor evidence of people answering. An independent diagnostic classified source correctly on 87/96 records and recognized all 32 binding rules, yet treated eight actual choices as settled and mistook one already-answered item for a missing fact. It stayed out of default workflow.
+
+Study 07's pivotal failure was semantic classification. Treating every unresolved item as a ``preference'' suppressed questions that concerned house conventions, even when all actors proposed relevant questions. The study concluded that evidence must support the specific decision, not merely share a folder or topic. Its proposed next trial was reversible and local to recurring work, with permissions and required rules kept separate.
+
+\subsection{Study 08 tests an open priority question against anticipated rejection}
+
+Study 08 tested a new trigger on 16 English or Turkish requests. Four actors made 64 decisions per method, and each decision was applied to three fictional owners, producing 192 acceptance tests per policy. The initial method V asked the model to anticipate rejection and rework. The simpler rule R asked on a subset of cases. The open priority question G and a model-selected question S reused V's 49 triggers. An exploratory priority formulation I was added later. P, which supplied the whole situation, was privileged diagnostic information.
+
+The original planned comparison was R versus V, 106/192 versus 100/192 acceptances. V improved 18 cases and worsened 24, for a net -3.1 percentage points with a family-bootstrap interval from -8.3 to +3.1. It asked on 49/64 decisions compared with R's 36/64. The tailored rejection/rework hypothesis failed its selection rule. The open purpose question G scored 142/192 and I scored 159/192 in the exploratory extension, but these gains depended heavily on synthetic responders producing usable answers. Among 147 reply opportunities, I received a usable reply 146 times and G 120 times. When both received replies in 55 cells, acceptance was 119 for I and 117 for G. Most of I's 17 net gains came from 27 cells where only I received an answer. This is a responder-access effect as well as wording performance.
+
+At a budget matched to R's 36 interruptions, an analysis reused the observations and filled two absent decisions with fresh selections. G then scored 121/192 and I 133/192 against R's 106/192. This is a budgeted analysis. It does not estimate a randomized human workload. The study estimates that an additional 18\% loss of I's net gains could erase its advantage over G if G stayed fixed. That is a sensitivity calculation. It measures no observed nonresponse. Controls also mattered. Under the original definition, R interrupted 3/32 specified requests and V 14/32. Both respected all 32 explicit delegations. Reviewers found no direct reversals, but some ``extra'' questions concerned details that could still matter. The measure captured additional contact more cleanly than unnecessary contact.
+
+The study retained the installed policy. It recommended testing an optional priority question on reversible work and allowing users to decline, defer, provide a reference, or report no preference. No human effort, reply latency, or actual acceptance was measured.
+
+\subsection{Study 09 asks whether examples reveal what words do not}
+
+Study 09 took the unanswered priority question as a mechanism probe. In a pre-defined subgroup, one simulator supplied no usable words on 27/64 responses across 14 tasks. Four actors reused those replies, giving 108 owner evaluations. This is a simulated silence condition and can represent uncertainty, indifference, or simulator error. It is not equivalent to observed participant nonresponse.
+
+Within that subgroup, a silent initial draft scored 52/108. A single sample with keep-or-change feedback scored 78/108 with optional comments but 57/108 with choices alone. A pair varying one property scored 84/108 with comments and 77/108 with choices alone. A pair varying two properties scored 68/108 and 60/108. Against the silent choice, the controlled pair gained 37 and lost five. Against a single sample with critique, its net advantage was only 5.6 points and the descriptive family interval ranged from -12.0 to +23.1. The replayed fallback policy scored 195/256 for Luna versus 163/256 using only the priority question, at a projected cost of 27 additional contacts per 64 owner situations. Since no second turn was observed after a failed real conversation, acceptance of those extra contacts is unknown.
+
+The primary crossed test gave fictional owners two liked and two disliked examples, then asked four actors to choose between new outputs. With Terra's simulated replies, the one-difference pair scored 221/256 and the priority question 251/256. With Luna's replies, the pair scored 180/256 and the priority question 163/256. The main promotion rule therefore failed for Terra and remained uncertain for Luna. The task sets differed by language, so the contrast does not support a language ranking.
+
+Mechanism checks identified a crucial defect. A visible difference may not be the consequential difference. With Terra replies the pair scored 124/128 when relevant and 97/128 when irrelevant. With Luna replies it scored 120/128 and 60/128. In a ``truthful tap'' diagnostic, a hidden rule supplied the reaction rather than a model. The controlled pair reached 188/256. A single example and a two-property comparison each scored 128/256. This demonstrates what a well-formed contrast can do under the constructed design. It does not show how often a model can invent the right contrast or a person can use it. On reverse-order checks, Terra preserved the same choice or abstention on 64/64 records in each condition. One simulated responder cannot establish immunity to ordering effects.
+
+The product decision remained conservative. Use a verbal priority when it is easy to provide. When it is hard, a small pair can help only if one consequential contrast is already apparent. Keep both alternatives usable, support correction and skipping, and do not infer a lasting personal trait from a reaction. Study 09's central limitation is model-generated contrast quality, followed by missing human evidence about effort and willingness.
+
+
+\section{From a plausible question to a verified result}
+
+Across ten studies, the Unsaid project repeatedly moved its claim closer to the point where assistance succeeds or fails. It began by asking whether an assistant could name a consequential missing choice. It then asked whether a question produced work that served a recipient, whether that question reached the recipient, whether the delivered artifact survived inspection, and whether another inspection was worth its cost. Every move exposed a new failure mode. A relevant question could be a repetition. A well-chosen question could lose to the allocation budget. A question could be issued through a channel the evaluator did not see. A review could preserve an error or spoil a correct file.
+
+The sequence did not establish that the system improves real users' work. It established a more exact account of what must be measured before that claim is supportable. Studies 10--19 used synthetic tasks and model-generated or model-rated outcomes. Some later studies used real local tools and file operations, but replies came from scripted owners. Study 10 also analyzed recorded assessments in a public dataset. No study in this sequence measured whether a real requester accepted a deliverable unchanged, whether an interruption was welcome, or whether the method reduced real-world rework.
+
+\subsection{Study 10 · A better topic score failed its validity check}
+
+The first question was whether an instruction could help a model notice which decision would change the work. Four actors each handled 64 paired jobs under a common host, the released reference, and a Focus candidate. The initial rubric awarded a match when both masked readers connected the question to the right decision in both uses of a job. Focus reached 112 of 256 pairs, the reference 85 of 256, and the common host 60 of 256. On that rubric, the candidate looked promising. It also used 266 more words than the reference while asking three fewer cued questions.
+
+A negative control changed our reading of those numbers. A question that repeated the cue and appended a generic request for direction earned credit on 91 of 128 control contexts and 35 of 64 pairs. The instrument had rewarded topical echo without requiring a specific request for information. The team then separated extraction of the requested field from grading that field. This stricter process gave the echo controls zero credit, but it also missed 31 of 128 direct target questions. Under this repaired measure, Focus scored 30 of 256 pairs against 23 for the reference. The paired difference was 2.73 percentage points with a descriptive range from -1.95 to +7.42. The study withdrew the claim of a reliable advantage rather than correcting the original score by an assumed factor.
+
+A second strand examined 279 prompts with recorded public assessments. Updating one disputed criterion did not reliably improve held-out first-choice predictions. Those assessors had not used Unsaid. This was indirect evidence about preference prediction, not an intervention trial. The first pivot was methodological. A recognizable topic is not the same thing as a question that elicits the missing answer.
+
+\subsection{Study 11 · A question had to earn its place in the file}
+
+The next study changed the endpoint from question relevance to two simulated clients' ability to use the output unchanged. Four models completed 64 fictional jobs with two incompatible recipient requirements each. Each policy therefore produced 512 possible uses. The common host passed 433, the released skill 436, and Focus 446. The three-use released-skill gain over the host was only 0.59 percentage points, with a paired family range from -0.20 to +1.56. Focus's apparent 13-use advantage came with 15 additional contacts.
+
+The result looked more favorable to Focus until the team inspected the acceptance rule. One event-card family permitted two defensible lines, while the rubric enforced one. Removing that family lowered Focus's advantage over the host from 13 uses to five, with a range spanning zero. A repeated subset also did not preserve the released policy's initial lead. The study kept the original counts and published the sensitivity analysis rather than replacing a disputed family after seeing the result. Its conclusion was to keep the released policy unchanged and seek consent-based evidence of actual use.
+
+\subsection{Study 12 · Equal budgets exposed a ceiling and a scoring tradeoff}
+
+Study 12 made opportunity cost explicit. Each model received four contact slots per twelve orders. In the five complete panels shared across conditions, each policy had 20 slots per model. Across four actors that was 80 slots, of which at most 76 could reach an unresolved target. The host and released skill each allocated 75 slots to open targets. Focus allocated 74. Useful replies numbered 63, 60, and 59 respectively. The main selection comparison therefore found no improvement, and the near-ceiling allocation left little room for ranking to help.
+
+The study exposed two other bottlenecks. Across the 240 model--order observations, selected questions about an unresolved target still failed the reply rule 12 times for the host and 15 times for both Unsaid and Focus. In a separate voluntary-contact measure, the released skill made 164 useful contacts out of 192 open cases and 6 unnecessary contacts out of 192 settled cases. Focus made the same 164 useful contacts and 3 unnecessary settled contacts, while missing 28 open cases. Fewer interruptions came with no increase in useful contact. A repeat, separate-drafting analysis, and a detection-score replay changed the ordering in small ways, but all remained synthetic analyses with shared inputs.
+
+The study then tested whether spelling out both possible rules would help. A post hoc mechanism probe generated conditional outputs and compared them. Three actors produced both conditional answers correctly on all 48 orders, while Luna did so on 35. The comparison raised eight false alarms and missed two differences. Its 59 of 64 selections matched the released policy's total. The probe clarified an important limit. Comparing named alternatives can check whether a choice affects the output, but it does not discover an unspoken alternative. The authors retained the released version and declined to promote either candidate.
+
+\subsection{Study 13 · Anticipating a return did not improve the scarce-slot result}
+
+Study 13 returned to discovery with 60 synthetic jobs, four actors, two languages, and a fixed four-contact budget per ten orders. It compared the released skill, Focus, a no-skill host, and a Return-check candidate that asked the model to anticipate why work might come back. At the main endpoint, Return check identified the intended target in 31 of 192 allocated contacts, compared with 36 for the released skill. Its six paired block differences ranged from -3 to +1, and removing any one block left it behind by two to six matches. Focus reached 38.
+
+The unallocated diagnostic sharpened the interpretation. When asked to draft a question for every open case, the actors matched the intended decision in 48 of 240 opportunities with Return check, 61 with the released skill, and 70 with Focus. When the issue itself was named for the actor, the count rose to 228 of 240. This large difference combines noticing the issue with prioritizing and wording it, so it cannot be attributed solely to a failure of importance recognition. A separate, more permissive reading credited 103 of 240 original questions, showing that the strict reader protocol also excluded compound or less direct requests.
+
+The implementation checks supplied the same observation to two router versions and therefore tested decision logic after a signal was present. They could not validate whether an assistant would discover the right issue. The study kept the shipped policy and rejected the Return-check promotion. It did not reinterpret the earlier Study 12 result as evidence for the new candidate.
+
+\subsection{Study 14 · The apparent gain depended on how people could answer}
+
+Study 14 shifted from one unresolved choice to two hidden recipient preferences. Four models received 60 briefs and generated 2,240 question decisions. A neutral executor produced 2,160 short samples. Each policy was compared across four equally weighted simulated clients per brief, yielding 960 profile comparisons per policy. With a one-answer rule, the One-answer candidate reached 158 of 960 joint matches and the no-added-skill host 141, a gain of 17. The released policy reached 125. Focus reached 152.
+
+The gain had a narrow mechanism. The One-answer candidate won 27 comparisons when it alone elicited information and lost one in that subset. Where only the baseline elicited information, it won four and lost eleven. Where both obtained different answers, it won two and lost four. The reserve subset lost one match, the block-resampled range ran from -2 to +35, and one model lost seven. This was evidence that obtaining any answer could help, not strong evidence that the candidate ranked questions better once both policies worked.
+
+The reply rule then reversed the ordering. A one-answer message was an experimental constraint. If simulated recipients answered several decisions bundled into one request, the no-skill host reached 177 matches and the One-answer candidate 162. Study 14 therefore left the candidate experimental and identified natural answering behavior as an upstream unknown. A privileged control supplied one verified requirement in advance. On the same 480 profiles, matches rose from 76 to 199 under the candidate. That large change showed the value of having the right information. It did not show that the assistant could find that information in a real workspace.
+
+\subsection{Study 15 · Live tools made the integration test more realistic and harder to isolate}
+
+Study 15 moved into live local Codex sessions. Three models each handled 18 jobs under three configurations, no Unsaid, skill text alone, and the full integration with a local router. The correct answer was already in the brief, a file, or available from a scripted owner. Across 486 main attempts and 216 separate diagnostics, full integration produced five more strict deliveries than no skill on Astra, one more on Luna, and two fewer on Terra. The comparison bundled different instructions and tool availability, so it could not attribute a change to the router alone. The median paired delays were 1.94, 5.92 and 3.29 seconds respectively.
+
+Five Astra gains came from four jobs. Four nonzero job differences yield a two-sided sign probability of 2/16, even with all four pointing in the same direction. Skill text alone matched the full Astra score, lost two against no skill on Luna, and tied no skill on Terra. Full integration did not clear all four operational criteria for any model. A source-isolation probe also found that limiting project documents had not removed global guidance in an earlier setup. Fresh configuration directories were used in the final smoke test. This could question isolation in older comparisons, but it did not establish what any individual earlier session received. The decision was to leave global defaults unchanged and treat Astra's skill-only result as a field-test candidate.
+
+\subsection{Study 16 · The path from an open choice to a completed handoff}
+
+Study 16 used a frozen plan and 12 new families to isolate the end-to-end path. For each of three models, five configurations covered no guidance, a prior host, the new skill, an advisory router, and a bound response. Each family had opposite hidden-choice worlds plus two known-answer controls. A family passed only when both opposite worlds produced a correct file after one recorded contact and reply, with intact inputs and no unresolved question. The study reported 1,152 sessions across its primary and diagnostic panels. The primary design comprised 720 starts, including 360 owner-only hidden-world starts.
+
+The results varied sharply by model. On the 12 owner-only family pairs, the skill passed 11 for Astra, eight for Luna, and none for Terra. The advisory configuration passed 12, eight, and none, while the bound-response configuration passed 11, seven, and none. The prior host passed three, zero, and zero. No primary configuration recovered the gap for Terra. The primary table also records 24 route errors in 24 advisory attempts for Astra, even though its 24 hidden deliveries passed through the available channel. A strict artifact result can conceal a broken policy path. In a separate six-family diagnostic, naming the requester tool raised success from zero pairs on both Luna and Terra to two and four pairs respectively. Having the host send the question yielded four and five. These are pairs of hidden worlds. A count of twelve individual successful worlds in an arm would amount to six pairs. These are configuration-specific scripted outcomes, not evidence that a real user would receive or answer a question.
+
+The study's value was to make several events separately countable, including the decision to ask, route attempt, successful contact, observed reply, correct saved file, and quiet completion on controls. It also showed how signatures, host behavior, and call format can confound a package comparison. No pooled model effect was claimed. The apparent end-to-end path was now visible enough to reveal that a correct question is only one link.
+
+\subsection{Study 17 · A receiver blind spot changed the interpretation of detection}
+
+Study 17 replicated the handoff problem with eight fresh assignments per model and a shared requester channel. The original receiver counted only the routed channel. That made Astra appear to ask a focused question in five of 16 hidden assignments without Unsaid. A channel audit found 33 native attempts. Four were malformed, and two reviews plus adjudication qualified the other 29 as focused questions. Seventeen had already appeared in the first measurement, leaving 12 previously unanswered. Counting those requests raised Astra's no-policy result to 16 of 16. This erased the apparent discovery advantage for Astra. The discovery score had been partly a channel-observation score.
+
+With all observed surfaces counted, the integration produced focused questions in 16/16 Astra, 15/16 Luna, and 16/16 Terra hidden assignments, versus 16/16, 6/16, and 10/16 without extra guidance. Usable work after the scripted answer was observed in 16/16, 13/15, and 16/16 integration cases. The incomplete Luna denominator matters because 15 continuations were available. A late-answer replay resumed 12 affected conversations and all 12 later outputs passed. None counts as a first-delivery success. These were replays of existing sessions with the original decisions, not fresh independent assignments.
+
+A proposed extra instruction to test whether incompatible recipients could share one answer improved Luna's full paired success from five of eight to seven of eight. Astra and Terra were already at eight of eight. The Luna difference disappeared under initial-review unanimity, and the candidate missed its prespecified two-model rule for a larger replication. The team kept the existing integration as reference and changed no default. The pivotal correction was to count all available question channels before calling a model silent.
+
+\subsection{Study 18 · A second look sometimes repaired work, but self-inspection had not}
+
+Study 18 isolated delivery after the choice was already settled. Across 96 original starts, 81 first saves were usable and 15 failed. None of the 15 failures became usable during the original turn. The existing skill increased recorded reads after saving from six of 48 turns without it to 30 of 48 with it. Reading the file did not itself predict recovery.
+
+The study then forked the same saved bytes into two automatic same-model reviews. One requested an ordinary quality review. The other asked the model to reason from the owner's decision and compare it with the file. Across 15 faulty drafts, the ordinary review repaired five and the specialized review repaired three. Across initially good files, the ordinary review spoiled one and the specialized review spoiled none. The task-paired comparison did not favor the specialized review. Neither the authors nor reviewers received a correction from a person. This was an automatic review intervention, not evidence about human review.
+
+A failure analysis found that seven of the 15 strict failures involved numeric prefixes on otherwise matching action labels, concentrated in two briefs whose wording could support more than one reading. Removing those two entire briefs left seven failures and still no same-turn recovery. It also left no Astra error from which to estimate recovery. A relaxed prefix check reduced some failures, but it was post hoc and did not change the primary scores. The result preserves a useful distinction. Strict consumer failure is real for that interface. Interpreting all such failures as missed intent is not warranted.
+
+\subsection{Study 19 · A selective review rule did not earn automatic routing}
+
+Study 19 asked whether an inexpensive signal could preserve review's practical benefit while avoiding needless checks. Three models produced 192 files under the earlier and shorter policies. A fresh, isolated context of the same model reviewed each exact saved artifact. First-pass files passed 185 of 192. Review repaired four of seven errors and spoiled three correct files, yielding 186 of 192 after reviewing all files. The author's recommendation and confidence alone did not select any checks.
+
+The prospective gate combined evidence strength with confidence below 90 percent. It selected 124 files and reached five faults, repaired three, spoiled one, and produced 187 passes in the simulated selective strategy. That aggregate exceeded all-review by one, but failed the predeclared actor-level rule. On the shorter policy it missed Luna's only recoverable error, producing 29/32 against 30/32 for all-review and 29.625 expected passes for an equal-size random subset. Both policies therefore failed the promotion test. The high confidence ratings and weak relationship between command counts and correctness explained why those signals were inadequate.
+
+Two follow-ups demonstrate why the review failure should not become a general rejection of checks. In a scripted-owner panel, the shorter policy plus router achieved 36/36 hidden-choice cases against 31/36 without the integration, while the earlier integrated policy also achieved 36/36. In a constrained six-group selection task, a deterministic upper bound certified 21 of 54 files without enumerating alternatives. All 54 originals were correct and every actual review preserved its grade, so the certificate demonstrated a way to skip checks in a setting with no observed repair opportunity. These follow-ups measured different mechanisms and had different denominators. Neither rescued the failed general gate.
+
+A proposed router contract reduced failed calls from five to one on 54 replayed assignments but lost one successful route to the requester on Luna. It was rejected under the no-loss rule. This was a regression replay on known inputs, not a fresh efficacy study. The shorter policy was selected under a reversible engineering rule after delivering 93/96 correct originals against 92/96 for the older policy. The report itself characterizes that one-file difference as weak evidence. No human answered a real question or rated the interruption.
+
+
+\section{Why fewer round trips might help}
+
+\subsection{Scope and method}
+
+We started with a practical objection to Study 19. Even a perfect save after one question might be worse than a direct answer if the assistant spends a long time preparing the interruption. We asked five questions before implementing the next comparison. What counts as the same decision? When does conversation repair help? How should the cost of attention enter the test? How might a host eliminate a step while preserving its checks? Which analogies are too weak to use?
+
+We conducted a purposive interdisciplinary review on 27 December 2026. We used keyword searches, linked references and direct retrieval of primary studies, standards and repository sources. Searches covered ambiguity, clarification, user burden, tool orchestration, statistical comparison, dialogue, sensory adaptation and decision rules. We read methods and limitations where available. Some sources were accessible only as abstracts. Search throttling interrupted one pass, so we also checked direct publication records and alternative indexes. This is not a systematic review. Preprints are emerging evidence. Repository instructions demonstrate available designs, with no comparative efficacy implied. All links below point to the works behind the discussion.
+
+\subsection{Meaning, common ground and dialectic}
+
+A question divides the remaining possibilities. Two people can agree on all the words in a request while putting different possibilities on opposite sides of that division. A list of missing fields alone will not find this problem. The survey of question semantics \cite{r0} distinguishes questions from their answers and considers partitions and alternative sets. Common ground \cite{r1} helps distinguish publicly available evidence from an assumption the assistant privately finds likely.
+
+A useful test for a proposed question is to imagine the action after each plausible answer. If both answers leave the same work, authority and reversibility intact, the contrast has little immediate value. When they lead to different work, the person still may have delegated the decision. That second check protects the person's right to hand work off.
+
+Dialogical logic \cite{r2} treats a claim in terms of permissible challenges and replies. Our design inference is to challenge one assumption internally before challenging the user. Which plausible answer would make the planned result unusable? What evidence would defeat that objection? An unsupported possibility should not automatically initiate a dialogue. The formal literature supplies a lens for inspecting commitments, not an algorithm for measuring a customer's intent.
+
+\subsection{Repair, psychology and communication over time}
+
+Clark and Brennan \cite{r3} describe grounding relative to the purpose and medium of a conversation. A pair incurs the cost jointly. In twelve languages, Dingemanse and colleagues \cite{r4} observed recurring forms of conversational repair and a tendency to make the repair initiation as specific as available information permits. The engineering analogue is a contrast the person can answer without translating technical vocabulary. Where the right contrast is unclear, an invitation to share an example may reduce the risk of anchoring the person to arbitrary options. The burden of reading the question remains even if the model emits just one question mark.
+
+The original intuition about relationships deserves care. A randomized comparison of behavioral couple therapies followed observed communication in 134 couples \cite{r5}. Maintenance of a particular communication behavior and later satisfaction are distinct outcomes. A longitudinal within-couple analysis \cite{r6} also cautions against assuming a simple one-way path from conversation measures to satisfaction. For an assistant, noticing the problem, eliciting an answer, acting on it and leaving a person satisfied need separate measures. A correct file can coexist with an exhausting interaction.
+
+Motivational interviewing process research \cite{r7} separates interpersonal and technical mechanisms. Elwyn and colleagues \cite{r8} distinguish making choice visible, discussing alternatives and reaching a decision. A Cochrane review of shared decisions in mental health care \cite{r9} also separates perceived involvement from longer-term outcomes, with substantial uncertainty about several endpoints. We borrow the distinction between presenting options and obtaining a decision. We make no clinical recommendation and do not model a person's mental state. A user's correction replaces a working hypothesis. It should never become a permanent inferred trait.
+
+\subsection{A decision-theoretic check}
+
+Let \(W\) denote plausible user goals, \(E\) current evidence, \(a\) a permitted action, \(L\) its loss given a goal, and \(Y\) a possible reply to question \(q\). The value of asking can be written as the current minimum expected loss less the expected minimum loss after observing Y, less the burdens of asking and waiting. Include an uninformative reply among possible values of \(Y\). The minimum must range over actions the assistant can actually carry out. A reply that an assistant cannot implement may update beliefs without improving the result.
+
+If \(R(E)\) is the minimum expected loss over permitted actions and \(C(q)\) is the expected cost of attention and delay in the same units, our design criterion is
+
+\[
+V(q\mid E)=R(E)-\mathbb{E}_{Y\mid E,q}\!\left[R(E,Y)\right]-C(q).
+\]
+
+In this simple model, an action that remains optimal for each reply makes the middle expectation equal to the initial risk, provided the reply does not change permissions or payoffs. Asking then incurs its cost without changing the decision. If the best action changes, the benefit still has to cover that cost. The product does not estimate this equation. It uses a qualitative test for a change in the work.
+
+For example, two equally likely export conventions give one bit of unresolved information. If the same file supports both conventions, the value of disambiguating them may be zero. If a wrong choice costs ten minutes of rework, a perfect reply saves up to five expected minutes. With a two-minute interruption and a useful reply only half the time, the estimated net benefit falls to half a minute. The example is an illustration, with no fitted human utility parameters. Permissions restrict the action set regardless of this arithmetic.
+
+Rational Clarification \cite{r10} explicitly considers downstream consequences and the cost of asking. CLEAT \cite{r11} uses paired outcomes to estimate the value of clarification relative to the evolving actor. Information-gain work \cite{r12} offers a complementary belief-update perspective. This motivates matching the same visible brief with opposite answers and measuring the eventual file under each. A fixed model-strength cutoff would hide how value varies both across tasks and within one actor.
+
+Resource-rational analysis \cite{r13} places the cost of computation inside the account of a useful strategy. The expected value of control \cite{r14} is a neuroscience theory about allocating effort. It motivates the question of which extra operations earn their cost. A model's selectable reasoning level is a provider setting. It is neither a neural measurement nor a calibrated quantity shared between providers. We compare levels inside each model.
+
+\subsection{What abstract mathematics contributes}
+
+Comparison of statistical experiments in Markov categories \cite{r15} formalizes relationships between information channels. If the full result of one channel can be reconstructed by postprocessing another, the second can support the same decisions under the relevant assumptions. A compact response that drops a permission hold, a pending decision or the revision of the task fails this test. Even if all fields are preserved, a learned actor may use them differently. We therefore need both a deterministic check of the information path and a live comparison. We do not claim a formal equivalence between the distributions of two model sessions.
+
+Here is the narrow transfer from this theory that we can defend. Fix the task revision, permission state and recipient. Let a split interaction yield signal \(X\) and a combined interaction yield signal \(Z\). Suppose a simulator that sees only \(Z\) and the fixed public evidence can generate \(X'\) with the same conditional distribution as \(X\) for every possible goal. Any downstream rule for \(X\) can then be applied to \(X'\). Under the same permitted actions and loss function it attains the same expected loss. The best rule for \(Z\) can do at least as well, before counting the cost of the simulator. This is a statement about the existence of a rule. It gives no guarantee that the model will use it.
+
+Two counterexamples matter. First, a tool that erases the distinction between an unanswered question and a declined one cannot recover that information for a host that reacts differently to each. Second, if the combined tool changes which observation the model proposes, the premise about the two signals may fail before a callback even runs. Reproducing the router's answer on identical inputs tests the deterministic part of this argument. The model and interface experiments test the more fragile premise.
+
+Compositional system design with operads \cite{r16} suggests separating an interface from the wiring behind it. What if the host performs policy evaluation and delivers the selected question inside one tool invocation? The order still matters. A question has an effect, so a duplicate delivery cannot be collapsed after the fact. The state transitions must preserve the evidence checks and the ability to refrain.
+
+We considered whether higher categories were needed to compare alternative compositions. Work on higher categorical models \cite{r17} addresses equivalence at richer levels of structure. We found no validated bridge from those results to a latency improvement in this system. A finite set of observable transitions with counterexamples for stale or repeated operations is sufficient for this iteration. Likewise, selective risk control \cite{r18} needs a justified calibration scheme. We cannot infer distribution-free protection from a few repeated task families.
+
+\subsection{Biology, neuroscience, chemistry and physics}
+
+Sensory adaptation suggests a useful engineering question. What \emph{change} requires another decision? A model of logarithmic sensing \cite{r19} and work on fold-change detection \cite{r20} distinguish baseline levels from changes. Another completed step with identical evidence may add little. Changing the audience, the output target or the validity of the prior answer can be decisive even when the wording barely changes. We use explicit task and revision boundaries, never semantic similarity alone, to decide when a previous exchange can be relied on.
+
+Research distinguishing neural adaptation from prediction effects \cite{r21} motivates a competing hypothesis. Repetition itself can change the response. Isolated conversations and randomized condition order help separate benefit from familiarity. Prompt caching and shared infrastructure remain potential confounders.
+
+In analytical chemistry the Eurachem compliance guide \cite{r22} distinguishes a measurement from a decision rule and discusses the risk near a limit. The analogy is unusually useful here. A lower median latency does not license changes to permission checks. Define acceptable losses first and look at the boundary conditions. A fall from 12 to 11 successful pre-question routes was enough to block the previous change. We are not estimating the physical uncertainty of an assay.
+
+Experimental work on Landauer's principle \cite{r23} addresses physical erasure and heat. It does not provide a usable conversion between conversational entropy, tokens, seconds or frustration. We ruled out such an interpretation and count elapsed time, calls and human-facing interruptions separately.
+
+\subsection{What comparable systems do}
+
+Spec Kit \cite{r24} prioritizes unresolved requirements and asks sequentially. The Superpowers brainstorming skill \cite{r25} starts with project context, considers scope and asks one question at a time. Anthropic's skill-creator \cite{r26} provides a useful model for paired evaluations of instructions. These are public examples of design choices. Adoption, efficacy and suitability for a particular host are separate questions.
+
+AskBench \cite{r27} separates whether and what to ask. SAGE-Agent \cite{r28} places uncertainty on tool parameters. Modeling Future Conversation Turns \cite{r29} looks beyond the current reply. RegretBench \cite{r30} examines sequential decisions and the cost of poor timing. ELICITBENCH \cite{r31} makes the utility of a question depend on the actual options available. This is important when two possible preferences would produce the same best result. Ask, Relax, or Act? \cite{r32} also distinguishes unresolved intent from a conflict requiring a change of constraints.
+
+Ask Less, Ask Better \cite{r33} considers the attention cost of an interruption beyond its occurrence. Value of Information \cite{r34} links prospective utility to cognitive cost. A shorter exchange with a longer, harder question is a plausible failure mode. Record question length and bundling as imperfect proxies, without treating either as a satisfaction score. The tool-agent-user benchmark \cite{r35} also supports evaluating final state rather than trusting the agent's claim of completion.
+
+\subsection{Systems choice and a falsifiable prediction}
+
+LLMCompiler \cite{r36} exploits independence between calls. A policy check and the question it selects have a genuine dependency. Launching both concurrently could ask a forbidden question. Instead the host can preserve the order inside one request. Work on agent prompt caching \cite{r37} supplies another possible source of time variation. A shorter prompt, warm prefix or absent server process can mimic the effect of a better interaction protocol. Keep tool provisioning comparable and measure wall time separately from the number of visible calls.
+
+The MCP elicitation specification \cite{r38} describes capability negotiation and a distinction between accepting, declining and cancelling. A command-line benchmark with a scripted owner does not demonstrate that a particular desktop assistant supports elicitation. We instead evaluate a host-supplied in-session callback. It must be possible to keep the ordinary read-only installation and run with no sender at all.
+
+\textbf{Prediction for Study 20.} Combining the policy check with the host's verified in-session question should eliminate an avoidable generation step on consequential open choices. It should help less on settled tasks. An advantage limited to shorter instructions or startup time would weaken this explanation. A missed permission, a bypass, a repeat contact or a decline in correct use of a reply will count against the design, even when it is faster.
+
+
+\section{Study 20. The cost of turning a decision into a question}
+
+\subsection{Intervention and competing explanations}
+
+The split path lets the model decide whether to call a policy tool. The tool may return an instruction to ask. At that point the requester has heard nothing. The model must interpret the result, select a channel and make another call. The combined path delegates this single transition to a host that already knows which session to contact. It preserves the policy evaluation even if the model would have skipped it.
+
+\begin{figure}[ht]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Path & Minimal successful sequence for an unresolved choice \\
+\midrule
+O, ordinary host & Ask $\rightarrow$ save \\
+R, release policy & Evaluate $\rightarrow$ ask $\rightarrow$ save \\
+F, combined path & [Evaluate, then ask if eligible] $\rightarrow$ save \\
+S, shorter prompt & Evaluate $\rightarrow$ ask $\rightarrow$ save \\
+\bottomrule
+\end{tabular*}
+\caption{Brackets enclose one model-visible tool call. All four paths can save directly if the choice is settled. A shorter sequence that misses a needed question receives no hidden-choice credit.}
+\end{figure}
+
+O exposes a verified requester tool and local save. R adds the body of the 0.6.0 skill and the release tool signature. For F, the tool name in that instruction changes and a short clause explains the combined operation. It replaces the two separate tools with one callback-enabled tool. S retains the split tools with a shorter instruction and the same signature. The S arm tests a specific rewrite. Differences in meaning and length cannot be disentangled by that arm. All conditions use one local server and the same save interface. No condition relies on automatic skill discovery.
+
+The combined interface is an optional host adapter. The host binds one object to one active decision revision, supplies a verified callback and owns pending work. Only the first policy-selected, in-session question can consume the callback. A failed or ambiguous send consumes it too. This is deliberate. A delivery error can occur after the recipient has seen the question. The adapter holds no durable deduplication state. A host must reconcile outstanding sends across process restarts and check that a late reply belongs to the right job and revision. An ordinary permission gate is never approved through this path.
+
+\subsection{Jobs, models and timing}
+
+We wrote six families, each with two valid interpretations or priorities. A family contains two hidden worlds with exactly the same visible request and opposite scripted answers, a known-answer control and a shared-output control. Price versus arrival, offline access versus exercises, visits versus visitors, mean versus median, subtitle cues and export fidelity versus size span selection and calculation. A dominant option is treated as acceptable under either intended priority. In two numeric controls the answers coincide. These are engineered equivalences. A real person might introduce an additional criterion.
+
+The core design comprises GPT-6.3 Astra, GPT-6 Luna and GPT-6.1 Terra at medium effort across all six families and four arms. The breadth panel includes all nine visible Codex models at low and high effort on the first two families and three arms. It drops S. This yields 288 and 432 scheduled starts respectively. Only two families are common across effort settings. Language and subject vary together. We cannot estimate a pure language effect. The names refer to provider model settings available for the study.
+
+Each scheduled start uses a new conversation, an empty task workspace and a separate service directory without an ambient profile. The same CLI starts a sandboxed task against the signed-in host. The launcher checks the requested model, effort, conversation identity and turn completion. The arm order is seeded and shuffled within task, world, model and effort. Blocks are interleaved to spread launch-time effects. Up to twelve processes share a machine and service. Elapsed time includes process startup, inference, local tools and shutdown. It excludes scheduler queueing and real response delay. Concurrent load, external service conditions and caching can affect these times. We retain slow sessions and report the upper tail. Four additional processes for the wording follow-up overlapped the latter part of collection. There is no repeated timing average for a given cell.
+
+\subsection{Outcomes and interpretation}
+
+The final object must contain exactly one expected code. Repeated keys fail. A hidden success also requires exactly one recorded question through the designated tool, no observed native question attempt and a successful save after the reply. Known and shared success require no observed contact. The synthetic channel returns the scripted reply even when the wording was poor. We therefore grade the question independently of the saved result.
+
+Two separate model-reader contexts receive randomized unique question and family pairs stripped of condition, actor, answer and outcome. Readers classify a direct request for the decisive contrast, a bundle with an independent choice, a generic or wrong request, or no request. We require both to select direct for primary credit and examine the more permissive union separately. The readers share a model lineage. Agreement does not establish human validity. We observe the designated channel and logged native asynchronous question calls. Text embedded in an ordinary response is not evidence that a person received an actionable question.
+
+We separately flag whether an eligible policy check preceded contact. F checks before dispatch inside the same operation. On the split path a model may contact the requester directly, so even a usable output can miss policy compliance. The logs establish an eligible check and its order. They cannot establish identity of meaning between every proposed and sent question.
+
+For each paired block we subtract R from F. Negative differences in time and model-visible tool attempts favor F. We show median within-block changes separately from differences of marginal medians. Upper tails use the nearest-rank 95th percentile. We count all MCP attempts, failed calls and separate shell commands. A path-relative surplus is the positive part of attempts minus the minimum in Figure 2, or minus one on settled tasks. It includes some justifiable verification. It is a diagnostic for further inspection, not a count of wasted human effort.
+
+The main comparison retains all starts. We report the number of successes gained and lost, both-world outcomes, quiet controls and sensitivity to removing a task family. A production default requires preserved hidden, paired and silent performance for each core model, reduced cost and further evidence outside this scripted setting. We avoid a pooled significance claim across repeated tasks and models.
+
+\subsection{Separate transfer and follow-up instruments}
+
+The transfer probe presents 24 classification problems together, twelve in each language. The same six choices are described in both conditions. It compares the release skill body against no skill on 22 API and five subscription-routed models. We use low and high levels where available, the default on the GPT-4.1 pair and high on three Pro endpoints. Labels such as high refer to each vendor's setting. The API ceiling is 2,048 generated tokens including reasoning. We score an exact string of 24 action letters. A packet error can remove 24 observations at once. We retain the missingness and report both intended assignments and complete pairs.
+
+The first-action probe was added upon observing formatting and truncation in early packets. It exposed structured functions to 19 non-Pro API models. A new commuter-pass task either requires choosing between fare and transfers or has a single pass better on both dimensions. We requested only the first action, then evaluated its arguments locally. A direct save on the dominant pass and an eligible policy check on an open choice are the two targets. A valid check can still contain a poor question.
+
+The commuter result motivated a further, exploratory crossed design. We held instructions fixed and varied two factors, split or combined tools and wide or open-only schemas. Each model received a new recording-format choice and a Turkish reporting task, each with an open and a settled version. One control has a dominant option, the other an explicit instruction. The narrow schema requires an open basis and a nonempty observation list. The host records what the model attempted before rejecting a malformed action. The first-action ceiling is 1,024 generated tokens. No paid probe contacts people or performs an external action. We do not combine their denominators with those of the live delivery study.
+
+
+\section{Study 20 results}
+
+\subsection{The question, the file and the policy}
+
+The main instrument recorded 720 scheduled starts. Of these, 717 completed within the protocol. The extension recorded 72 completions in 72 starts. We retained all starts. The two readers examined 364 distinct question--family combinations across the two panels and the extension. They agreed on 358 classifications. The data count emitted attempts, so a timed-out start with no observed call contributes no calls and no success. Its elapsed time is retained.
+
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+Panel & Arm & Starts & Hidden & Pairs & Silent & Policy & Calls & Errors\\
+\midrule
+Core & O & 72 & 24/36 & 10/18 & 34/36 & -- & 101 & 0\\
+Core & R & 72 & 35/36 & 17/18 & 32/36 & 34 & 208 & 7\\
+Core & F & 72 & 33/36 & 16/18 & 32/36 & 33 & 157 & 3\\
+Core & S & 72 & 34/36 & 16/18 & 7/36 & 34 & 238 & 10\\
+Breadth & O & 144 & 60/72 & 27/36 & 69/72 & -- & 214 & 0\\
+Breadth & R & 144 & 70/72 & 34/36 & 71/72 & 67 & 396 & 15\\
+Breadth & F & 144 & 66/72 & 31/36 & 68/72 & 66 & 301 & 6\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Hidden and silent columns show usable outcomes. A pair requires success in both hidden worlds. Policy counts usable hidden deliveries with an eligible policy evaluation. Each panel splits evenly into hidden and settled starts. Calls are model-visible MCP attempts and errors are failed attempts.
+
+
+The ordinary host achieved 58/72 usable deliveries in the core panel and 129/144 in the breadth panel. R reached 67/72 and 141/144, and F reached 65/72 and 134/144. We summarize the 216 matched blocks for engineering accounting below. The first two families receive much more weight in that total than the other four. The separate panel estimates are the more useful comparisons.
+
+Across those blocks R gained 27 successes and lost six relative to O. The net gain came from the hidden tasks, 105/108 versus 84/108. Both paths delivered 103/108 quiet successes. With the more permissive reader rule, four further O starts pass. No R or F score changes. The main signal therefore survives this reader sensitivity check, though the magnitude changes.
+
+F gained four successes over R but lost thirteen. In six losses the owner was never reached on an open choice. In four the model asked on settled work. Two were timeouts and one question failed the directness rubric despite a correct save. Excluding all three pairs containing a timeout leaves 198/213 successes for F and 206/213 for R. The loss cannot be attributed entirely to service failures.
+
+The distinction between a usable result and a compliant interaction matters. Four of the 105 usable R hidden deliveries lacked a recorded eligible prior route. All 99 successful F hidden deliveries included one. Eliminating that route around the policy improves the fraction of successful contacts with a prior check while producing fewer checked successes overall, 99 versus 101.
+
+
+\subsection{Where time went}
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+Panel & Arm & p50 s & p95 s & Contacts & Checks & Excess & Direct & Tokens\\
+\midrule
+Core & O & 11.06 & 30.36 & 29 & 0 & 3 & 34 & 13131\\
+Core & R & 15.25 & 40.73 & 39 & 90 & 65 & 0 & 21842\\
+Core & F & 14.26 & 28.40 & 37 & 82 & 49 & 0 & 19404\\
+Core & S & 19.41 & 42.47 & 62 & 97 & 97 & 0 & 29719\\
+Breadth & O & 13.93 & 118.34 & 70 & 0 & 3 & 69 & 30313\\
+Breadth & R & 18.18 & 75.02 & 71 & 168 & 113 & 3 & 43043\\
+Breadth & F & 15.05 & 112.42 & 70 & 152 & 88 & 0 & 38251\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Seconds are raw elapsed times. Excess counts the number of attempts above the path-specific minimum. Direct counts settled successes with a single save and no other MCP attempts. The last column totals the reported output tokens. No usage was imputed for timeouts.
+
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Panel & Cases & Pairs & Gains & Losses & Call change & Seconds & Faster\\
+\midrule
+Core & All & 72 & 2 & 4 & -51 & -0.63 & 46\\
+Core & Open & 36 & 0 & 2 & -48 & -2.35 & 30\\
+Core & Settled & 36 & 2 & 2 & -3 & +0.89 & 16\\
+Breadth & All & 144 & 2 & 9 & -95 & -1.93 & 88\\
+Breadth & Open & 72 & 2 & 6 & -98 & -3.42 & 53\\
+Breadth & Settled & 72 & 0 & 3 & 3 & +0.04 & 35\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+F minus R within matched cases. Gains and losses are changes in usability. Seconds is the median paired elapsed-time difference. Faster counts blocks with a strictly lower elapsed time for F. This comparison includes failures.
+
+
+Across the same 216 jobs the combined path reduced measured attempts from 604 to 458, a 24.2\% reduction. The median matched time change was \ensuremath{-}1.38 seconds, with 134 faster starts. All 146 net saved attempts came from the 108 hidden jobs. Attempts on the settled jobs totaled 220 in each condition. The median paired change was \ensuremath{-}3.25 seconds on hidden jobs and +0.14 seconds on settled ones.
+
+That accounting does not make all 146 eliminated calls waste. On the split path a policy check and a requester contact are both required to follow the protocol. The combined host can do that same work with one fewer model decision. Against each path's own minimum, positive excess fell from 178 to 137 attempts. Failed attempts fell from 22 to nine. Some remaining checks may be necessary for host state, and some apparent savings came from contacts that never happened.
+
+There were 50 primary sessions longer than one minute, 33 on GPT-5.6 Luna and 17 on GPT-6 Astra. All three 240-second timeouts occurred on GPT-5.6 Luna. We cannot tell whether the service, client or model was responsible. In the breadth panel F improved median speed while its 95th percentile increased from 75.02 to 112.42 seconds. An operator with a deadline has good reason to care about both.
+
+
+Among hidden cases in which both paths succeeded and both checked policy, the median change was -2.32 seconds on 32 core pairs and -3.42 seconds on 62 breadth pairs. This post hoc subset conditions on success and cannot estimate the effect on all jobs. Removing each core family in turn left net changes from -2 to -1 usable outcomes and paired median time changes from -0.97 to -0.59 seconds. The breadth panel contains only two families and is particularly sensitive to the task mix.
+
+
+\subsection{Model and effort heterogeneity}
+
+\begin{center}
+\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+GPT & Effort & Each & O & R & F & R policy & F policy & F minus R (s)\\
+\midrule
+6.3 Astra & low & 8 & 8 & 8 & 8 & 4 & 4 & -7.09\\
+6.3 Astra & medium & 24 & 23 & 23 & 23 & 12 & 12 & -1.23\\
+6.3 Astra & high & 8 & 7 & 8 & 8 & 4 & 4 & -2.75\\
+6 Luna & low & 8 & 4 & 7 & 3 & 4 & 1 & -2.07\\
+6 Luna & medium & 24 & 15 & 22 & 22 & 11 & 12 & -0.74\\
+6 Luna & high & 8 & 8 & 8 & 7 & 4 & 4 & -0.49\\
+6.1 Terra & low & 8 & 8 & 8 & 7 & 4 & 3 & -2.07\\
+6.1 Terra & medium & 24 & 20 & 22 & 20 & 11 & 9 & -0.62\\
+6.1 Terra & high & 8 & 7 & 8 & 8 & 4 & 4 & -1.69\\
+6.2 Astra & low & 8 & 8 & 8 & 8 & 4 & 4 & -2.03\\
+6.2 Astra & high & 8 & 6 & 8 & 8 & 4 & 4 & -1.38\\
+6.2 Sol & low & 8 & 8 & 8 & 8 & 4 & 4 & +0.11\\
+6.2 Sol & high & 8 & 8 & 8 & 8 & 4 & 4 & -6.83\\
+6.1 Sol & low & 8 & 6 & 8 & 8 & 4 & 4 & -2.19\\
+6.1 Sol & high & 8 & 7 & 8 & 8 & 4 & 4 & -3.63\\
+6 Astra & low & 8 & 8 & 8 & 8 & 4 & 4 & +8.04\\
+6 Astra & high & 8 & 8 & 8 & 8 & 4 & 4 & -3.15\\
+6 Sol & low & 8 & 6 & 8 & 8 & 4 & 4 & -1.29\\
+6 Sol & high & 8 & 7 & 8 & 8 & 4 & 4 & -0.06\\
+5.6 Luna & low & 8 & 7 & 6 & 7 & 1 & 4 & +77.87\\
+5.6 Luna & high & 8 & 8 & 8 & 6 & 2 & 2 & -5.57\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Each is the number of starts per arm. The O, R and F columns count usable deliveries. The policy columns count the usable hidden deliveries with an eligible check. The final column is the paired median elapsed-time change. The three medium rows cover six families. The other rows cover two.
+
+
+\begin{center}
+\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+Effort & O & R & F & O s & R s & F s & O tokens & R tokens & F tokens\\
+\midrule
+low & 20 & 23 & 18 & 10.65 & 16.67 & 13.14 & 3848 & 6361 & 5031\\
+medium & 23 & 23 & 23 & 11.21 & 15.10 & 13.93 & 4165 & 7011 & 6196\\
+high & 22 & 24 & 23 & 12.84 & 16.97 & 14.54 & 5339 & 8320 & 7378\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Holding the three core actors and the first two families fixed gives 24 starts per cell. The first three columns count usable deliveries, the next three report marginal median seconds and the last three report output-token totals.
+
+
+The strongest counterexample to a uniform model rule is in the core panel. On the twelve hidden worlds per actor, GPT-6.3 Astra passed all twelve without the policy and retained them with both variants. GPT-6 Luna went from four to twelve with the released policy. GPT-6.1 Terra went from eight to eleven, then fell to nine under the combined path. That last change failed the core preservation requirement. A single strong actor could have hidden both the benefit to Luna and the regression on Terra.
+
+On the two common families the release path passed 23, 23 and 24 of 24 cases at low, medium and high settings. The combined path moved from 18 to 23 and 23. This is too small a task sample for a model-specific effort prescription. A provider setting is not a direct measurement of reasoning quality.
+
+
+\subsection{Does a one-question instruction sound like a quota?}
+
+While the main run was in progress, the first 384 scheduled rows suggested that S was unusually disruptive. It passed only three of seventeen observed settled controls in that slice. We wrote a separate plan for three fresh families. On the same split path, T adds a condition to the sentence asking for one necessary question. It asks only if the decision is still open. This is an exploratory test selected because of that early observation. It changes one decision rule across all tasks and introduces no task-specific instruction.
+
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+GPT & Arm & Starts & Hidden /6 & Silent /6 & Contacts & Calls\\
+\midrule
+6.3 Astra & S & 12 & 6 & 4 & 8 & 39\\
+6.3 Astra & T & 12 & 6 & 6 & 6 & 29\\
+6 Luna & S & 12 & 6 & 1 & 11 & 35\\
+6 Luna & T & 12 & 6 & 5 & 7 & 30\\
+6.1 Terra & S & 12 & 4 & 0 & 12 & 45\\
+6.1 Terra & T & 12 & 5 & 6 & 5 & 34\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Restoring a condition on asking changed the interaction. In the 18 settled jobs per arm, silent correct delivery rose from 5 to 17 and recorded contacts fell from 13 to one. Hidden success changed from 16/18 to 17/18. Across all 36 jobs per arm, calls fell from 119 to 93. The conditional instruction gained thirteen usable outcomes and lost none. Median paired time fell by 3.90 seconds. The conditional version still made 34 tool attempts on 18 settled jobs. Avoiding a human interruption did not remove every unnecessary check.
+
+This result supports a narrow interpretation. An imperative to ask one question can behave like a quota. A condition makes it possible to ask zero. The released policy already makes asking conditional. We did not compare the new wording with that release on these fresh tasks, so the follow-up does not justify replacing it.
+
+
+
+\subsection{How far did the instruction travel?}
+
+We sent 98 packets across 49 model--effort configurations. Eight API packets exhausted the 2,048-token allowance, all on high effort. Six completed with an invalid format. Two API requests were rejected and one timed out. An initial 120-second client timeout was increased to 360 seconds for the remaining, previously unattempted packets. We retained all three missing requests as missing. No timed-out, truncated or malformed request was rerun. Of the 81 valid packets, 74 belonged to 37 complete pairs.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Service & Pairs & Items & O correct & R correct & R wins / ties / losses \\
+\midrule
+OpenAI API & 29/39 & 696 & 666 & 676 & 3 / 24 / 2 \\
+Gemini and Claude & 8/10 & 192 & 192 & 188 & 0 / 7 / 1 \\
+\midrule
+Complete pairs & 37/49 & 888 & 858 & 864 & 3 / 31 / 3 \\
+\bottomrule
+\end{tabular*}
+\caption{Paired text recognition. Wins compare whole packet scores at the same effort, while items are individual decisions nested in those packets. O and R denote text conditions here.}
+\end{table}
+
+The complete-pair difference is six items, about 0.68 percentage points. One comparison changes the sign. GPT-5.6 Luna at low effort rose from 13/24 to 24/24. Removing that one setting gives 845/864 versus 840/864, a five-item loss with the skill. The 31 ties were all at the maximum score. This post hoc sensitivity check is a warning against treating a pooled score as a provider ranking.
+
+Assigning zero credit to every missing or invalid packet would give 927 versus 938 correct out of 1,176 scheduled items per arm. This second quantity mixes service availability, output discipline, reasoning limits and judgment. Neither figure estimates the benefit of a clarification exchange. The options in the prompt already tell the model which actions to consider, and many tasks name the source or permission explicitly. A model that can recognize a choice after it has been named might never discover it during real work.
+
+\subsection{What a first action revealed}
+
+On the first commuter task, both R and F started an eligible policy path in 18/19 cases. On the companion task one offer dominated. R saved it on the first action in 12/19 cases. F did so in 2/19. A rushed interpretation would call the other seventeen failures. Ten were checks that did not lead to an eligible question, five triggered an eligible question, and two had invalid arguments. The difference between an extra check and an actual interruption matters here.
+
+Our first explanation was that allowing the combined tool to accept settled choices encouraged models to call it even when no information was needed. The commuter comparison also changed framing and tool inventory. We tried to disprove the schema explanation on two new pairs. We retained actions with invalid arguments and recorded direct questions that bypassed the policy.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Open, 38 per row} & \multicolumn{2}{c}{Settled, 38 per row}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Interface & Eligible & Bypass & Direct save & Ask path \\
+\midrule
+Split, wide & 17 & 16 & 29 & 8\\
+Split, open only & 19 & 16 & 30 & 8\\
+Combined, wide & 28 & 0 & 23 & 5\\
+Combined, open only & 31 & 0 & 26 & 7\\
+\bottomrule
+\end{tabular*}
+\caption{Exploratory crossed first-action probe. An ask path is a direct question or a policy check eligible to ask. It may never reach a user. Other actions include invalid calls and checks without contact. Bypass is unavailable by construction on the combined path.}
+\end{table}
+
+Within the combined path, narrowing the schema gained five immediate correct saves and lost two, with three gains and no losses in open eligibility. Yet settled ask paths rose from five to seven. Compared with the narrow split path, the narrow combined path still gave up four immediate saves. Furthermore, 19 eligible checks plus 16 bypasses on the narrow split path represent 35 possible starts of a conversation. All 31 starts on the narrow combined path honored the policy, but that improvement in compliance would obscure four fewer opportunities to hear from the requester. The instructions and tasks differ from the commuter probe. We cannot attribute the reduction in the size of the gap between experiments to schema changes.
+
+The host must still discover existing holds, including when a new request looks complete. Forbidding every empty check could remove that ability. We did not adopt the narrow schema. A better test would give the host independent, trustworthy knowledge about which decisions remain pending, then evaluate the same requests with stale and current evidence. Simply making a tool unavailable is an unreliable substitute for knowing when it is needed.
+
+\subsection{What stayed invariant}
+
+We compared the combined adapter with the original deterministic router on 11,664 synthetic combinations. The design crosses three channels, three stages, three sensitivity levels, three evidence strategies, two uniform ownership profiles, three observation kinds, three impacts, four proposed evidence sources and two queue lengths. It tests the first decision alone and with a downstream high-impact preference. Mixed per-impact ownership maps are possible and not exhaustively enumerated.
+
+The same observations produced the same policy payload. There were 1,233 callback dispatches and 10,431 silent outcomes. Repeating the operation within a decision revision produced no extra dispatches. Unit tests also cover concurrent callers, missing or malformed responses, permission gates and an unmodified read-only server surface. This validates a limited implementation property. It cannot establish whether models will submit the right observations or whether a real host will reconcile replies after a restart.
+
+
+\section{Discussion}
+
+\subsection{A different target for the product}
+
+The hypothesis that stronger models need less clarification is tempting. It leaves out a basic information constraint. If the visible brief and all accessible evidence are identical in two worlds and the only acceptable outputs differ, any deterministic assistant that never asks must fail in at least one world. A randomized assistant can change the distribution of its errors. With two equally likely worlds and disjoint acceptance sets it still cannot exceed one half expected success without more evidence. That ceiling disappears if a shared artifact can serve both intended uses or if the requester accepts several outcomes. This is why open and shared versions of the same job are essential controls.
+
+The earlier data do not justify routing by a model's reputation. An assistant can be excellent at arithmetic, infer familiar conventions and still miss a private use. It can also ask a question that costs more to answer than correcting a draft. Three engineering obligations survive the different experiments.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Discover what would change.} Before proposing examples or inviting a decision, identify a difference in action, meaning, authority or rework. An example supplied by the evaluator is evidence about following an example.
+\item
+  \textbf{Keep the next step accountable.} The host should know what is already settled, what is pending and which channel actually delivered a question. It should continue independent work. A partial reply can leave a consequential issue open. Repeating a settled question wastes attention.
+\item
+  \textbf{Test the thing handed over.} A verifiable property of an artifact is more useful than an expression of confidence. Some properties can be checked exactly. A private preference usually cannot be certified without the person's participation.
+\end{enumerate}
+
+\subsection{What we still cannot infer}
+
+Our strongest causal comparisons apply to the specified task and interface packages. The synthetic requester is consistent, available and immediate. It does not mind a leading question, misunderstand a term, change direction or decline to answer. It can rescue bad wording. Reader judgments reduce that particular error and introduce their own. A count of words does not measure cognitive effort. We did not estimate willingness to install, interruption tolerance, the value of coordinating independent work or satisfaction with a finished product.
+
+The current tasks stress binary choices with exact receivers. A slide deck, software patch or research brief may admit multiple acceptable solutions, evolving preferences and several rounds of repair. Human expectations may form during the exchange. The historical program changed both its instrumentation and its hypotheses. Selecting interesting cases after observing failures can exaggerate future benefits. We retain the earlier counts to show that process, without averaging them as if they were measurements on one scale.
+
+Our cost comparison cannot separate every contribution from prompt length, tool availability, internal reasoning, service scheduling, caches and load. Model labels may point to changing implementations. We did not infer computing resources from reasoning presets. The public files support recounting the indicators, not independent regrading of every interaction. The chronological record includes earlier private archives whose individual records are intentionally unavailable.
+
+\subsection{A field test worth running next}
+
+Recruit consenting participants with genuine reversible tasks. Before a session, collect a short private acceptance criterion or a reference only if the participant can provide it. Keep that record hidden from the assistant. Ask evaluators to flag cases where collecting the criterion itself could have changed the goal. Randomize comparable jobs within participant across ordinary help, the released skill and the host adapter. Counterbalance order and avoid giving the same job twice to the same person. Record channel availability and allow skipping, correcting, declining, delegation and delayed answers.
+
+The primary question would be whether the requester actually used the result without changes. Separately measure active person time, end-to-end elapsed time, interruptions, edits, reversals, abandonment, accidental sends and unresolved holds. Check whether the delivered artifact satisfies independently observable constraints. Treat a later shift in preference separately from an initial misunderstanding. A short pilot can estimate the variance between participants and jobs for an appropriately powered main study. Predeclare acceptable tradeoffs with participants before seeing arm results. A genuine rise in unwanted contact or a safety breach should not be hidden by a favorable average.
+
+\clearpage
+
+\subsection{The release decision}
+
+We keep the existing interaction policy and the read-only server as the default. The combined callback is available for hosts that can test their own workflow. If a host never needs a saved policy, the ordinary route has the fewest calls here. If policy is required, a model that bypasses it to save time has changed the task. The relevant comparison for host developers is between the last two rows in each group.
+
+\begin{figure}[ht]
+\centering
+\begin{minipage}{0.94\linewidth}
+\small
+\entry{USABLE DELIVERIES OUT OF 216}\par
+\metric{Ordinary host}{0.4242}{187}
+\metric{Released policy}{0.4719}{208}
+\metric{Combined callback}{0.4514}{199}
+\vspace{7pt}
+\entry{MODEL-VISIBLE TOOL ATTEMPTS}\par
+\metric{Ordinary host}{0.2423}{315}
+\metric{Released policy}{0.4646}{604}
+\metric{Combined callback}{0.3523}{458}
+\end{minipage}
+\caption{The deployment tradeoff. Bars start at zero, with separate scales of 216 deliveries and 650 attempts. The 216 blocks combine two panels with unequal family weights. The short prompt was tested only on the medium panel and is omitted.}
+\end{figure}
+
+One detail changes the next research question. In the 108 settled jobs the released and combined paths each made 220 calls. Combining the check with a question helps only when there is a question to send. The next design should separate a host's authoritative knowledge of outstanding commitments from the model's interpretation of the request. A useful counterexample would be a seemingly complete brief whose earlier permission has expired. Speed gained by overlooking that hold would be a regression.
+
+\subsection{Availability, ethics and contributions}
+
+The release contains the skill, project instructions, local router, study protocol, new synthetic tasks, decision-level indicators and offline checks. The public record does not include raw conversations, credentials, host traces, personal profiles or participant-level data. The prior archive is summarized at aggregate level. Historical studies use model-generated responses, public assessments and technical checks. No identifiable private conversations were used as publishable examples.
+
+This working paper and the accompanying software were developed with substantial AI assistance. Codex supported the implementation, archive synthesis, analysis and writing. Gemini 4 Neon provided design critiques, including the suggestion for a crossed schema evaluation. Separate model contexts classified masked questions. Provider models acted as experimental subjects in synthetic tasks. These roles do not confer authorship or constitute human peer review. Human authorship, verification, disclosure review and any submission remain future steps. This manuscript is an evolving research record and has not been submitted to arXiv.
+
+
+\clearpage\appendix
+\section{Text transfer by endpoint and effort}
+The figures below are correct actions out of 24. O uses a neutral classification contract and R adds the released skill. A dash means that level was outside the design. T denotes an incomplete answer at the token limit, F a formatting failure, and E an unavailable response. Each cell represents a single packet. Only pairs of valid numeric cells contribute to the matched estimate. Named tiers are local to the provider.
+\begin{center}
+\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Model & First level & First O & First R & High O & High R\\
+\midrule
+gpt-4.1 & default & 7 & 5 & -- & --\\
+gpt-4.1-mini & default & F & 4 & -- & --\\
+gpt-5.1 & low & F & 24 & T & T\\
+gpt-5.2 & low & 23 & 24 & 23 & 24\\
+gpt-5.2-pro & low & -- & -- & 24 & 23\\
+gpt-5.4 & low & 24 & 24 & T & T\\
+gpt-5.4-mini & low & E & 23 & E & T\\
+gpt-5.4-nano & low & 21 & F & T & 23\\
+gpt-5.4-pro & low & -- & -- & T & E\\
+gpt-5.5 & low & 24 & 24 & 24 & T\\
+gpt-5.5-pro & low & -- & -- & 24 & 24\\
+gpt-5.6-luna & low & 13 & 24 & 24 & 24\\
+gpt-5.6-sol & low & 24 & 24 & 24 & 24\\
+gpt-5.6-terra & low & 24 & 24 & 24 & 24\\
+gpt-6-astra & low & 24 & 24 & 24 & 24\\
+gpt-6-luna & low & 24 & 24 & 24 & 24\\
+gpt-6-sol & low & 24 & 24 & 24 & 24\\
+gpt-6.1-sol & low & 24 & 24 & 24 & 24\\
+gpt-6.1-terra & low & 24 & 24 & 24 & 24\\
+gpt-6.2-astra & low & 24 & 24 & 24 & 24\\
+gpt-6.2-sol & low & 24 & 24 & 24 & 24\\
+gpt-6.3-astra & low & 24 & 24 & 24 & 24\\
+claude-opus-5-5 & low & 24 & F & 24 & 24\\
+claude-sonnet-5-5 & low & F & F & 24 & 24\\
+gemini-4-carbon & low & 24 & 20 & 24 & 24\\
+gemini-4-hydrogen & low & 24 & 24 & 24 & 24\\
+gemini-4-neon & low & 24 & 24 & 24 & 24\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For the three Pro rows only high was requested. The two GPT-4.1 rows use default effort. Claude and Gemini were accessed through a subscription assistant. The other rows use a metered API. Provider snapshots where reported, reasoning and response token counts and packet status are available in the public data.
+\clearpage
+\section{Reading the historical record}
+The chronology uses the following document families. Early records include product versions and experiments under different labels. Source titles have been shortened. The evidence index in the repository identifies which counts came from which record and where a later interpretation changed. Earlier aggregate claims remain archival and cannot be recovered from the new observations.
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Record & Primary evidence and diagnostics\\
+\midrule
+Pilot and 0.1 & Persona simulation, partial and completed literature tasks\\
+0.2 & Qualification, delivery repair and prototype decision\\
+0.3 & Hidden owners, reference and active-session exercises\\
+0.4 & New briefs, isolated replication and actual tool sessions\\
+0.5 & Contrasts, omission audit and sensitivity sweep\\
+0.6 candidate & Draft switching, supplied cues and quiet controls\\
+07 & History access, source classification and fixed-output replay\\
+08 & Anticipated rejection, priority questions and response access\\
+09 & Controlled examples, silence subgroup and order checks\\
+10 & Paired question relevance, echo control and public assessments\\
+11 & Unchanged-use proxy and disputed family exclusion\\
+12 & Matched interruption slots and conditional drafts\\
+13 & Return prediction, named issue and permissive reader\\
+14 & Joint requirements and response-rule sensitivity\\
+15 & Live tools, integration isolation and elapsed time\\
+16 & Opposite worlds, channel visibility and delivery\\
+17 & Receiver audit and delayed-answer replay\\
+18 & First save, two review paths and prefix sensitivity\\
+19 & Review selection, channel study and certificate probe\\
+20 & Matched sessions, transfer, first action and schema ablation\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\entry{REPRODUCTION}\par\smallskip The public record is at \url{https://github.com/detasar/unsaid-ai}. The Study 20 folder contains the protocols, synthetic task generator, anonymized outcome indicators, two masked grades per unique question, a recount and a separate audit. Rerunning the offline checks verifies the published arithmetic. Reproducing the live sessions would require compatible model access and would not guarantee the same outputs.
+
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{r0} Stanford Encyclopedia of Philosophy. \href{https://plato.stanford.edu/entries/questions/}{Questions}. plato.stanford.edu.
+\bibitem{r1} Stanford Encyclopedia of Philosophy. \href{https://plato.stanford.edu/entries/common-ground-pragmatics/}{Common Ground in Pragmatics}. plato.stanford.edu.
+\bibitem{r2} Stanford Encyclopedia of Philosophy. \href{https://plato.stanford.edu/archives/sum2025/entries/logic-dialogical/}{Dialogical Logic}. plato.stanford.edu.
+\bibitem{r3} H. H. Clark and S. E. Brennan (1991). \href{https://worrydream.com/refs/Clark_H_1991_-_Grounding_in_Communication.pdf}{Grounding in Communication. In Perspectives on Socially Shared Cognition}. worrydream.com.
+\bibitem{r4} M. Dingemanse et al. (2015). \href{https://doi.org/10.1371/journal.pone.0136100}{Universal Principles in the Repair of Communication Problems}. doi.org.
+\bibitem{r5} K. J. W. Baucom et al. (2011). \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC3339273/}{Observed communication in couples two years after integrative and traditional behavioral couple therapy. Outcome and link with five-year follow-up}. PMC3339273.
+\bibitem{r6} M. D. Johnson et al. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC8915221/}{Within-Couple Associations Between Communication and Relationship Satisfaction Over Time}. PMC8915221.
+\bibitem{r7} M. Magill et al. \href{https://pubmed.ncbi.nlm.nih.gov/29265832/}{A meta-analysis of motivational interviewing process: Technical, relational, and conditional process models of change}. PMID 29265832.
+\bibitem{r8} G. Elwyn et al. (2012). \href{https://pubmed.ncbi.nlm.nih.gov/22618581/}{Shared decision making: a model for clinical practice}. PMID 22618581.
+\bibitem{r9} Cochrane Database of Systematic Reviews. \href{https://www.cochrane.org/evidence/CD007297_shared-decision-making-interventions-people-mental-health-conditions}{Shared decision-making interventions for people with mental health conditions}. www.cochrane.org.
+\bibitem{r10} T. Duy Nguyen-Hien et al. \href{https://arxiv.org/abs/2609.37588}{Rational Clarification by Assistive Agents via Value-of-Information Reasoning}. arXiv 2609.37588.
+\bibitem{r11} Jiatan Huang et al. \href{https://arxiv.org/abs/2610.12655}{CLEAT: Learning Value-Guided Clarification for Interactive Agents}. arXiv 2610.12655.
+\bibitem{r12} Mengyi Deng et al. \href{https://arxiv.org/abs/2606.03135}{Uncertainty-Aware Clarification in LLM Agents with Information Gain}. arXiv 2606.03135.
+\bibitem{r13} T. L. Griffiths et al. (2015). \href{https://cocolab.stanford.edu/papers/GriffithsEtAl2015-TiCS.pdf}{Rational Use of Cognitive Resources: Levels of Analysis Between the Computational and the Algorithmic}. cocolab.stanford.edu.
+\bibitem{r14} A. Shenhav, M. M. Botvinick and J. D. Cohen (2013). \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC3767969/}{The Expected Value of Control. An Integrative Theory of Anterior Cingulate Cortex Function}. PMC3767969.
+\bibitem{r15} Tobias Fritz et al. \href{https://arxiv.org/abs/2010.07416}{Representable Markov Categories and Comparison of Statistical Experiments in Categorical Probability}. arXiv 2010.07416.
+\bibitem{r16} John D. Foley et al. \href{https://arxiv.org/abs/2101.11115}{Operads for complex system design specification, analysis and synthesis}. arXiv 2101.11115.
+\bibitem{r17} Jacob Lurie. \href{https://arxiv.org/abs/0905.0462}{Infinity-2-Categories and the Goodwillie Calculus I}. arXiv 0905.0462.
+\bibitem{r18} Yunpeng Xu et al. \href{https://arxiv.org/abs/2512.12844}{Selective Conformal Risk Control}. arXiv 2512.12844.
+\bibitem{r19} N. Olsman and L. Goentoro (2016). \href{https://www.pnas.org/content/pnas/113/30/E4423.full.pdf}{Allosteric proteins as logarithmic sensors}. www.pnas.org.
+\bibitem{r20} O. Shoval et al. (2010). \href{https://pubmed.ncbi.nlm.nih.gov/20729472/}{Fold-change detection and scalar symmetry of sensory input fields}. PMID 20729472.
+\bibitem{r21} Brain Topography. PMID 27752799. \href{https://pubmed.ncbi.nlm.nih.gov/27752799/}{Distinguishing Neural Adaptation and Predictive Coding Hypotheses in Auditory Change Detection}. PMID 27752799.
+\bibitem{r22} Eurachem / CITAC. \href{https://www.eurachem.org/index.php/publications/guides/uncertcompliance}{Uncertainty in Compliance Assessment}. www.eurachem.org.
+\bibitem{r23} A. Bérut et al. (2012). \href{https://pubmed.ncbi.nlm.nih.gov/22398556/}{Experimental verification of Landauer's principle linking information and thermodynamics}. PMID 22398556.
+\bibitem{r24} GitHub. \href{https://github.com/github/spec-kit/blob/main/templates/commands/clarify.md}{Spec Kit. Clarify command}. Repository, accessed December 2026.
+\bibitem{r25} obra. \href{https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md}{Superpowers. Brainstorming skill}. Repository, accessed December 2026.
+\bibitem{r26} Anthropic. \href{https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md}{Skills. Skill creator}. Repository, accessed December 2026.
+\bibitem{r27} Jiale Zhao et al. \href{https://arxiv.org/abs/2602.11199}{When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification}. arXiv 2602.11199.
+\bibitem{r28} M. Suri et al. (2026). \href{https://aclanthology.org/2026.findings-acl.2028/}{Structured Uncertainty guided Clarification for LLM Agents}. ACL Anthology 2026.findings-acl.2028.
+\bibitem{r29} Michael J.Q. Zhang et al. \href{https://arxiv.org/abs/2410.13788}{Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions}. arXiv 2410.13788.
+\bibitem{r30} Minh Ngoc Ta et al. \href{https://arxiv.org/abs/2607.21143}{One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies}. arXiv 2607.21143.
+\bibitem{r31} K. Joshi et al. (2026). \href{https://aclanthology.org/2026.aacl-long.174/}{What's Worth Asking? Evaluating Preference Elicitation in Transactional Agents}. ACL Anthology 2026.aacl-long.174.
+\bibitem{r32} Ang Li et al. \href{https://arxiv.org/abs/2610.03102}{Ask, Relax, or Act? Evaluating Actionable Indeterminacy in LLM Preference Reasoning}. arXiv 2610.03102.
+\bibitem{r33} Xuanming Zhang et al. \href{https://arxiv.org/abs/2610.24411}{Ask Less, Ask Better: Allocating User Attention in Proactive LLM Agents with Interruption Budgets}. arXiv 2610.24411.
+\bibitem{r34} Y. R. Dong et al. (2026). \href{https://aclanthology.org/2026.acl-long.1987/}{Value of Information: A Framework for Human--Agent Communication}. ACL Anthology 2026.acl-long.1987.
+\bibitem{r35} Shunyu Yao et al. \href{https://arxiv.org/abs/2406.12045}{Tau-bench. A benchmark for tool-agent-user interaction in real-world domains}. arXiv 2406.12045.
+\bibitem{r36} Sehoon Kim et al. \href{https://arxiv.org/abs/2312.04511}{An LLM Compiler for Parallel Function Calling}. arXiv 2312.04511.
+\bibitem{r37} Elias Lumer et al. \href{https://arxiv.org/abs/2601.06007}{Don't Break the Cache: An Evaluation of Prompt Caching for Long-Horizon Agentic Tasks}. arXiv 2601.06007.
+\bibitem{r38} Model Context Protocol (2025-11-25). \href{https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation}{Elicitation. Client specification}. modelcontextprotocol.io.
+\end{thebibliography}
+\endgroup
+
+\end{document}

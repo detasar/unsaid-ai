@@ -60,6 +60,7 @@ class Distribution(unittest.TestCase):
                     for dest, source in items.items():
                         self.assertEqual(package.read(dest), (ROOT / source).read_bytes())
                     if file == "unsaid-plugin.zip":
+                        self.assertIn("unsaid/session.py", package.namelist())
                         package.extractall(root / "extracted")
             app = root / "extracted"
             mcp = json.loads((app / "mcp.json").read_bytes())["mcpServers"]["unsaid"]

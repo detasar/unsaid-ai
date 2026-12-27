@@ -1,0 +1,5 @@
+# Does a one-question instruction sound like a quota?
+
+Exploratory extension written while the primary experiment was in progress. In the first 384 scheduled rows the short instruction S passed just 3 of 17 observed settled cases. Selection of this follow-up depends on that result. It cannot confirm the primary study.
+
+Use three new synthetic families, the same three core models at medium effort, the verified split tools and all four worlds. Randomize 72 starts with seed 20206. S repeats the short prompt. T inserts a condition on the instruction to ask, with every other word unchanged. Count silent correct controls, strict hidden deliveries and both hidden worlds, using the primary grading protocol. Look for recovery of silent use without fewer hidden successes. A persistent deficit is evidence against treating the targeted wording change as sufficient. Timing is descriptive only. This panel overlaps the latter part of primary collection and shares infrastructure. No automatic changes to the installed prompt.

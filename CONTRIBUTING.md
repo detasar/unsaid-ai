@@ -12,6 +12,9 @@ Use a fresh checkout and a POSIX environment. Python 3.10 or newer is recommende
 python3 -B -m unittest discover -s tests
 python3 -B research/19/recount.py
 python3 -B research/19/audit.py
+python3 -B research/20/recount.py
+python3 -B research/20/audit.py
+python3 -B research/20/invariants.py
 python3 -B research/19/receipt/stress.py
 python3 -B tools/build.py
 ```

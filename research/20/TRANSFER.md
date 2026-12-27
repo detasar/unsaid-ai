@@ -1,0 +1,5 @@
+# Transfer protocol
+
+Before dispatch we fixed 24 synthetic prompts in one packet. Each action appears four times. Compare no instructions (O) and the release skill body alone (R). The common contract already describes the actions. This makes the task a recognition and formatting check with possible ceiling effects. It cannot demonstrate autonomous clarification, tool savings, treatment latency, or a change in user satisfaction.
+
+Request the same packet at low and high effort on the selected text endpoints where supported, default only on GPT-4.1 and high only on Pro. Randomize order within model and effort. Use a 2,048 output-token ceiling on the metered API. Count output reasoning against this bound. Keep rejected calls, errors, truncations and nonconforming answers distinct. No retries or replacement models. Score the 24-letter string exactly after stripping outer whitespace, otherwise zero item credit for a completed malformed packet. Report paired denominators, missingness and results conditional on valid packets. The packet is one correlated observation per setting. Do not rank providers.

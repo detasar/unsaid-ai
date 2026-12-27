@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0 · 27 December 2026
+
+- Added an optional [Python host adapter](docs/host.md). It can check policy and send the first eligible question in one operation. It is opt-in and has no built-in messaging client.
+- Kept the default skill, AGENTS.md rule, read-only MCP interface and saved preference format unchanged. Existing users do not need to reinstall for the same interaction policy.
+- Added [Study 20](research/20/), its controlled comparison and its exploratory follow-ups. The measurements separate silent work, eligible routing, final artifacts and elapsed time.
+- Added a [working paper](paper/) tracing the prototype, failed interventions, measurement corrections and the current evidence. It includes a standalone LaTeX source.
+
 ## 0.6.0 · 27 December 2026
 
 First public edition in this repository.

@@ -23,3 +23,7 @@ Use a clean session. Ask for a usage report for two teams in a single studio, on
 The router evaluates up to three observations in dependency order. It returns advice and never grants permission, sends messages, reads the project or runs a second model. Keep external delivery off unless your host has an authorized, verified relay. Keep pending decisions in the host. Use a single installation per session.
 
 [Installation, examples and evidence](https://github.com/detasar/unsaid-ai) · MIT license
+
+## For host developers
+
+The optional Python module `unsaid.session` accepts a trusted in-session callback. It is not registered by the MCP server. The host must authenticate the requester, retain pending state, match each reply to the correct decision revision and enforce permissions. Keep the default server if the host cannot do this. Read the [integration guide](https://github.com/detasar/unsaid-ai/blob/v0.7.0/docs/host.md) before using the adapter.

@@ -10,12 +10,14 @@ Pick one integration per host. Start with a single project. Check for an existin
 
 The instruction paths work without Python. The local server uses the standard library. It does not require a second model or an account of its own. Your assistant still uses its normal provider.
 
+The optional [host callback](host.md) is a Python integration for host developers. It is not activated by any of the installation steps below. Existing 0.6.0 users can keep their current settings and instructions.
+
 ## Codex
 
 To try the plugin from a pinned checkout, run the following from a directory where you keep projects.
 
 ```sh
-git clone --depth 1 --branch v0.6.0 https://github.com/detasar/unsaid-ai.git
+git clone --depth 1 --branch v0.7.0 https://github.com/detasar/unsaid-ai.git
 cd unsaid-ai
 codex plugin marketplace add "$PWD"
 codex plugin add unsaid@unsaid-lab
@@ -23,7 +25,7 @@ codex plugin add unsaid@unsaid-lab
 
 Keep that checkout in place. Start a fresh session in your target project. Ask the host to list the Unsaid tool and run the smoke test below. A copied skill alone does not establish that the tool is available. See the [OpenAI plugin format](https://developers.openai.com/plugins/build/plugins).
 
-For a skill alone, unpack [unsaid-skill.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.6.0/unsaid-skill.zip) into the project's `.agents/skills/` directory. The resulting path is `.agents/skills/unsaid/SKILL.md`. Invoke `$unsaid` in a new session. Discovery and automatic activation vary by host.
+For a skill alone, unpack [unsaid-skill.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.7.0/unsaid-skill.zip) into the project's `.agents/skills/` directory. The resulting path is `.agents/skills/unsaid/SKILL.md`. Invoke `$unsaid` in a new session. Discovery and automatic activation vary by host.
 
 ## Claude Code
 

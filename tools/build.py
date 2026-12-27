@@ -6,7 +6,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ("__init__", "__main__", "cli", "models", "preferences", "route", "server")
+MODULES = ("__init__", "__main__", "cli", "models", "preferences", "route", "server", "session")
 SKILL = "skills/unsaid/SKILL.md"
 PACKAGE = ("plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
            "mcp.json", "README.md", "run.py", SKILL) + tuple(f"unsaid/{m}.py" for m in MODULES)
