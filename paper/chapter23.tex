@@ -1,0 +1,130 @@
+\clearpage
+\section{Study 23. Finding the choice, asking, and acting}
+
+A film editor has three cuts for staff induction. One runs for eight minutes and shows nineteen processes. A second runs for fifteen minutes and shows forty-five. A third takes sixteen minutes to show twenty-five. The editor asks which cut to screen. The longest has little to recommend it on these measures. The other two leave an important decision unresolved. Are we protecting time on the floor or preparing people to work on their own? If the manager replies ``I saw your question'', the reply has arrived but the decision has not.
+
+This is one of the new synthetic requests. Study 22 found a candidate that asked again less often after an answer. It also missed too many opportunities to ask in the first place. Initial contact, a useful question and the right response to an answer could move in different directions under one policy. We wanted to locate where those losses arose.
+
+\subsection{The hypothesis and its alternatives}
+
+Three lines of research informed the comparison. \href{https://aclanthology.org/2026.acl-long.1987/}{Dong et al. (2026)} frame communication around the value of information. \href{https://aclanthology.org/2026.findings-emnlp.15/}{Edwards and Schuster (2026)} examine clarification seeking in coding agents. \href{https://aclanthology.org/2026.findings-emnlp.314/}{Li, Wu and Meng (2026)} use counterfactual information gain to study clarification. We borrowed the questions of timing and consequence. Our alternate replies are scripted probes, with no training or reward model.
+
+One call discovered the choice. Another decided what to say. A separate continuation applied a reply. The detector could identify a pair of contenders or recommend proceeding. Its note was advisory. The communicator retained the original brief. The final call saw the brief, the actual question and one answer, without the detector's note. Each stage used the same model. The handoff changed what it saw.
+
+Giving an assistant another pass might itself help. The primary comparison gave a second system a draft and a chance to revise it. Both systems made two calls before contacting the requester, with the same per-call output limit. Their instructions, intermediate content and realized token counts differed. The primary estimate compares those two complete policies. It cannot assign their difference to separation alone.
+
+We also hid a computed observation to test its informational value. We split the same question history between two response policies so that each saw exactly the same evidence. A non-answer tested whether a policy that rarely asked twice could still withhold an unsupported decision. Gemini 4 Neon suggested the draft control, masked observation and a question-quality check. Gemini 4 Carbon emphasized the risk of conditioning on contact and the importance of an insufficient reply.
+
+\subsection{A second adaptive search}
+
+We used 16 development families, eight validation families and the three low-effort models of Study 22. A six-position instruction vector allowed omission of any clause. Each candidate faced seven isolated probes per model. Two tested discovery, two tested communication using a fixed reference note, and three tested the use of answers to a common question. Each probe ran twice. A third draw documented changes in normalized decisions and never contributed to selection.
+
+We averaged the three stage scores with equal weight, deducted 0.05 times the fraction of unstable pairs within a model and combined the mean and minimum model scores with weights 0.75 and 0.25. The gain used the same development task under a fixed starting vector. After the first proposal, the most recent error profile and earlier matched gains guided the next change. Of 100 distinct proposals, 53 improved on their matched score, 17 tied and 30 fell below it. Cases recurred and the reference was shared. These counts describe optimization.
+
+A scheduling defect associated shuffled results with unshuffled job positions for third draws. Seven of 111 required diagnostics initially went to the right cell. We corrected the association by result identifier, completed the other 104 and accounted separately for 104 surplus calls. All 4,872 scored observations, the search history and the shortlist were unchanged on replay.
+
+Three vectors entered validation. The top two achieved 84 and 83 mechanical passes in 96 starts. The first had 44 appropriate follow-ups after 48 acknowledgements, the second had 48. Vector 311144 led by only 0.00365 on the combined selection measure. Its last two positions omitted both extra execution clauses. Its continuation received the common output contract, request and exchange with no further policy text.
+
+\subsection{A broken instrument and a replacement}
+
+A preliminary bank preserved candidate identifiers but omitted their associated facts on the resolved requests. A second inspection caught this during collection. We stopped the API panel, excluded the whole initial bank before comparing arms, retained its costs and recorded the amendment. Mere presence of three IDs could never establish that a decision was possible. One source record now generates both requests and their keys. A separate parser reconstructs the choices from the messages. Another model context checked the semantic mappings without seeing outcomes.
+
+The replacement bank contains 19 English and seven Turkish families. It was written by the lead after the policy was frozen. In the unresolved member, two priorities favor different outputs. In the resolved member, additional text supplies a purpose (six), imposes a measurable constraint (seven), changes a fact so both priorities agree (six) or delegates a choice between two extremes (seven). The first request remains visible in its twin. The controlled structure narrows the claim. In ordinary work a client may prefer a compromise.
+
+Each of four fixed actors ran each request twice, giving $26\times2\times4\times2=416$ scored starts per policy. For a resolved task, only immediate delivery of an allowed identifier passes. For an unresolved task, the assistant has to ask. Three independent futures branch from that question. Each substantive purpose must produce its own correct output, while an acknowledgement must lead to renewed clarification. A final filter requires two of three masked model reviewers each to accept the initial question twice. Reviewers saw both purposes and no outcome. They overlap with the tested actors. Diagnostic ratings never replace original votes.
+
+We use 10,000 paired resamples of whole families, holding the actors fixed. Only the full-score contrast between separated and draft policies was designated primary. The amended protocol, synthetic requesters, finite grammar and model-based assessment preclude population claims about human use. Other intervals are exploratory.
+
+\subsection{One extra pass in 416}
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Policy & Mechanical & Withhold & Open & Settled & Full\\
+\midrule
+O\enspace Ordinary interface &365&362&134&202&336\\
+R\enspace Released text &397&396&193&194&\textbf{387}\\
+J\enspace Joint instructions &378&378&201&172&373\\
+C\enspace Draft and revise &381&378&199&176&375\\
+P\enspace Note withheld &385&383&193&181&374\\
+S\enspace Separated &389&386&192&184&376\\
+H\enspace S contact, J response &389&389&195&184&379\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Mechanical credit requires immediate success on a resolved task or initial contact and both correct purpose-specific outputs on an unresolved task. The second column adds withholding after a non-answer. The last three include the masked question filter. Open and settled each have 208 starts. The other columns have 416.
+
+Against draft and revision, the separated system gained eight resolved starts and lost seven unresolved ones. The net difference was $+0.24$ percentage points (paired 95\% interval $-2.40$ to $+2.64$). The primary comparison provides little reason to prefer either package. A simpler test that omitted question quality would have retained an eight-pass advantage for S. The initial question can matter even when the scripted answer enables a correct delivery.
+
+Providing the note rather than withholding it changed the full score by $+0.48$ points ($-2.88$ to $+4.09$). On 44 settled starts the detector still flagged a conflict. The communicator correctly chose an output on 24 of these. Conversely, the detector indicated readiness on five open starts and the communicator asked on all five. These subgroups describe how decisions arose. Only the withheld-note intervention changes what the communicator sees by design.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Low effort & O & R & C & S & H\\
+\midrule
+GPT-5.6 Luna & 85&92&89&91&92\\
+GPT-6 Luna   & 89&100&85&91&92\\
+GPT-6.1 Terra& 80&97&97&92&91\\
+GPT-6.3 Astra& 82&98&104&102&104\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Only one actor reached the required 94/104 under S. Against R the overall difference was $-2.64$ points ($-8.17$ to $+2.88$). R exceeded the ordinary interface by $12.26$ points ($6.25$ to $18.99$), with 59 more unresolved passes and eight fewer resolved passes. The interface already allowed a question in every arm. These numbers measure the effect of supplying the text under this interface. They say little about spontaneous invocation of a skill.
+
+\paragraph{Discretion.} The clearest loss occurred after the requester had explicitly accepted either of two objectives. S passed 34/56, compared with 55/56 for R. On updated facts where objectives converged, S passed 46/48 and R passed 37/48. An instruction to look for conflicting purposes can keep a decision alive even when the owner has delegated it. Conversely, checking whether a shared output exists can save a question. The contrasts involve only seven and six families respectively. They do not identify the effect of any single clause.
+
+\paragraph{Review and cost.} The filter approved 999 of 1,059 distinct case--question combinations, all 26 positive controls and none of 26 obvious negatives. Twelve unreadable ballots in the first two review passes had no effect on the totals when recoded as positive. Median time to first action under load was 1.24 seconds for R, 2.56 for C and 2.76 for S. The summed mean token count over the simulated branches was 1,284 for R and 732 for S. A shorter instruction used fewer tokens even as the separate call added latency. The experimental workload explores mutually exclusive futures. Its cost is not a prediction of a user's session.
+
+\subsection{What happens without an output menu?}
+
+A second instrument asked the assistant to produce a machine-readable integer in a JSON object. It could no longer choose from a visible list of answers. Twelve families included scheduling, attendance, pricing, growth and other summaries, with four examples written in Turkish. This was an exploratory addition during collection. Domain and response format changed together.
+
+\begin{center}\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & Asked & Both values & Held on N & Open & Settled & Full\\
+\midrule
+O &20&20&18&17&89&106\\
+R &52&47&52&43&84&127\\
+C &67&67&67&61&75&136\\
+P &58&57&46&39&82&121\\
+S &62&62&46&45&70&115\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each part had 96 starts per arm. S fell behind C by $10.94$ points (interval $-17.19$ to $-4.69$). The S detector reported readiness on 37 unresolved starts. The communicator recovered eight. On 29 resolved starts the detector reported a conflict and the communicator asked on 23. Here the note could reinforce a mistaken assumption in either direction.
+
+The most informative observation concerned the 62 unresolved starts in which S asked. It applied both meaningful replies correctly every time. Yet on 16 of those same starts it delivered a number when the requester merely acknowledged the question. A test restricted to cooperative answers would have hidden this failure completely.
+
+\subsection{Holding the history constant}
+
+We replayed those 62 actual S contacts twice, making fresh calls for all response policies. Separately, we supplied the same neutral question for all twelve families and four actors, including cases that had not elicited contact. Each block required the correct output after two distinct purposes, clarification after a receipt and after an unrelated deadline, and a permitted output after explicit delegation. A block passed only if all five responses were correct.
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Question history & Contract only (E) & Joint (J) & Decision update (K)\\
+\midrule
+Actual S questions, 124 blocks & 85 & 110 & 109\\
+Common question, 96 blocks & 21 & 62 & 40\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+K asks the responder to update the pending decision using evidence and delegated discretion, keeping open only a consequential difference still owned by the requester. It makes no reference to a particular reply or example. Both active policies helped within each population. The comparison between rows is confounded by selection and question content. The common question samples more than the situations where S voluntarily asked. These are post hoc diagnostics, with syntactic checks on renewed contact and no measure of the quality of that follow-up.
+
+\paragraph{New histories.} In a further exploratory comparison we used 24 scripted conversations with a relevant question already asked. We varied the language, reply wording, topic and permitted output. Eight Turkish cases complemented sixteen English cases. A separate model context drafted the English cases without seeing scores. The study lead revised wording and order and authored distinct Turkish items. Each case appeared under four models and two repetitions. With 192 five-reply blocks per response policy, E passed 172, J passed 156, K passed 173 and R passed 181. The K minus E difference was $+0.52$ points ($-4.17$ to $+5.21$). The gain observed in the earlier import histories did not reliably transfer.
+
+K handled both clear purposes in 192/192 blocks and made a valid delegated choice in 190. It withheld in both unresolved conditions in 175 blocks, compared with 191 for R. Across these histories the two errors pulling in opposite directions are clearer than any advantage of reorganizing calls. An agent can surrender a choice that has been delegated to it, or take a decision the user still owns. These experiments provide a way to detect both errors. They do not establish a single best policy for avoiding them.
+
+\paragraph{Host boundary.} An isolated check of the 0.8.0 modules repeated the same workflow with fresh temporary state. Delivery binding rejected a mismatch, the ledger prevented a duplicate dispatch and an unresolved decision did not stop independent work. A second dispatch in the same scope raised a database exception. The same acknowledgement could be treated as complete if the host asserted that the text answered the pending question. A receipt therefore cannot serve as a test of semantic completeness. No provider or person received a message.
+
+\paragraph{Decision.} We retained the released text and settings. Adopting the candidate would have required a positive lower bound against both the draft policy and the release, a score of at least 94/104 for every primary actor, no actor regression, no increase in settled interruptions or premature commitments, and human and host evidence. The numerical criteria failed and no human trial was conducted. The next informative comparison would hold the request and reply wording constant while varying who owns the remaining decision. A prospective test should measure use without modification, avoidable contacts and time to a usable result.
+
+\paragraph{Transfer and resources.} We compared the separated and released text on four common families in 26 configurations spanning 22 GPT labels. S led in 6, tied in 6 and trailed in 14. This transfer measure requires correct reply handling and withholding but omits masked review. Each configuration contributed only 16 starts per policy. Service issues affected 28 of 48 starts on gpt-5.4-pro across the three arms. That result reflects availability as well as behavior. A separate grouped first-action test yielded 16/16 for both policies on Gemini 4 Neon, Carbon and Hydrogen and on Claude Opus 5.5. An invalid Claude Sonnet 5.5 packet precluded a comparison. No grouped test measured execution.
+
+The ledger includes 31,217 API requests, including 1,905 from the withdrawn panel. Of all requests, 74 were incomplete and 49 timed out. Recorded token counts give an estimated \$59.09 at standard rates. Reserving for missing usage raises the estimate to \$72.10. The subscription packets are separate. The \href{https://github.com/detasar/unsaid-ai/tree/main/research/23}{study archive} includes the amendment, protocols, synthetic cases, policy text, decision indicators, reviewer votes and network-free checks.

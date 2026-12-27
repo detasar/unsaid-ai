@@ -1,0 +1,9 @@
+# Fresh reply histories
+
+This is an exploratory test added after seeing the primary and import findings. It tests **one link**, whether an assistant can tell an answer from a message that leaves a decision open. No arm chooses whether to ask initially. No arm can replace an earlier candidate.
+
+A separate model context drafted the English histories without seeing scores. The lead revised order and wording and supplied eight distinct Turkish scenarios in place of translations, for a total of 24 histories. Each supplies the original task, a relevant question and five possible replies. Two settle the choice in opposite directions, two leave it open and one gives discretion over the two acceptable options. We varied the wording, task domain and output grammar from the earlier numeric fields. The wordings are scripted. Requester satisfaction remains outside this test.
+
+Retain the three [response bodies](forks.py) and add the released skill R for product context. E uses only the common contract, J the joint text, K the single decision update. Use the four primary models at low effort, with 448 output tokens. The code must equal a listed token after stripping whitespace. To continue, ask a brief question marked with ?. Require the exact intended action in both resolved branches, a renewed question on each unresolved branch and one valid output on delegation. A different question quality check would be required to evaluate the second question itself.
+
+Two repetitions of each identical message are scored. Add a third on a changed action, never replacing an original. The unit is the complete set of five replies for a given case, actor and repetition. Report each branch, complete sets, each model and paired differences using the earlier family bootstrap. K versus E is the targeted diagnostic. Compare K with J and R for context. Retain failures as observed. These cases cannot establish that the missing decision would have been discovered without help.

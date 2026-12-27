@@ -1,0 +1,3 @@
+# Development material
+
+Twenty-four synthetic pairs, four English and two Turkish per control. The lead rebuilt the twins before scoring because an early draft omitted the source IDs from settled requests. Development choices include explicit goals, evidence, delegated choice and a common minimum for two costs. In given and evidence cases the settled request appends one of the two answers. This makes the development controls easier than naturally worded briefs. The shared cases reuse a template. Selection is held apart from optimization but shares these design features. No training-set score estimates human acceptance.

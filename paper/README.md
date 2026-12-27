@@ -4,11 +4,13 @@
 
 Unsaid Research · Working paper · 28 December 2026
 
-[Read the PDF](Unsaid-Through-Study-22.pdf) · [Study 22 data](../research/22/DATA.md) · [Inspect the source](main.tex) · [Evidence index](RECORDS.md)
+[Read the PDF](Unsaid-Through-Study-23.pdf) · [Study 23 data](../research/23/DATA.md) · [Inspect the source](main.tex) · [Evidence index](RECORDS.md)
 
 Two overlapping bookings can mean 150 minutes of team time or 120 minutes of room use. The right answer depends on the intended decision. If there is no overlap, asking the same question may waste time. We started with the problem of noticing that difference and ended up having to measure the work, the conversation and the host separately.
 
 ## Reading guide
+
+- **[Study 23](../research/23/)** distinguishes discovery, first contact and execution. A separate JSON task exposed early commitments after a non-answer. The [amendment](../research/23/AMENDMENT.md) documents why we withdrew the first bank. The [earlier PDF](Unsaid-Through-Study-22.pdf) remains available.
 
 - **[Study 22](../research/22/)** follows 100 adaptive policy proposals through validation, transfer to 32 new families and follow-up controls. [Tables](../research/22/RESULTS.md) separate delivery, question review and use of a standardized answer.
 
@@ -27,7 +29,7 @@ Two overlapping bookings can mean 150 minutes of team time or 120 minutes of roo
 
 ## Build the source
 
-The manuscript uses five UTF-8 LaTeX files (keep `main.tex`, `chapter21.tex`, `results21.tex`, `chapter22.tex` and `measurement.tex` together) with embedded references, standard TeX Live packages and no external figures, downloaded fonts, shell escapes or bibliography step. Use a full TeX Live installation with pdfLaTeX. From this directory run the following until page references settle.
+The manuscript uses six UTF-8 LaTeX files (keep `main.tex`, `chapter21.tex`, `results21.tex`, `chapter22.tex`, `chapter23.tex` and `measurement.tex` together) with embedded references, standard TeX Live packages and no external figures, downloaded fonts, shell escapes or bibliography step. Use a full TeX Live installation with pdfLaTeX. From this directory run the following until page references settle.
 
 ```sh
 pdflatex -no-shell-escape -halt-on-error main.tex

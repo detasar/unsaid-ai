@@ -1,0 +1,5 @@
+# Separate subscription test
+
+Measure first actions on eight new-family requests. Choose the lowest ID for open and the next for settled within each of the four control types. Each packet contains one request per family, four unresolved and four settled. For each provider run a discovery packet, a new communication packet using the discovery notes and a separate released-text packet on the same briefs. Counterbalance order by reversing item order and changing policy order. If normalized discovery, communication or released action differs between the first two rounds, add one rotated diagnostic round. Exclude incomplete pairs. Do not retry a failed call. No reply or answer key enters these packets.
+
+Targets are Gemini 4 Neon, Carbon and Hydrogen, Claude Opus 5.5 and Sonnet 5.5 at low effort. Measure correct initial contact or immediate settled choice. Grouping allows interference within a packet. Keep this separate from isolated calls. The helper's own tool restrictions apply. Only synthetic observation text can pass between stages.

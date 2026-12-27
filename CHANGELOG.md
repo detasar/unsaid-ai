@@ -1,5 +1,10 @@
 # Changelog
 
+## Study 23 · 28 December 2026
+
+- Added the [three-stage experiment](research/23/) with 100 adaptive rounds, an amended paired comparison, a JSON import test and controlled reply histories. The study records a scheduling correction and withdrawal of a faulty test bank. The separated policy did not meet adoption criteria. Version 0.8.0, its downloads and saved preferences remain unchanged.
+- Updated the [working paper](paper/) and added a [separate offline recount](research/23/crosscheck.py) and [usage audit](research/23/ledger.py).
+
 ## Research update · 28 December 2026
 
 - Published [Study 22](research/22/) with the 100-step BLITS trace, primary comparison, evaluator checks, transfer results and working paper. The challenger missed the advancement criteria. Runtime, installable skill, downloads and saved choices stay at 0.8.0.

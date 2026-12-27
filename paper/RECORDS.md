@@ -54,3 +54,9 @@ Private, uncontrolled use records motivated checking whether a host invoked a to
 [Study record](../research/22/) · [Scoring tables](../research/22/RESULTS.md) · [Transition from earlier evidence](../research/22/SYNTHESIS.md) · [Data dictionary](../research/22/DATA.md)
 
 A fixed search vocabulary produced 100 distinct proposals. The first two runs decided the score. A third documented behavioral disagreement. The component-based challenger passed 96/144 on validation and 246/512 in the new primary panel, compared with 82/144 and 259/512 for the released text. A blinded question filter changed the ranking. Post-freeze diagnostics cannot select a new default. The earlier paper remains available as the [Study 21 release PDF](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/Unsaid-Through-Study-21.pdf).
+
+## Study 23. Does a received message settle a decision?
+
+[Design and results](../research/23/) · [Protocol change](../research/23/AMENDMENT.md) · [Analysis](../research/23/RESULTS.md) · [Offline checks](../research/23/DATA.md) · [Prior paper](Unsaid-Through-Study-22.pdf)
+
+A second 100-round search produced a design with no additional execution instructions. After excluding a bank with missing evidence, the separated design passed 376/416 versus 375/416 for draft and revision and 387/416 for the released text. On the separate JSON test, the same design applied clear replies on all 62 open contacts and also committed on 16 acknowledgements. The report separates the effect of changing the response policy on fixed histories from the ability to discover a missing decision in the first place.

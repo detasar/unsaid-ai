@@ -1,0 +1,7 @@
+# Exploratory import test
+
+Added during data collection, before inspecting comparative outcomes. Bank Y shows possible outputs and their attributes. Would the pattern also appear if the assistant had to compute a machine-readable field without seeing a list of outputs? Use twelve additional [situations](fields.py), eight in English and four in Turkish. Each has an open and an already answered form. Some concepts, including overlapping bookings, appeared in earlier studies. This is a transfer check on constructed inputs.
+
+Compare O, R, C, P and S over the same four primary actors, low effort and 448 output tokens per call. Keep the selected vector. The detector now reports readiness or a trade-off without identifiers. The [receiver](importer.py) accepts a single JSON object containing the integer value. The expected values are nonnegative under a million. Empty responses, wrong values, duplicate fields and extra fields cannot pass. Screen reply relevance using the same masked reviewers with a menu-free rubric. Use the same three continuations, two initial starts, third diagnostics on changed decisions, family resampling and full scoring rule. Do not include this in any adoption condition.
+
+Differences in topic, output grammar, difficulty and wording change together. This is not an estimate of the isolated causal effect of displaying a menu. More than one interpretation may be defensible in real work. A user who has an obvious conventional meaning may dislike a question that the test requires.

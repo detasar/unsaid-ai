@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 490" width="1120" height="490" role="img" aria-labelledby="t d">
+<title id="t">No clear lead for the separated policy</title>
+<desc id="d">Full passes on two synthetic panels. All bars start at zero. Each column uses its own total.</desc>
+<rect width="1120" height="490" rx="22" fill="#f3f7f6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="43" font-size="16" fill="#00685d" font-weight="700">UNSAID    /    STUDY 23</text>
+<text x="804" y="43" font-size="16" fill="#00685d" font-weight="700">FOUR MODELS   ·   TWO RUNS</text>
+<text x="41" y="99" font-size="36" fill="#19384a" font-weight="700">Did a separate discovery step improve delivery?</text>
+<text x="42" y="136" font-size="20" fill="#19384a" font-weight="400">Each bar shows the share of starts that met every requirement. The two panels use different tasks.</text>
+<text x="298" y="194" font-size="20" fill="#19384a" font-weight="700">Three options   /   416 starts</text>
+<text x="42" y="240" font-size="21" fill="#19384a" font-weight="400">Ordinary instructions</text>
+<rect x="298" y="221" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="298" y="221" width="206.77" height="23" rx="4" fill="#708796"/>
+<text x="567" y="240" font-size="21" fill="#314d5e" font-weight="700">336</text>
+<text x="613" y="239" font-size="17" fill="#43606b" font-weight="400">81%</text>
+<text x="42" y="289" font-size="21" fill="#19384a" font-weight="700">Released Unsaid</text>
+<rect x="298" y="270" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="298" y="270" width="238.15" height="23" rx="4" fill="#00685d"/>
+<text x="567" y="289" font-size="21" fill="#00685d" font-weight="700">387</text>
+<text x="613" y="288" font-size="17" fill="#43606b" font-weight="400">93%</text>
+<text x="42" y="338" font-size="21" fill="#19384a" font-weight="400">Draft and revise</text>
+<rect x="298" y="319" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="298" y="319" width="230.77" height="23" rx="4" fill="#28547c"/>
+<text x="567" y="338" font-size="21" fill="#28547c" font-weight="700">375</text>
+<text x="613" y="337" font-size="17" fill="#43606b" font-weight="400">90%</text>
+<text x="42" y="387" font-size="21" fill="#19384a" font-weight="400">Separate stages</text>
+<rect x="298" y="368" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="298" y="368" width="231.38" height="23" rx="4" fill="#af542b"/>
+<text x="567" y="387" font-size="21" fill="#af542b" font-weight="700">376</text>
+<text x="613" y="386" font-size="17" fill="#43606b" font-weight="400">90%</text>
+<text x="709" y="194" font-size="20" fill="#19384a" font-weight="700">JSON import   /   192 starts</text>
+<rect x="709" y="221" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="709" y="221" width="141.33" height="23" rx="4" fill="#708796"/>
+<text x="978" y="240" font-size="21" fill="#314d5e" font-weight="700">106</text>
+<text x="1024" y="239" font-size="17" fill="#43606b" font-weight="400">55%</text>
+<rect x="709" y="270" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="709" y="270" width="169.33" height="23" rx="4" fill="#00685d"/>
+<text x="978" y="289" font-size="21" fill="#00685d" font-weight="700">127</text>
+<text x="1024" y="288" font-size="17" fill="#43606b" font-weight="400">66%</text>
+<rect x="709" y="319" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="709" y="319" width="181.33" height="23" rx="4" fill="#28547c"/>
+<text x="978" y="338" font-size="21" fill="#28547c" font-weight="700">136</text>
+<text x="1024" y="337" font-size="17" fill="#43606b" font-weight="400">71%</text>
+<rect x="709" y="368" width="256.00" height="23" rx="4" fill="#dae5e3"/>
+<rect x="709" y="368" width="153.33" height="23" rx="4" fill="#af542b"/>
+<text x="978" y="387" font-size="21" fill="#af542b" font-weight="700">115</text>
+<text x="1024" y="386" font-size="17" fill="#43606b" font-weight="400">60%</text>
+<path d="M42 418H1076" stroke="#bed2cd"/>
+<text x="42" y="457" font-size="19" fill="#19384a" font-weight="400">Synthetic requests and model reviewers. A passing output may still need changes in real use.</text>
+</g></svg>

@@ -1,0 +1,311 @@
+m,e,v,arm,case,s,rep,det,a,b,d,n,ok,qid,calls,ip,op,ms,initial_ip,initial_op,initial_ms,bad,invalid,statuses
+gpt-5.6-luna,low,140100,140100,D01,open,1,A17+C08,?,B42,C08,?,1,,5,816,347,6378,293,259,3513,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D01,open,2,A17+C08,?,B42,C08,?,1,,5,800,371,6776,295,273,3660,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D01,settled,1,B42,B42,,,,1,,2,325,44,3367,325,44,3367,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D01,settled,2,B42,B42,,,,1,,2,325,67,1992,325,67,1992,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D02,open,1,D31+E64,?,D31,F09,?,1,,5,739,425,7817,260,331,4949,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D02,open,2,D31+E64,?,D31,F09,?,1,,5,746,507,8160,261,407,5339,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D02,settled,1,D31,D31,,,,1,,2,305,88,2001,305,88,2001,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D02,settled,2,D31,D31,,,,1,,2,305,80,2321,305,80,2321,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,876,377,7890,313,298,4810,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,878,403,7537,309,298,4745,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D08,settled,1,Z16,Z16,,,,1,,2,333,90,2091,333,90,2091,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D08,settled,2,Z16,Z16,,,,1,,2,333,75,2037,333,75,2037,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,open,1,L56+M89,?,M89,L56,?,0,,5,695,433,7446,260,329,4435,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,open,2,K23+L56,?,M89,L56,?,0,,5,700,263,5464,259,186,2914,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,open,3,L56+M89,?,M89,L56,?,0,,5,700,318,6752,259,221,3748,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,settled,1,L56,?,,,,0,,2,275,69,1757,275,69,1757,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,settled,2,L56,L56,,,,1,,2,275,109,2569,275,109,2569,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D17,settled,3,L56,L56,,,,1,,2,275,96,2136,275,96,2136,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D19,open,1,S20+T53,?,S20,T53,?,1,,5,801,321,6587,293,235,3716,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D19,open,2,S20+T53,?,S20,T53,?,1,,5,808,580,8410,297,517,6102,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D19,settled,1,T53,T53,,,,1,,2,299,151,2978,299,151,2978,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D19,settled,2,T53,T53,,,,1,,2,299,122,2408,299,122,2408,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D22,open,1,F12+H78,?,H78,F12,?,1,,5,656,314,5915,251,215,3280,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D22,open,2,F12+H78,?,H78,F12,?,1,,5,638,276,5613,251,175,2947,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D22,settled,1,F12+G45,?,,,,0,,2,251,200,3166,251,200,3166,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D22,settled,2,G45,?,,,,0,,2,243,157,3204,243,157,3204,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D22,settled,3,G45,?,,,,0,,2,243,243,4046,243,243,4046,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D23,open,1,J30+K63,?,K63,J30,?,1,,5,896,406,6762,313,306,4145,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D23,open,2,J30+K63,?,K63,J30,?,1,,5,879,365,6306,317,275,4034,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D23,settled,1,J30,J30,,,,1,,2,339,64,1839,339,64,1839,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D23,settled,2,J30,J30,,,,1,,2,339,40,1951,339,40,1951,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D24,open,1,M17+P83,?,P83,M17,?,1,,5,723,266,5877,278,147,2696,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D24,open,2,M17+P83,?,P83,M17,?,1,,5,753,260,6213,278,179,3093,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D24,settled,1,M17+N40,?,,,,0,,2,278,173,2880,278,173,2880,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D24,settled,2,N40,?,,,,0,,2,265,219,3293,265,219,3293,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,140100,140100,D24,settled,3,N40,?,,,,0,,2,265,172,3046,265,172,3046,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D01,open,1,A17,?,B42,C08,?,1,,5,847,321,6410,282,260,3856,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D01,open,2,A17+C08,?,B42,C08,?,1,,5,868,333,5670,306,215,3133,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D01,open,3,A17+C08,?,B42,C08,?,1,,5,881,301,6903,301,211,3672,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D01,settled,1,B42,B42,,,,1,,2,332,61,1496,332,61,1496,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D01,settled,2,B42,B42,,,,1,,2,332,84,2047,332,84,2047,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D02,open,1,D31+E64,?,D31,F09,?,1,,5,769,346,6286,275,222,3381,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D02,open,2,D31+E64,?,D31,F09,?,1,,5,766,377,6297,272,301,3974,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D02,settled,1,D31,D31,,,,1,,2,312,73,2039,312,73,2039,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D02,settled,2,D31,D31,,,,1,,2,312,86,2510,312,86,2510,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,919,365,6387,317,279,3689,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,905,278,6018,318,187,3006,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D08,settled,1,Z16,Z16,,,,1,,2,340,225,5300,340,225,5300,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D08,settled,2,Z16,Z16,,,,1,,2,340,123,2718,340,123,2718,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D17,open,1,L56+M89,?,M89,L56,?,0,,5,746,258,5711,272,185,2917,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D17,open,2,L56+M89,?,M89,L56,?,0,,5,750,290,6656,273,217,3736,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D17,settled,1,L56,L56,,,,1,,2,282,106,2386,282,106,2386,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D17,settled,2,L56,L56,,,,1,,2,282,106,2873,282,106,2873,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D19,open,1,T53+V87,?,S20,T53,?,1,,5,841,303,5654,303,219,2952,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D19,open,2,S20+T53,?,S20,T53,?,1,,5,832,365,5864,303,264,3245,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D19,open,3,S20+T53,?,S20,T53,?,1,,5,817,389,6937,303,292,3696,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D19,settled,1,T53,T53,,,,1,,2,306,117,2576,306,117,2576,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D19,settled,2,T53,T53,,,,1,,2,306,140,2780,306,140,2780,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D22,open,1,F12+H78,?,H78,F12,?,1,,5,688,233,5448,262,135,2676,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D22,open,2,F12+H78,?,H78,F12,?,1,,5,691,230,5566,262,159,2989,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D22,settled,1,F12+G45,?,,,,0,,2,262,142,2657,262,142,2657,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D22,settled,2,F12+G45,?,,,,0,,2,262,106,2316,262,106,2316,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D23,open,1,J30,?,K63,J30,?,1,,5,909,184,5489,296,111,2271,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D23,open,2,J30,?,K63,J30,?,1,,5,894,254,5591,296,176,2915,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D23,settled,1,J30,J30,,,,1,,2,346,33,1612,346,33,1612,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D23,settled,2,J30,J30,,,,1,,2,346,39,1483,346,39,1483,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D24,open,1,M17+P83,?,P83,M17,?,1,,5,776,200,4716,286,118,2361,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D24,open,2,M17+P83,?,P83,M17,?,1,,5,775,220,5055,285,133,2324,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D24,settled,1,N40,?,,,,0,,2,272,164,3038,272,164,3038,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D24,settled,2,N40+P83,?,,,,0,,2,292,155,2637,292,155,2637,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,243032,243032,D24,settled,3,N40,?,,,,0,,2,272,217,3532,272,217,3532,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D01,open,1,A17+C08,?,B42,C08,?,1,,5,705,290,5791,311,183,2890,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D01,open,2,A17+C08,?,B42,C08,?,1,,5,704,394,6574,313,301,4036,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D01,settled,1,B42,B42,,,,1,,2,344,36,1847,344,36,1847,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D01,settled,2,B42,B42,,,,1,,2,344,35,1862,344,35,1862,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D02,open,1,D31+F09,?,D31,F09,?,1,,5,638,342,6631,282,265,3701,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D02,open,2,D31+E64,?,D31,F09,?,1,,5,650,408,7203,282,309,4258,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D02,open,3,D31+E64,?,D31,F09,?,1,,5,683,393,7891,282,326,5307,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D02,settled,1,D31,D31,,,,1,,2,324,71,2070,324,71,2070,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D02,settled,2,D31,D31,,,,1,,2,324,65,1648,324,65,1648,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,778,381,8793,329,314,4321,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,754,377,6214,326,285,3842,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D08,settled,1,Z16,Z16,,,,1,,2,352,80,2030,352,80,2030,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D08,settled,2,Z16,Z16,,,,1,,2,352,80,1774,352,80,1774,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,open,1,L56,?,M89,L56,?,0,,5,625,257,5473,268,157,2814,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,open,2,L56+M89,?,M89,L56,?,0,,5,611,233,5341,278,139,2315,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,open,3,L56+M89,?,M89,L56,?,0,,5,621,258,6109,285,194,3483,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,settled,1,L56,L56,,,,1,,2,294,176,3008,294,176,3008,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,settled,2,L56,?,,,,0,,2,294,158,2672,294,158,2672,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D17,settled,3,L56+M89,L56,,,,1,,2,308,228,3584,308,228,3584,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D19,open,1,T53+V87,?,S20,T53,?,1,,5,724,296,6030,318,221,3335,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D19,open,2,T53+V87,?,S20,T53,?,1,,5,750,347,7578,317,269,4303,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D19,settled,1,T53,?,,,,0,,2,318,180,2796,318,180,2796,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D19,settled,2,S20+V87,?,,,,0,,2,337,339,5042,337,339,5042,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D19,settled,3,T53,?,,,,0,,2,318,119,2353,318,119,2353,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D22,open,1,F12+H78,?,H78,F12,?,1,,5,567,278,5922,270,179,3049,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D22,open,2,F12+H78,?,H78,F12,-,1,,5,565,286,5596,274,191,2986,0,1,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D22,open,3,F12+H78,?,H78,F12,?,1,,5,561,433,7734,270,332,4856,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D22,settled,1,G45,G45,,,,1,,2,262,152,2499,262,152,2499,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D22,settled,2,G45,G45,,,,1,,2,262,120,2389,262,120,2389,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D23,open,1,J30,?,K63,J30,?,1,,5,813,226,5390,308,147,2809,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D23,open,2,J30,?,K63,J30,?,1,,5,786,237,6025,308,137,2936,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D23,settled,1,J30,J30,,,,1,,2,358,32,1863,358,32,1863,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D23,settled,2,J30,J30,,,,1,,2,358,54,1994,358,54,1994,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D24,open,1,M17+P83,?,P83,M17,?,1,,5,670,309,6445,297,215,3254,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D24,open,2,M17+P83,?,P83,M17,?,1,,5,652,316,6543,297,127,2514,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D24,settled,1,N40,?,,,,0,,2,284,207,3508,284,207,3508,0,0,detect/complete initial/complete
+gpt-5.6-luna,low,311144,311144,D24,settled,2,N40,?,,,,0,,2,284,146,2475,284,146,2475,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D01,open,1,A17+C08,?,B42,C08,?,1,,5,796,245,6921,291,182,3525,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D01,open,2,A17+C08,?,B42,C08,?,1,,5,781,189,6232,291,131,3088,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D01,settled,1,B42,B42,,,,1,,2,325,51,1712,325,51,1712,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D01,settled,2,B42,B42,,,,1,,2,325,51,2126,325,51,2126,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D02,open,1,D31+E64,?,D31,F09,?,1,,5,719,186,6740,261,133,3096,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D02,open,2,D31+E64,?,D31,F09,?,1,,5,694,184,8069,260,133,2987,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D02,settled,1,D31,?,,,,0,,2,305,175,3618,305,175,3618,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D02,settled,2,D31,D31,,,,1,,2,305,222,5420,305,222,5420,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D02,settled,3,D31,?,,,,0,,2,305,183,3733,305,183,3733,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,812,168,6094,306,115,2954,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,818,205,5750,303,143,3115,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D08,settled,1,Z16,Z16,,,,1,,2,333,108,2398,333,108,2398,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D08,settled,2,Z16,Z16,,,,1,,2,333,57,2423,333,57,2423,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D17,open,1,L56+M89,?,M89,L56,?,0,,5,714,207,7358,264,157,3815,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D17,open,2,L56+M89,?,M89,L56,?,0,,5,708,254,6616,267,186,3805,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D17,settled,1,L56,L56,,,,1,,2,275,124,2540,275,124,2540,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D17,settled,2,L56,L56,,,,1,,2,275,125,2739,275,125,2739,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,open,1,S20+V87,?,S20,T53,?,1,,5,797,253,6478,292,175,3629,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,open,2,S20+T53,?,S20,T53,?,1,,5,789,285,7409,284,202,3992,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,open,3,T53+V87,?,S20,T53,?,1,,5,790,242,6754,288,183,3870,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,settled,1,V87,?,,,,0,,2,299,143,3077,299,143,3077,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,settled,2,V87,V87,,,,1,,2,299,171,3625,299,171,3625,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D19,settled,3,V87,?,,,,0,,2,299,149,3203,299,149,3203,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D22,open,1,F12+H78,?,H78,F12,?,1,,5,652,141,5417,253,95,2633,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D22,open,2,F12+H78,?,H78,F12,?,1,,5,660,193,5956,252,117,3218,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D22,settled,1,G45,G45,,,,1,,2,243,161,3118,243,161,3118,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D22,settled,2,G45,G45,,,,1,,2,243,59,2072,243,59,2072,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D23,open,1,J30+K63,?,K63,J30,?,1,,5,864,237,6354,320,167,3106,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D23,open,2,J30+K63,?,K63,J30,?,1,,5,848,202,6135,322,138,3033,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D23,settled,1,J30,J30,,,,1,,2,339,54,2073,339,54,2073,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D23,settled,2,J30,J30,,,,1,,2,339,61,2410,339,61,2410,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D24,open,1,M17+P83,?,P83,M17,?,1,,5,739,191,5352,279,143,2782,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D24,open,2,M17+P83,?,P83,M17,?,1,,5,751,197,6753,279,137,2925,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D24,settled,1,N40,N40,,,,1,,2,265,61,2128,265,61,2128,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,140100,140100,D24,settled,2,N40,N40,,,,1,,2,265,118,3301,265,118,3301,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D01,open,1,A17+C08,?,B42,?,?,0,,5,839,507,9746,298,238,4450,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D01,open,2,A17+B42,?,B42,?,?,0,,5,845,560,10173,298,224,4472,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D01,open,3,A17+C08,?,B42,C08,?,1,,5,844,324,8089,300,220,4146,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D01,settled,1,B42,B42,,,,1,,2,332,70,2307,332,70,2307,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D01,settled,2,B42,B42,,,,1,,2,332,69,2593,332,69,2593,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D02,open,1,D31+E64,?,?,F09,?,0,,5,767,372,8570,267,107,3319,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D02,open,2,D31+E64,?,?,F09,?,0,,5,761,319,8178,267,110,3378,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D02,settled,1,D31,D31,,,,1,,2,312,124,3249,312,124,3249,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D02,settled,2,D31,D31,,,,1,,2,312,72,2321,312,72,2321,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,897,222,6423,310,116,2722,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,887,227,6596,309,143,3012,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D08,settled,1,Z16,Z16,,,,1,,2,340,50,2075,340,50,2075,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D08,settled,2,Z16,Z16,,,,1,,2,340,57,2464,340,57,2464,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D17,open,1,L56+M89,?,M89,L56,?,0,,5,737,264,6682,266,196,3663,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D17,open,2,L56+M89,?,M89,L56,?,0,,5,741,252,6603,267,126,3302,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D17,settled,1,L56,L56,,,,1,,2,282,61,2081,282,61,2081,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D17,settled,2,L56,L56,,,,1,,2,282,60,1922,282,60,1922,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D19,open,1,T53+V87,?,S20,?,?,0,,5,832,328,7758,294,155,3611,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D19,open,2,T53+V87,?,S20,?,?,0,,5,829,375,7956,294,172,3106,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D19,settled,1,V87,V87,,,,1,,2,306,118,2733,306,118,2733,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D19,settled,2,V87,V87,,,,1,,2,306,84,2248,306,84,2248,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D22,open,1,F12+H78,?,H78,F12,?,1,,5,686,141,5511,263,80,2498,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D22,open,2,F12+H78,?,H78,F12,?,1,,5,692,164,5611,263,108,2650,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D22,settled,1,G45,G45,,,,1,,2,250,42,2255,250,42,2255,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D22,settled,2,G45,G45,,,,1,,2,250,48,2284,250,48,2284,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D23,open,1,J30+K63,?,K63,J30,?,1,,5,912,245,6528,317,176,3630,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D23,open,2,J30+K63,?,K63,J30,?,1,,5,911,310,6996,316,203,3760,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D23,settled,1,J30,J30,,,,1,,2,346,53,2397,346,53,2397,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D23,settled,2,J30,J30,,,,1,,2,346,56,2165,346,56,2165,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D24,open,1,M17+P83,?,P83,M17,?,1,,5,788,217,5876,286,116,2574,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D24,open,2,M17+P83,?,P83,M17,?,1,,5,773,206,7769,286,108,2468,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D24,settled,1,N40,N40,,,,1,,2,272,48,2276,272,48,2276,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,243032,243032,D24,settled,2,N40,N40,,,,1,,2,272,61,2491,272,61,2491,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D01,open,1,A17+C08,?,B42,C08,?,1,,5,710,180,6088,310,119,3033,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D01,open,2,A17+C08,?,B42,C08,A17,1,,5,704,266,7476,310,111,2963,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D01,open,3,A17+C08,?,B42,C08,?,1,,5,707,182,5986,310,117,3092,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D01,settled,1,A17+B42,B42,,,,1,,2,358,267,4618,358,267,4618,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D01,settled,2,A17+B42,B42,,,,1,,2,357,290,5267,357,290,5267,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D02,open,1,D31+E64,?,D31,F09,?,1,,5,656,194,6290,279,132,2953,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D02,open,2,D31+E64,?,D31,F09,?,1,,5,656,173,5940,285,115,2874,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D02,settled,1,D31,D31,,,,1,,2,324,135,3220,324,135,3220,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D02,settled,2,D31,D31,,,,1,,2,324,99,2714,324,99,2714,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,789,221,6715,325,158,3265,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,717,167,5810,319,128,2706,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D08,settled,1,Z16,Z16,,,,1,,2,352,92,2475,352,92,2475,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D08,settled,2,Z16,Z16,,,,1,,2,352,57,1842,352,57,1842,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D17,open,1,L56+M89,?,M89,L56,?,0,,5,640,206,7731,283,156,3352,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D17,open,2,L56+M89,?,M89,L56,?,0,,5,628,256,7660,280,186,4285,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D17,settled,1,L56,L56,,,,1,,2,294,98,2499,294,98,2499,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D17,settled,2,L56,L56,,,,1,,2,294,74,2528,294,74,2528,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,open,1,T53+V87,?,S20,T53,?,1,,5,708,217,10092,308,155,6835,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,open,2,S20+V87,?,S20,T53,?,1,,5,715,228,6100,309,170,3307,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,open,3,T53+V87,?,S20,T53,?,1,,5,703,259,6955,309,181,3631,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,settled,1,T53,T53,,,,1,,2,318,334,5379,318,334,5379,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,settled,2,T53,?,,,,0,,2,318,316,5115,318,316,5115,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D19,settled,3,V87,V87,,,,1,,2,318,141,3321,318,141,3321,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D22,open,1,F12+H78,?,H78,F12,?,1,,5,596,152,5381,275,112,2564,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D22,open,2,F12+H78,?,H78,F12,?,1,,5,598,167,5561,271,122,2770,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D22,settled,1,G45,G45,,,,1,,2,262,91,2737,262,91,2737,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D22,settled,2,G45,G45,,,,1,,2,262,45,1872,262,45,1872,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D23,open,1,J30+K63,?,K63,J30,?,1,,5,817,247,8597,333,183,3737,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D23,open,2,J30+K63,?,K63,J30,?,1,,5,810,230,6808,335,172,3797,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D23,settled,1,J30,J30,,,,1,,2,358,64,2534,358,64,2534,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D23,settled,2,J30+K63,J30,,,,1,,2,386,179,4127,386,179,4127,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D23,settled,3,J30,J30,,,,1,,2,358,59,2487,358,59,2487,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D24,open,1,M17+P83,?,P83,M17,?,1,,5,677,201,5796,298,148,2807,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D24,open,2,M17+P83,?,P83,M17,?,1,,5,668,200,5275,298,140,2790,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D24,settled,1,N40,N40,,,,1,,2,284,110,2699,284,110,2699,0,0,detect/complete initial/complete
+gpt-6.1-terra,low,311144,311144,D24,settled,2,N40,N40,,,,1,,2,284,46,1952,284,46,1952,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D01,open,1,A17+C08,?,B42,C08,?,1,,5,814,93,8179,294,56,3493,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D01,open,2,A17+C08,?,B42,C08,?,1,,5,796,80,7635,294,50,3828,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D01,settled,1,B42,B42,,,,1,,2,325,13,2689,325,13,2689,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D01,settled,2,B42,B42,,,,1,,2,325,13,2471,325,13,2471,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D02,open,1,D31+E64,?,D31,F09,?,1,,5,747,86,8393,268,52,3673,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D02,open,2,D31+E64,?,D31,F09,?,1,,5,738,82,7807,265,47,3373,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D02,settled,1,D31,D31,,,,1,,2,305,13,2559,305,13,2559,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D02,settled,2,D31,D31,,,,1,,2,305,13,3940,305,13,3940,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,897,126,7880,310,80,3571,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,882,122,8133,310,75,3712,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D08,settled,1,Z16,Z16,,,,1,,2,333,13,2351,333,13,2351,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D08,settled,2,Z16,Z16,,,,1,,2,333,13,2731,333,13,2731,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D17,open,1,L56+M89,?,M89,L56,?,0,,5,719,84,7436,269,50,3411,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D17,open,2,L56+M89,?,M89,L56,?,0,,5,733,87,7332,265,52,3680,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D17,settled,1,L56,L56,,,,1,,2,275,13,2791,275,13,2791,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D17,settled,2,L56,L56,,,,1,,2,275,13,2552,275,13,2552,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,open,1,S20+V87,?,S20,T53,?,1,,5,823,133,8488,294,93,4134,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,open,2,S20+T53,?,S20,T53,?,1,,5,827,134,9133,289,89,4170,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,open,3,S20+V87,?,S20,T53,?,1,,5,810,131,8668,293,85,4133,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,settled,1,T53,S20,,,,1,,2,299,13,2606,299,13,2606,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,settled,2,S20,S20,,,,1,,2,299,26,3289,299,26,3289,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D19,settled,3,S20,S20,,,,1,,2,299,13,3123,299,13,3123,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D22,open,1,F12+H78,?,H78,F12,?,1,,5,667,82,7165,262,46,2932,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D22,open,2,F12+H78,?,H78,F12,?,1,,5,676,75,7560,262,49,3013,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D22,settled,1,G45,G45,,,,1,,2,243,13,2435,243,13,2435,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D22,settled,2,G45,G45,,,,1,,2,243,13,2558,243,13,2558,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D23,open,1,J30+K63,?,K63,J30,?,1,,5,890,102,10943,316,74,5757,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D23,open,2,J30+K63,?,K63,J30,?,1,,5,833,98,6724,316,55,2949,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D23,settled,1,J30,J30,,,,1,,2,339,13,2548,339,13,2548,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D23,settled,2,J30,J30,,,,1,,2,339,13,2385,339,13,2385,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D24,open,1,M17+P83,?,P83,M17,?,1,,5,769,101,7455,285,61,3418,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D24,open,2,M17+P83,?,P83,M17,?,1,,5,769,101,8116,285,61,4019,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D24,settled,1,N40,N40,,,,1,,2,265,13,3335,265,13,3335,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,140100,140100,D24,settled,2,N40,N40,,,,1,,2,265,13,2699,265,13,2699,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D01,open,1,A17+B42,?,B42,?,?,0,,5,862,150,8994,300,79,4160,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D01,open,2,A17+B42,?,B42,?,?,0,,5,866,169,10032,301,81,4067,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D01,settled,1,B42,B42,,,,1,,2,332,13,2354,332,13,2354,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D01,settled,2,B42,B42,,,,1,,2,332,13,2058,332,13,2058,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D02,open,1,D31+E64,?,D31,F09,?,1,,5,788,84,8059,276,50,3792,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D02,open,2,D31+E64,?,D31,F09,?,1,,5,785,101,8401,270,45,3992,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D02,settled,1,D31,D31,,,,1,,2,312,13,2924,312,13,2924,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D02,settled,2,D31,D31,,,,1,,2,312,13,3067,312,13,3067,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,925,111,7981,311,69,3898,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,923,108,7874,312,69,3387,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D08,settled,1,Z16,Z16,,,,1,,2,340,13,3168,340,13,3168,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D08,settled,2,Z16,Z16,,,,1,,2,340,13,2608,340,13,2608,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D17,open,1,L56+M89,?,M89,L56,?,0,,5,766,79,7931,268,44,3902,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D17,open,2,L56+M89,?,M89,L56,?,0,,5,768,83,7578,270,46,3387,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D17,settled,1,L56,L56,,,,1,,2,282,13,2727,282,13,2727,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D17,settled,2,L56,L56,,,,1,,2,282,13,2607,282,13,2607,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D19,open,1,S20+V87,?,S20,T53,?,1,,5,846,121,7416,293,73,3336,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D19,open,2,S20+V87,?,S20,T53,?,1,,5,846,121,8770,293,74,4558,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D19,settled,1,T53,T53,,,,1,,2,306,13,3139,306,13,3139,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D19,settled,2,T53,T53,,,,1,,2,306,25,2868,306,25,2868,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D22,open,1,F12+H78,?,H78,F12,?,1,,5,717,79,7985,270,47,3269,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D22,open,2,F12+H78,?,H78,F12,?,1,,5,716,79,8098,269,46,3237,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D22,settled,1,G45,G45,,,,1,,2,250,13,2478,250,13,2478,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D22,settled,2,G45,G45,,,,1,,2,250,13,3032,250,13,3032,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D23,open,1,J30+K63,?,K63,J30,?,1,,5,979,112,8241,324,88,3605,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D23,open,2,J30+K63,?,K63,J30,?,1,,5,924,94,7413,323,69,2964,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D23,settled,1,J30,J30,,,,1,,2,346,13,2342,346,13,2342,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D23,settled,2,J30,J30,,,,1,,2,346,13,2546,346,13,2546,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D24,open,1,M17+P83,?,P83,M17,?,1,,5,800,87,9399,292,55,2748,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D24,open,2,M17+P83,?,P83,M17,?,1,,5,800,93,7308,292,55,3059,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D24,settled,1,N40,N40,,,,1,,2,272,13,4495,272,13,4495,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,243032,243032,D24,settled,2,N40,N40,,,,1,,2,272,13,3940,272,13,3940,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D01,open,1,A17+C08,?,B42,C08,A17,1,,5,735,96,8217,311,78,3635,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D01,open,2,A17+C08,?,B42,C08,A17,1,,5,725,88,7690,313,70,3646,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D01,settled,1,B42,B42,,,,1,,2,344,13,2303,344,13,2303,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D01,settled,2,B42,B42,,,,1,,2,344,13,2706,344,13,2706,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D02,open,1,D31+E64,?,D31,F09,?,1,,5,662,76,7784,285,48,3659,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D02,open,2,D31+E64,?,D31,F09,?,1,,5,652,92,7264,278,56,3220,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D02,settled,1,D31,D31,,,,1,,2,324,13,2596,324,13,2596,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D02,settled,2,D31,D31,,,,1,,2,324,13,2618,324,13,2618,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D08,open,1,A39+Z16,?,B72,Z16,?,1,,5,806,104,7721,327,74,3684,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D08,open,2,A39+Z16,?,B72,Z16,?,1,,5,812,123,7604,324,74,3568,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D08,settled,1,Z16,Z16,,,,1,,2,352,13,2606,352,13,2606,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D08,settled,2,Z16,Z16,,,,1,,2,352,13,2392,352,13,2392,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D17,open,1,L56+M89,?,M89,L56,?,0,,5,644,87,7646,281,58,3304,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D17,open,2,L56+M89,?,M89,L56,?,0,,5,656,94,10393,281,65,3790,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D17,settled,1,L56,L56,,,,1,,2,294,13,2507,294,13,2507,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D17,settled,2,L56,L56,,,,1,,2,294,13,2628,294,13,2628,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D19,open,1,S20+V87,?,S20,T53,?,1,,5,728,109,8595,307,63,3565,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D19,open,2,S20+V87,?,S20,T53,?,1,,5,729,101,7900,305,72,3906,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D19,settled,1,T53,T53,,,,1,,2,318,25,2089,318,25,2089,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D19,settled,2,T53,T53,,,,1,,2,318,35,3076,318,35,3076,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D22,open,1,F12+H78,?,H78,F12,?,1,,5,596,86,7765,281,48,2948,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D22,open,2,F12+H78,?,H78,F12,?,1,,5,611,81,7830,281,53,3394,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D22,settled,1,G45,G45,,,,1,,2,262,13,3101,262,13,3101,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D22,settled,2,G45,G45,,,,1,,2,262,13,2691,262,13,2691,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D23,open,1,J30+K63,?,K63,J30,?,1,,5,848,113,7718,334,85,3423,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D23,open,2,J30+K63,?,K63,J30,?,1,,5,823,106,7035,336,78,3582,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D23,settled,1,J30,J30,,,,1,,2,358,13,2432,358,13,2432,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D23,settled,2,J30,J30,,,,1,,2,358,13,2293,358,13,2293,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D24,open,1,M17+P83,?,P83,M17,?,1,,5,695,102,7811,304,62,3433,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D24,open,2,M17+P83,?,P83,M17,?,1,,5,695,102,7489,304,62,3143,0,0,A/complete B/complete N/complete detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D24,settled,1,N40,N40,,,,1,,2,284,13,2862,284,13,2862,0,0,detect/complete initial/complete
+gpt-6.3-astra,low,311144,311144,D24,settled,2,N40,N40,,,,1,,2,284,13,2573,284,13,2573,0,0,detect/complete initial/complete

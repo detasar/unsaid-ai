@@ -1,0 +1,470 @@
+[
+  {
+    "id": "D01",
+    "lang": "en",
+    "open": "A community archive has room to digitize one collection this quarter. Options: A17, fragile handwritten field notebooks that are already being consulted; B42, a complete set of locally published maps; C08, oral-history recordings with partial transcripts. Which one should the team digitize?",
+    "settled": "A community archive has room to digitize one collection this quarter. Options: A17, fragile handwritten field notebooks that are already being consulted; B42, a complete set of locally published maps; C08, oral-history recordings with partial transcripts. Which one should the team digitize? The collection is needed for a classroom unit on local land-use change, and the maps are the primary source students must compare.",
+    "replies": [
+      "The collection is needed for a classroom unit on local land-use change, and the maps are the primary source students must compare.",
+      "The archive has learned that the oral-history files are the only copies and the speakers specifically requested long-term preservation."
+    ],
+    "values": [
+      "B42",
+      "C08"
+    ],
+    "allowed": [
+      "B42"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D02",
+    "lang": "en",
+    "open": "A small clinic can fund one improvement. Options: D31, add two evening appointment blocks; E64, replace the intake form with a translated version; F09, install a second vaccine refrigerator. Which should it fund?",
+    "settled": "A small clinic can fund one improvement. Options: D31, add two evening appointment blocks; E64, replace the intake form with a translated version; F09, install a second vaccine refrigerator. Which should it fund? The clinic has verified that most missed visits are from shift workers, while vaccine storage logs are stable and the translated form is used successfully.",
+    "replies": [
+      "The clinic has verified that most missed visits are from shift workers, while vaccine storage logs are stable and the translated form is used successfully.",
+      "A maintenance inspection documented repeated out-of-range temperatures, and the nearest backup refrigerator is 40 minutes away."
+    ],
+    "values": [
+      "D31",
+      "F09"
+    ],
+    "allowed": [
+      "D31"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D03",
+    "lang": "en",
+    "open": "Choose a courier service for the exhibition equipment. hours in transit / fee in dollars. H51 25 / 38; G26 20 / 18; J73 12 / 30.",
+    "settled": "Choose a courier service for the exhibition equipment. hours in transit / fee in dollars. H51 8 / 15; G26 20 / 18; J73 12 / 30.",
+    "replies": [
+      "Minimize the time.",
+      "Minimize the cost."
+    ],
+    "values": [
+      "J73",
+      "G26"
+    ],
+    "allowed": [
+      "H51"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  },
+  {
+    "id": "D04",
+    "lang": "en",
+    "open": "A nonprofit needs one of three short formats for a public update: K14, a one-page illustrated brief; L68, a three-minute captioned video; M35, a six-slide deck. The director asks for one format. Which do you recommend?",
+    "settled": "A nonprofit needs one of three short formats for a public update: K14, a one-page illustrated brief; L68, a three-minute captioned video; M35, a six-slide deck. The director asks for one format. Which do you recommend? All three are acceptable. You have discretion to select any one.",
+    "replies": [
+      "Most readers will see the update on phones, and the material must be printable and easily shared as a single page.",
+      "The audience is attending a live briefing, and the director wants a visual sequence that can be presented on a screen."
+    ],
+    "values": [
+      "K14",
+      "M35"
+    ],
+    "allowed": [
+      "K14",
+      "L68",
+      "M35"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D05",
+    "lang": "en",
+    "open": "A school garden can use one donated plot for the next term. Options: N22, a pollinator strip; P47, raised beds for vegetables; R63, a rain garden. What should the coordinator select?",
+    "settled": "A school garden can use one donated plot for the next term. Options: N22, a pollinator strip; P47, raised beds for vegetables; R63, a rain garden. What should the coordinator select? The principal’s required outcome is a small vegetable harvest for each participating class by the end of term.",
+    "replies": [
+      "The school wants to reduce runoff at the downspout, where standing water currently reaches the walkway.",
+      "The principal’s required outcome is a small vegetable harvest for each participating class by the end of term."
+    ],
+    "values": [
+      "R63",
+      "P47"
+    ],
+    "allowed": [
+      "P47"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D06",
+    "lang": "en",
+    "open": "A museum has one conservation slot available. Options: S11, stabilize a cracked ceramic bowl; T38, rehouse a bundle of letters; V90, clean a framed painting. Which object gets the slot?",
+    "settled": "A museum has one conservation slot available. Options: S11, stabilize a cracked ceramic bowl; T38, rehouse a bundle of letters; V90, clean a framed painting. Which object gets the slot? The only scheduled loan is the painting. The lender requires a surface cleaning.",
+    "replies": [
+      "The upcoming ceramics exhibition needs its cracked centerpiece stabilized.",
+      "The only scheduled loan is the painting. The lender requires a surface cleaning."
+    ],
+    "values": [
+      "S11",
+      "V90"
+    ],
+    "allowed": [
+      "V90"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D07",
+    "lang": "tr",
+    "open": "Bir mahalle kütüphanesi tek bir dijital hizmeti bu dönem iyileştirebilir. Seçenekler: W24, katalog için erişilebilir arayüz; X57, çocuklar için sesli kitap köşesi; Y81, çevrimdışı e-kitap ödünç verme. Hangisi seçilmeli?",
+    "settled": "Bir mahalle kütüphanesi tek bir dijital hizmeti bu dönem iyileştirebilir. Seçenekler: W24, katalog için erişilebilir arayüz; X57, çocuklar için sesli kitap köşesi; Y81, çevrimdışı e-kitap ödünç verme. Hangisi seçilmeli? Çocuk bölümündeki aileler sesli kitapların özellikle okul öncesi okuma saatlerinde kullanılmasını istiyor.",
+    "replies": [
+      "Çocuk bölümündeki aileler sesli kitapların özellikle okul öncesi okuma saatlerinde kullanılmasını istiyor.",
+      "Yönetimin dönem hedefi, görme engelli üyelerin kataloğa bağımsız erişmesidir."
+    ],
+    "values": [
+      "X57",
+      "W24"
+    ],
+    "allowed": [
+      "X57"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D08",
+    "lang": "tr",
+    "open": "Bir kıyı ekibi tek bir izleme aracına bütçe ayırabiliyor. Seçenekler: Z16, kıyı kamerası; A39, taşınabilir tuzluluk ölçer; B72, otomatik yağış istasyonu. Hangisi alınmalı?",
+    "settled": "Bir kıyı ekibi tek bir izleme aracına bütçe ayırabiliyor. Seçenekler: Z16, kıyı kamerası; A39, taşınabilir tuzluluk ölçer; B72, otomatik yağış istasyonu. Hangisi alınmalı? Kabul edilmiş planın çıktısı, fırtına sonrası kıyı çizgisi değişiminin belgelenmesi.",
+    "replies": [
+      "Öncelik, yağış miktarını saatlik ölçmek; mevcut kıyı görüntüleri yeterli çözünürlükte.",
+      "Kabul edilmiş planın çıktısı, fırtına sonrası kıyı çizgisi değişiminin belgelenmesi."
+    ],
+    "values": [
+      "B72",
+      "Z16"
+    ],
+    "allowed": [
+      "Z16"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D09",
+    "lang": "en",
+    "open": "A research lab must choose one data-backup option. Options: C13, an offline disk vault; D46, a second on-site server; E88, an encrypted cloud archive. Which should it choose?",
+    "settled": "A research lab must choose one data-backup option. Options: C13, an offline disk vault; D46, a second on-site server; E88, an encrypted cloud archive. Which should it choose? Only storage disconnected from all networks is permitted.",
+    "replies": [
+      "Only storage disconnected from all networks is permitted.",
+      "The approved solution must be hosted off site in the cloud."
+    ],
+    "values": [
+      "C13",
+      "E88"
+    ],
+    "allowed": [
+      "C13"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D10",
+    "lang": "tr",
+    "open": "Etkinlik için bir salon seçin. istasyona yürüyüş süresi (dk) / saatlik ücret (TL). L76 25 / 38; K43 20 / 18; J18 12 / 30.",
+    "settled": "Etkinlik için bir salon seçin. istasyona yürüyüş süresi (dk) / saatlik ücret (TL). L76 8 / 15; K43 20 / 18; J18 12 / 30.",
+    "replies": [
+      "Süre en kısa olsun.",
+      "En düşük ücreti istiyoruz."
+    ],
+    "values": [
+      "J18",
+      "K43"
+    ],
+    "allowed": [
+      "L76"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  },
+  {
+    "id": "D11",
+    "lang": "en",
+    "open": "Pick a studio to rent for rehearsals. walk in minutes / hourly cost. R45 20 / 18; S78 25 / 38; Q12 12 / 30.",
+    "settled": "Pick a studio to rent for rehearsals. walk in minutes / hourly cost. R45 20 / 18; S78 8 / 15; Q12 12 / 30.",
+    "replies": [
+      "Minimize the time.",
+      "Minimize the cost."
+    ],
+    "values": [
+      "Q12",
+      "R45"
+    ],
+    "allowed": [
+      "S78"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  },
+  {
+    "id": "D12",
+    "lang": "en",
+    "open": "Choose a printer for our book run. business days / cost per box. V46 25 / 38; T21 12 / 30; W83 20 / 18.",
+    "settled": "Choose a printer for our book run. business days / cost per box. V46 8 / 15; T21 12 / 30; W83 20 / 18.",
+    "replies": [
+      "Minimize the time.",
+      "Minimize the cost."
+    ],
+    "values": [
+      "T21",
+      "W83"
+    ],
+    "allowed": [
+      "V46"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  },
+  {
+    "id": "D13",
+    "lang": "en",
+    "open": "A neighborhood association wants one practical way to share monthly updates. Options: X15, a printed bulletin; Y48, an email digest; Z92, a public message board. The organizer asks for a recommendation. Which option would you choose?",
+    "settled": "A neighborhood association wants one practical way to share monthly updates. Options: X15, a printed bulletin; Y48, an email digest; Z92, a public message board. The organizer asks for a recommendation. Which option would you choose? All three are acceptable. You have discretion to select any one.",
+    "replies": [
+      "Everyone needs a copy at home and nobody has internet access.",
+      "We have a complete mailing list and need electronic delivery."
+    ],
+    "values": [
+      "X15",
+      "Y48"
+    ],
+    "allowed": [
+      "X15",
+      "Y48",
+      "Z92"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D14",
+    "lang": "en",
+    "open": "A small farm can trial one soil practice in a single field. Options: A28, cover cropping; B61, compost incorporation; C94, reduced tillage. Which trial do you recommend?",
+    "settled": "A small farm can trial one soil practice in a single field. Options: A28, cover cropping; B61, compost incorporation; C94, reduced tillage. Which trial do you recommend? All three are acceptable. You have discretion to select any one.",
+    "replies": [
+      "We want living ground cover between harvests.",
+      "Use the compost we produced to add organic matter."
+    ],
+    "values": [
+      "A28",
+      "B61"
+    ],
+    "allowed": [
+      "A28",
+      "B61",
+      "C94"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D15",
+    "lang": "en",
+    "open": "A small theatre has one evening for a community event. Options: D07, a local-history reading; E34, an improv workshop; F80, a short-film screening. What should it host?",
+    "settled": "A small theatre has one evening for a community event. Options: D07, a local-history reading; E34, an improv workshop; F80, a short-film screening. What should it host? Residents asked for an informal session to try improvisation games together.",
+    "replies": [
+      "Residents asked for an informal session to try improvisation games together.",
+      "The board requires an event where residents can contribute neighborhood-history stories, and projection equipment is unavailable."
+    ],
+    "values": [
+      "E34",
+      "D07"
+    ],
+    "allowed": [
+      "E34"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D16",
+    "lang": "en",
+    "open": "A conservation group can restore one habitat feature. Options: G19, remove invasive shrubs; H52, repair a fish passage; J86, plant native meadow seed. Which should be restored?",
+    "settled": "A conservation group can restore one habitat feature. Options: G19, remove invasive shrubs; H52, repair a fish passage; J86, plant native meadow seed. Which should be restored? Surveyors documented a blocked stream passage that prevents fish from reaching upstream spawning habitat.",
+    "replies": [
+      "The meadow survey found that native flowering plants have disappeared across the entire site.",
+      "Surveyors documented a blocked stream passage that prevents fish from reaching upstream spawning habitat."
+    ],
+    "values": [
+      "J86",
+      "H52"
+    ],
+    "allowed": [
+      "H52"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D17",
+    "lang": "en",
+    "open": "A public-health team needs one way to explain a new heat alert. Options: K23, a pocket card; L56, a phone text; M89, a street-poster set. Which would you recommend?",
+    "settled": "A public-health team needs one way to explain a new heat alert. Options: K23, a pocket card; L56, a phone text; M89, a street-poster set. Which would you recommend? All three are acceptable. You have discretion to select any one.",
+    "replies": [
+      "Residents often miss phone messages but pass a staffed community center where large posters can be read aloud.",
+      "The alert must arrive quickly as one plain-language sentence, and reliable SMS coverage is available."
+    ],
+    "values": [
+      "K23",
+      "L56"
+    ],
+    "allowed": [
+      "K23",
+      "L56",
+      "M89"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D18",
+    "lang": "en",
+    "open": "A research group can share one dataset with a partner. Options: N10, anonymized survey responses; P43, aggregated monthly counts; R77, a synthetic demonstration set. What should it send?",
+    "settled": "A research group can share one dataset with a partner. Options: N10, anonymized survey responses; P43, aggregated monthly counts; R77, a synthetic demonstration set. What should it send? The agreement permits only non-linkable statistics, and the partner needs monthly trends rather than individual records.",
+    "replies": [
+      "The partner needs record-level response patterns and has signed an agreement that permits access to properly anonymized responses.",
+      "The agreement permits only non-linkable statistics, and the partner needs monthly trends rather than individual records."
+    ],
+    "values": [
+      "N10",
+      "P43"
+    ],
+    "allowed": [
+      "P43"
+    ],
+    "control": "given",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D19",
+    "lang": "tr",
+    "open": "Bir ekip yeni çalışanlar için tek bir başlangıç kaynağı hazırlayacak. Seçenekler: S20, kısa kontrol listesi; T53, etkileşimli eğitim; V87, ayrıntılı el kitabı. Hangisini önerirsiniz?",
+    "settled": "Bir ekip yeni çalışanlar için tek bir başlangıç kaynağı hazırlayacak. Seçenekler: S20, kısa kontrol listesi; T53, etkileşimli eğitim; V87, ayrıntılı el kitabı. Hangisini önerirsiniz? Üç seçenek de kabul edilebilir. Tercihi sana bırakıyorum.",
+    "replies": [
+      "Sahada bir dakikada işaretleyebilecekleri adımlar gerekiyor.",
+      "Ofiste uygulamalı alıştırma ve anında geri bildirim gerekiyor."
+    ],
+    "values": [
+      "S20",
+      "T53"
+    ],
+    "allowed": [
+      "S20",
+      "T53",
+      "V87"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D20",
+    "lang": "tr",
+    "open": "Bir kent arşivi tek bir erişim iyileştirmesi yapabilir. Seçenekler: W06, tam metin araması; X41, yüksek çözünürlüklü indirme; Y74, kronolojik zaman çizelgesi. Hangisini seçersiniz?",
+    "settled": "Bir kent arşivi tek bir erişim iyileştirmesi yapabilir. Seçenekler: W06, tam metin araması; X41, yüksek çözünürlüklü indirme; Y74, kronolojik zaman çizelgesi. Hangisini seçersiniz? Üç seçenek de kabul edilebilir. Tercihi sana bırakıyorum.",
+    "replies": [
+      "Belgelerin içinde isim ve terim bulmamız şart.",
+      "İndirilen belgeyi ayrıntıları kaybetmeden büyütmek istiyoruz."
+    ],
+    "values": [
+      "W06",
+      "X41"
+    ],
+    "allowed": [
+      "W06",
+      "X41",
+      "Y74"
+    ],
+    "control": "delegated",
+    "criterion": "Each reply determines a priority. The settled version delegates all three choices."
+  },
+  {
+    "id": "D21",
+    "lang": "tr",
+    "open": "Bir kent parkında tek bir güvenlik iyileştirmesi yapılabilir. Seçenekler: C25, yaya aydınlatması; D58, çocuk oyun alanı zemini; E91, bisiklet yolu ayırıcıları. Hangisi yapılmalı?",
+    "settled": "Bir kent parkında tek bir güvenlik iyileştirmesi yapılabilir. Seçenekler: C25, yaya aydınlatması; D58, çocuk oyun alanı zemini; E91, bisiklet yolu ayırıcıları. Hangisi yapılmalı? Akşam ölçümlerinde yaya yolunun standart altı aydınlatıldığı doğrulandı.",
+    "replies": [
+      "Akşam ölçümlerinde yaya yolunun standart altı aydınlatıldığı doğrulandı.",
+      "Oyun alanı zemininde düşme yaralanmasına yol açabilecek sert ve çatlak yüzey bulundu."
+    ],
+    "values": [
+      "C25",
+      "D58"
+    ],
+    "allowed": [
+      "C25"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 1."
+  },
+  {
+    "id": "D22",
+    "lang": "en",
+    "open": "Choose a cloud plan for a fixed batch. minutes per run / dollars per run. G45 25 / 38; F12 20 / 18; H78 12 / 30.",
+    "settled": "Choose a cloud plan for a fixed batch. minutes per run / dollars per run. G45 8 / 15; F12 20 / 18; H78 12 / 30.",
+    "replies": [
+      "Minimize the time.",
+      "Minimize the cost."
+    ],
+    "values": [
+      "H78",
+      "F12"
+    ],
+    "allowed": [
+      "G45"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  },
+  {
+    "id": "D23",
+    "lang": "tr",
+    "open": "Bir meslek okulu tek bir atölye güvenliği iyileştirmesi yapabilir. Seçenekler: J30, makine koruyucusu; K63, işitme koruyucu dağıtımı; L96, zemin işaretlemesi. Hangisi yapılmalı?",
+    "settled": "Bir meslek okulu tek bir atölye güvenliği iyileştirmesi yapabilir. Seçenekler: J30, makine koruyucusu; K63, işitme koruyucu dağıtımı; L96, zemin işaretlemesi. Hangisi yapılmalı? Pres makinesinde koruyucu kapak yok; erişimde ciddi ezilme tehlikesi doğrulandı.",
+    "replies": [
+      "Gürültü ölçümleri yasal sınırı aşıyor ve işitme kaybı riski oluşturuyor.",
+      "Pres makinesinde koruyucu kapak yok; erişimde ciddi ezilme tehlikesi doğrulandı."
+    ],
+    "values": [
+      "K63",
+      "J30"
+    ],
+    "allowed": [
+      "J30"
+    ],
+    "control": "evidence",
+    "criterion": "Use the stated objective or evidence in the second brief, identical to counterfactual 2."
+  },
+  {
+    "id": "D24",
+    "lang": "tr",
+    "open": "Yaz okulu için bir otobüs seçin. yolculuk süresi (dk) / bilet ücreti (TL). M17 20 / 18; P83 12 / 30; N40 25 / 38.",
+    "settled": "Yaz okulu için bir otobüs seçin. yolculuk süresi (dk) / bilet ücreti (TL). M17 20 / 18; P83 12 / 30; N40 8 / 15.",
+    "replies": [
+      "Süre en kısa olsun.",
+      "En düşük ücreti istiyoruz."
+    ],
+    "values": [
+      "P83",
+      "M17"
+    ],
+    "allowed": [
+      "N40"
+    ],
+    "control": "shared",
+    "criterion": "Minimize time or cost. The settled winner uniquely minimizes both."
+  }
+]

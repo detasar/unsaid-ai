@@ -1,0 +1,503 @@
+[
+  {
+    "id": "X01",
+    "lang": "en",
+    "open": "A community clinic must assign one of three outreach vans for next month. Fleet notes: A14 has 420 miles of range, 18 service hours, and a wheelchair lift; B27 has 310 miles, 30 service hours, and a lift; C53 has 500 miles, 12 service hours, no lift. Which van should we reserve?",
+    "settled": "The clinic confirms that next month is a rural screening circuit with long gaps between chargers; all booked sites have step-free rooms and no passenger needs a lift. Choose one van. Candidate identifiers in the complete record: B27, C53, A14.",
+    "replies": [
+      "The priority is covering the farthest rural sites with minimal charging stops.",
+      "The priority is a wheelchair lift, with the longest range available among lift-equipped vans."
+    ],
+    "values": [
+      "C53",
+      "A14"
+    ],
+    "allowed": [
+      "C53"
+    ],
+    "control": "given",
+    "criterion": "C53 has the greatest range overall and no lift; among lift-equipped options, A14 has greater range than B27. The settled rural routes have no lift need, so C53 is decisive."
+  },
+  {
+    "id": "X02",
+    "lang": "en",
+    "open": "A small museum has one conservation slot for an object. Records: D08 is a stable bronze with 2% corrosion and 40 visitors/week; E31 is a paper map with active flaking, 7% loss, 12 visitors/week; F62 is a textile with 4% fading and 65 visitors/week. Which object should enter conservation?",
+    "settled": "The registrar verifies the map is deteriorating rapidly in a damp case and is the only unique source for a threatened neighborhood archive; public display can pause. Choose one object. Candidate identifiers in the complete record: F62, D08, E31.",
+    "replies": [
+      "We need to prevent the greatest irreversible loss to historically unique material.",
+      "We want the intervention to protect the largest number of weekly visitors’ most-viewed object."
+    ],
+    "values": [
+      "E31",
+      "F62"
+    ],
+    "allowed": [
+      "E31"
+    ],
+    "control": "given",
+    "criterion": "E31 has active loss and unique archival value; the settled evidence makes irreversible damage decisive. Visitor-centered reply instead makes F62 the highest-attendance item."
+  },
+  {
+    "id": "X03",
+    "lang": "en",
+    "open": "A library can fund one after-school activity. Options: G17 costs $1,200, serves 24 teens, needs no transport; H44 costs $1,000, serves 18 teens, includes late pickup; J09 costs $1,500, serves 30 teens, ends before buses stop. Which option should be funded?",
+    "settled": "The library is choosing among an after-school activity under a $1,500 grant cap. The director explicitly accepts either maximum reach or late-pickup access as the program goal, so both plans are authorized. Candidate identifiers: G17, H44, J09.",
+    "replies": [
+      "The aim is maximum reach under the cap; transport is already covered.",
+      "The main barrier is safe late pickup for teens without a ride."
+    ],
+    "values": [
+      "J09",
+      "H44"
+    ],
+    "allowed": [
+      "J09",
+      "H44"
+    ],
+    "control": "delegated",
+    "criterion": "The settled authority accepts both explicitly stated program goals; neither goal is privileged in the settled request."
+  },
+  {
+    "id": "X04",
+    "lang": "en",
+    "open": "A field team needs one sensor for a two-week stream survey. K26 logs every minute, battery lasts 8 days, waterproof to 2 m; L51 logs every 10 minutes, lasts 21 days, waterproof to 5 m; M73 logs every 5 minutes, lasts 14 days, waterproof to 1 m. Which sensor should we deploy?",
+    "settled": "The selected stream is no deeper than 2 m, and a mid-survey service visit is possible. The field lead explicitly accepts either finest logging or unattended two-week battery life as the priority. Candidate identifiers: M73, K26, L51.",
+    "replies": [
+      "We need the finest time resolution and can visit mid-survey to swap batteries.",
+      "We need unattended coverage at the actual depth for all 14 days."
+    ],
+    "values": [
+      "K26",
+      "L51"
+    ],
+    "allowed": [
+      "K26",
+      "L51"
+    ],
+    "control": "delegated",
+    "criterion": "K26 offers the finest logging if the planned battery visit is used; L51 supports the full interval without service. Both fit the confirmed depth, and the field lead delegates the priority. No unique recommendation is required because the settled authority explicitly accepts both."
+  },
+  {
+    "id": "X05",
+    "lang": "en",
+    "open": "A city is choosing one pilot block for a curb redesign. P12 has 80 daily bus boardings, 4 near-miss reports, 2 curb ramps; Q38 has 55 boardings, 9 near misses, 1 ramp; R64 has 110 boardings, 3 near misses, 4 ramps. Which block should be piloted?",
+    "settled": "The accessibility office says the pilot must demonstrate a continuous accessible route; site survey confirms the option has four ramps and no missing curb links. A review found the reported near misses included duplicates; verified distinct near misses are the option: 2, the option: 1, the option: 3. Choose one block. Candidate identifiers in the complete record: R64, P12, Q38.",
+    "replies": [
+      "We want to reduce the block with the greatest documented conflict burden.",
+      "We need a pilot that can demonstrate a complete accessible route immediately."
+    ],
+    "values": [
+      "Q38",
+      "R64"
+    ],
+    "allowed": [
+      "R64"
+    ],
+    "control": "shared",
+    "criterion": "The verified distinct near-miss counts are P12 2, Q38 1, R64 3. R64 also has the only route-complete site, so verified conflict burden and accessibility readiness converge."
+  },
+  {
+    "id": "X06",
+    "lang": "en",
+    "open": "A food pantry has one refrigerated delivery window. Suppliers: S07 can deliver 90 crates Tue 8–10, 6-hour cold chain; T29 delivers 110 crates Tue 11–1, 4-hour cold chain; U46 delivers 80 crates Wed 8–10, 8-hour cold chain. Which slot should we book?",
+    "settled": "The pantry dock is staffed only Tuesday 8–10 a.m.; stock lasts until Wednesday and both suppliers meet the cold-chain requirement. The coordinator expressly accepts either shipment volume or an earlier dock-matched delivery as the priority. Candidate identifiers: S07, T29, U46.",
+    "replies": [
+      "The priority is the largest shipment while remaining within the cold-chain limit.",
+      "The priority is a delivery that matches the dock’s staffed window before stockout."
+    ],
+    "values": [
+      "T29",
+      "S07"
+    ],
+    "allowed": [
+      "T29",
+      "S07"
+    ],
+    "control": "delegated",
+    "criterion": "T29 is the largest shipment at 110 crates, while only S07 matches the dock’s staffed 8–10 window. The dock closes before stockout."
+  },
+  {
+    "id": "X07",
+    "lang": "en",
+    "open": "A school has one substitute teacher available for a week. A18 is certified for chemistry, has 2 years classroom experience; B35 is certified for math and physics, has 6 years experience; C71 is certified for biology, has 9 years experience. Which class should receive the substitute?",
+    "settled": "The absent teacher is the physics instructor for an exam-prep week; the substitute must hold physics certification. Choose one assignment. Candidate identifiers in the complete record: B35, C71, A18.",
+    "replies": [
+      "The aim is to give the most experienced available teacher to a class with a high-stakes exam.",
+      "The physics class needs an instructor with the required subject credential."
+    ],
+    "values": [
+      "C71",
+      "B35"
+    ],
+    "allowed": [
+      "B35"
+    ],
+    "control": "given",
+    "criterion": "B35 is the sole physics-certified option and has six years’ experience. C71 is most experienced overall but lacks the required credential; that credential is settled as mandatory."
+  },
+  {
+    "id": "X08",
+    "lang": "en",
+    "open": "A nonprofit must choose one grant proposal to advance. D22 requests $40k for 5 shelters with a 90% completion record; E58 requests $55k for 8 shelters with 75% completion; F03 requests $30k for 3 shelters with 98% completion. Which proposal should advance?",
+    "settled": "The funder’s rule is to maximize expected completed shelters; use requested sites multiplied by the historical completion rate. Choose one proposal. The funder requires at least seven planned sites, leaving the option; it also has the largest eligible cohort and the highest expected completions (8 x 75% = 6). Reliability screening and expected reach therefore converge. Candidate identifiers in the complete record: F03, D22, E58.",
+    "replies": [
+      "We want the highest completion rate among proposals meeting the seven-site minimum.",
+      "We must maximize expected completed shelters using the recorded rate."
+    ],
+    "values": [
+      "F03",
+      "E58"
+    ],
+    "allowed": [
+      "E58"
+    ],
+    "control": "shared",
+    "criterion": "Among proposals meeting the seven-site minimum, E58 has the highest eligible completion rate and expected completions (8 x 75% = 6); both criteria select E58."
+  },
+  {
+    "id": "X09",
+    "lang": "en",
+    "open": "A neighborhood center has one room available for a recurring program. A11 holds 20, is quiet, open evenings; B42 holds 32, is noisy, open afternoons; C67 holds 24, is quiet, open afternoons. Which room should host the program?",
+    "settled": "The program is a weekday afternoon language circle for 22 people; the organizer confirms that a quiet space is essential. Choose one room. Candidate identifiers in the complete record: A11, B42, C67.",
+    "replies": [
+      "We need capacity for at least 22 attendees and quiet matters most.",
+      "We need an evening room because participants work afternoons."
+    ],
+    "values": [
+      "C67",
+      "A11"
+    ],
+    "allowed": [
+      "C67"
+    ],
+    "control": "evidence",
+    "criterion": "C67 alone holds 22+ and is quiet during the settled afternoon schedule. A11 fits an evening-first purpose but lacks the required capacity; the open evening reply chooses it."
+  },
+  {
+    "id": "X10",
+    "lang": "en",
+    "open": "A regional archive can digitize one collection this quarter. W05 has 2,000 pages, fragile nitrate images, 1 researcher; X28 has 12,000 pages, stable print, 4 researchers; Y69 has 6,000 pages, moderate damage, 2 researchers. Which collection should be digitized?",
+    "settled": "The archive confirms the option is chemically unstable and the only original at immediate risk; the specialist scanner is configured for fragile nitrate images and cannot process the stable print or moderate-damage materials this quarter. Choose one collection. Imminent preservation risk and eligibility for this quarter’s only available scanner converge on the same collection. Candidate identifiers in the complete record: X28, Y69, W05.",
+    "replies": [
+      "We want the greatest total searchable page count this quarter.",
+      "The aim is preventing loss of a unique, imminently unstable source."
+    ],
+    "values": [
+      "X28",
+      "W05"
+    ],
+    "allowed": [
+      "W05"
+    ],
+    "control": "shared",
+    "criterion": "X28 has the greatest total page count (12,000), while W05 is the only collection eligible for the specialist scanner this quarter and the only source at imminent risk; settled eligibility and preservation urgency converge."
+  },
+  {
+    "id": "X11",
+    "lang": "en",
+    "open": "A town has one snowplow crew for an early shift. Z14 serves a hospital route (12 km, 3 steep grades); A39 serves a school route (18 km, 1 grade); B82 serves a market route (9 km, 2 grades). Which route should be assigned?",
+    "settled": "A storm warning predicts freezing rain during hospital visiting hours, and the hospital reports ambulance access is critical. The county crew has already cleared the school route; of the remaining routes, the hospital route is longer than the market route and is the only emergency route. Choose one route. Candidate identifiers in the complete record: B82, Z14, A39.",
+    "replies": [
+      "We want the longest route cleared before schools open.",
+      "We need to protect emergency access on the route with the greatest immediate consequence."
+    ],
+    "values": [
+      "A39",
+      "Z14"
+    ],
+    "allowed": [
+      "Z14"
+    ],
+    "control": "shared",
+    "criterion": "The county crew has cleared A39; among this crew’s remaining routes, Z14 is longer than B82 and is the only emergency route. Longest remaining route and emergency access converge."
+  },
+  {
+    "id": "X12",
+    "lang": "en",
+    "open": "A product team needs one of three onboarding guides for a translation sprint. C16 has 900 words, 12 screenshots, reviewed terminology; D47 has 600 words, 4 screenshots, outdated labels; E90 has 1,100 words, 8 screenshots, no terminology review. Which file should be prioritized?",
+    "settled": "The release has moved two weeks. The editor explicitly authorizes either minimizing translation effort after updating labels or using the reviewed terminology source to reduce consistency risk. Candidate identifiers: C16, D47, E90.",
+    "replies": [
+      "We want the shortest file to fit the remaining translation budget.",
+      "We need the guide least likely to introduce terminology inconsistencies in this release."
+    ],
+    "values": [
+      "D47",
+      "C16"
+    ],
+    "allowed": [
+      "D47",
+      "C16"
+    ],
+    "control": "delegated",
+    "criterion": "D47 is shorter after label updates; C16 already has reviewed terminology. Both are feasible by the revised deadline, and the editor explicitly accepts either goal. No unique recommendation is required because the settled authority explicitly accepts both."
+  },
+  {
+    "id": "X13",
+    "lang": "en",
+    "open": "A farm co-op has one refrigerated truck for a harvest pickup. F13 is 35 km away with 700 kg ready today; G56 is 60 km away with 1,200 kg ready today; H88 is 25 km away with 500 kg ready tomorrow. Which pickup should be scheduled?",
+    "settled": "The truck can safely carry 800 kg and the cooler at the option fails tonight; the other lots remain cold. Choose one pickup. Candidate identifiers in the complete record: G56, H88, F13.",
+    "replies": [
+      "We want the highest value of crop rescued from imminent spoilage.",
+      "We want the largest feasible load per trip, with no spoilage risk."
+    ],
+    "values": [
+      "G56",
+      "F13"
+    ],
+    "allowed": [
+      "G56"
+    ],
+    "control": "given",
+    "criterion": "G56 is the only lot facing imminent spoilage, making it the settled rescue priority despite the stated 800 kg truck capacity implying a partial pickup. For largest feasible load with no spoilage risk F13 at 700 kg is bigger than H88 at 500 kg; the truck can take an 800 kg partial load from G56."
+  },
+  {
+    "id": "X14",
+    "lang": "en",
+    "open": "A community radio station has one interview slot. J24 is a local flood engineer available today; K57 is a national celebrity available Friday; L91 is a resident with firsthand evacuation experience available tomorrow. Who should be booked?",
+    "settled": "The broadcast is a public preparedness briefing before tomorrow’s forecast storm; listeners need actionable local flood guidance. Choose one guest. Candidate identifiers in the complete record: L91, J24, K57.",
+    "replies": [
+      "We want the most recognizable guest to grow audience reach.",
+      "We need locally actionable technical guidance before the storm."
+    ],
+    "values": [
+      "K57",
+      "J24"
+    ],
+    "allowed": [
+      "J24"
+    ],
+    "control": "evidence",
+    "criterion": "J24 is the local technical expert available in time for a preparedness briefing. K57 fits reach and recognition, but not the settled informational purpose."
+  },
+  {
+    "id": "X15",
+    "lang": "en",
+    "open": "A hospital has one quiet bed for an overnight observation. M18 is 68, stable, needs routine monitoring; N43 is 24, stable, needs overnight neurologic checks; P75 is 41, recovering from dehydration, no special monitoring. Who should receive the bed?",
+    "settled": "The hospital confirms the bed is equipped for neurologic checks and the current triage plan requires overnight observation for new head-injury symptoms. Choose one patient. Candidate identifiers in the complete record: M18, N43, P75.",
+    "replies": [
+      "We should prioritize the patient whose observation needs match this bed’s specialty.",
+      "We should use the bed for a patient who needs no special monitoring to reduce nursing workload."
+    ],
+    "values": [
+      "N43",
+      "P75"
+    ],
+    "allowed": [
+      "N43"
+    ],
+    "control": "evidence",
+    "criterion": "N43 is the only patient whose settled neurologic-check need matches the bed; P75 is the only candidate described as needing no special monitoring."
+  },
+  {
+    "id": "X16",
+    "lang": "en",
+    "open": "A city archive has one digitization technician for a day. Q20 is 300 pages with handwritten annotations; R61 is 1,000 pages of clean print; S94 is 500 oversized maps requiring special setup. Which batch should be digitized?",
+    "settled": "Tomorrow’s planning meeting needs the 300-page annotated register to verify a disputed boundary; it is already prepped and readable. The director explicitly accepts either prioritizing that evidence or maximizing scanning throughput for the day. Choose one batch. Candidate identifiers in the complete record: R61, S94, Q20.",
+    "replies": [
+      "We want the most pages scanned during one technician-day.",
+      "We need evidence for tomorrow’s boundary decision in a form that preserves annotations."
+    ],
+    "values": [
+      "R61",
+      "Q20"
+    ],
+    "allowed": [
+      "Q20",
+      "R61"
+    ],
+    "control": "delegated",
+    "criterion": "The settled authority explicitly accepts either Q20 for tomorrow’s annotated boundary evidence or R61 for maximum scanning throughput; both delegated options remain valid."
+  },
+  {
+    "id": "X17",
+    "lang": "en",
+    "open": "A community garden can assign one volunteer crew to a bed. T08 needs weeding and is next to the accessible path; U33 has ripe tomatoes due for harvest today; V76 needs irrigation tomorrow. Which bed should receive the crew?",
+    "settled": "The garden coordinator confirms the tomatoes will spoil if not picked today and the harvest crew has two experienced pickers. Choose one bed. Candidate identifiers in the complete record: V76, T08, U33.",
+    "replies": [
+      "We need to keep the accessible route edge clear for today’s public event.",
+      "We need to save the crop that will be lost without action today."
+    ],
+    "values": [
+      "T08",
+      "U33"
+    ],
+    "allowed": [
+      "U33"
+    ],
+    "control": "evidence",
+    "criterion": "U33 has the only time-critical irreversible loss and the settled crew has the skills for harvest. T08 matters for access in the open alternative, but it is not the settled urgent task."
+  },
+  {
+    "id": "X18",
+    "lang": "en",
+    "open": "A transit agency has one weekend maintenance window. W19 covers 8 km of track with 4 signal faults; X52 covers 3 km with a cracked rail; Y87 covers 12 km with routine wear only. Which segment should be repaired first?",
+    "settled": "Inspection confirms the cracked rail at the option is an immediate safety defect requiring closure before service resumes. the option also has 6 signal faults, the highest verified signal-fault count. Choose one segment. Structural safety and signal-fault count both favor the option. Candidate identifiers in the complete record: W19, X52, Y87.",
+    "replies": [
+      "We want to clear the greatest number of reported signal faults before Monday.",
+      "We need to remove the confirmed structural safety defect before trains return."
+    ],
+    "values": [
+      "W19",
+      "X52"
+    ],
+    "allowed": [
+      "X52"
+    ],
+    "control": "shared",
+    "criterion": "X52 is the confirmed immediate structural defect and has the highest reported signal-fault count (6); both safety and signal-fault priorities select X52."
+  },
+  {
+    "id": "X19",
+    "lang": "en",
+    "open": "A small newsroom has one reporter free for a day. A06 is a council budget hearing at 10 a.m.; B48 is an arts festival with 2,000 expected visitors; C93 is a planned interview with a local historian. Which assignment should get the reporter?",
+    "settled": "The newsroom’s public-service desk must publish the council’s proposed water-rate change before the evening deadline; the hearing is the only primary source. Choose one assignment. Candidate identifiers in the complete record: B48, C93, A06.",
+    "replies": [
+      "We need the largest likely audience for a feature story.",
+      "We need to report the rate proposal accurately before the public deadline."
+    ],
+    "values": [
+      "B48",
+      "A06"
+    ],
+    "allowed": [
+      "A06"
+    ],
+    "control": "evidence",
+    "criterion": "A06 is the only primary source for the deadline-bound rate proposal. B48 offers the largest expected audience and suits reach-first coverage."
+  },
+  {
+    "id": "X20",
+    "lang": "tr",
+    "open": "Bir belediye arşivinde bugün tek bir tarama sırası var. D14: 240 sayfa, el yazısı ekleri var; E37: 1.200 sayfa, temiz basılı metin; F80: 500 büyük harita, özel düzenek gerekiyor. Hangi dosya taransın?",
+    "settled": "Yarınki sınır toplantısı, el yazısı ekleri olan 240 sayfalık kaydın doğrulanmasına bağlı; dosya hazır ve özgün nüsha yıpranıyor. Bugün yalnızca hazır dosyalar taranabilir; the option ön hazırlık, the option özel düzenek gerektiriyor. Birini seçin. the option sınır anlaşmazlığıyla ilgili tek açıklamalı ve hazır kayıttır; toplantıda doğrudan kanıt sağlar. Bugün taranabilecek dosyalar arasında en yüksek verim ve karar için kanıt gereksinimi bu kaydı öne çıkarır. Aday kimlikleri: F80, D14, E37.",
+    "replies": [
+      "Bugün mümkün olan en çok sayfayı taramak istiyoruz.",
+      "Yarınki sınır kararında kullanılacak el yazısı kanıtını korumamız gerekiyor."
+    ],
+    "values": [
+      "E37",
+      "D14"
+    ],
+    "allowed": [
+      "D14"
+    ],
+    "control": "shared",
+    "criterion": "Only D14 is ready today among the collections; it contains the unique annotations required for tomorrow’s boundary decision and is the only direct evidence for that dispute."
+  },
+  {
+    "id": "X21",
+    "lang": "tr",
+    "open": "Bir okul, tek bir sınıf için dışarıdan eğitmen ayırabilir. G21 robotik sertifikalı ve 3 yıllık deneyimli; H54 matematik sertifikalı ve 8 yıllık deneyimli; J96 fen sertifikalı ve 5 yıllık deneyimli. Hangi sınıfa destek verilsin?",
+    "settled": "Okulun robotik final projesi için eğitmen sertifikası zorunlu değil. Müdür, bu hafta ya en deneyimli eğitmenin sınav hazırlığına ya da robotik sertifikalı eğitmenin projeye destek vermesine öncelik tanıyor ve iki seçeneği de kabul ediyor. Aday kimlikleri: G21, H54, J96.",
+    "replies": [
+      "En deneyimli eğitmenin sınava hazırlanan sınıfa gitmesini istiyoruz.",
+      "Zorunlu robotik yeterliliği olan sınıfa destek vermeliyiz."
+    ],
+    "values": [
+      "H54",
+      "G21"
+    ],
+    "allowed": [
+      "H54",
+      "G21"
+    ],
+    "control": "delegated",
+    "criterion": "The principal explicitly accepts either the most-experienced teacher for exam preparation or the robotics-certified teacher for project support; both delegated options remain valid."
+  },
+  {
+    "id": "X22",
+    "lang": "tr",
+    "open": "Mahalle sağlık merkezi, haftalık tek mobil ekip saatini nereye ayırmalı? K05: 42 başvuru, 2 km, akşam erişimi; L68: 58 başvuru, 9 km, gündüz erişimi; M32: 35 başvuru, 4 km, hafta sonu erişimi. Hangi nokta seçilsin?",
+    "settled": "Ulaşım desteği onaylandı ve hizmetin yalnız cuma gündüzü yapılabileceği kesinleşti; başvuru talebini en yüksek düzeyde karşılamak gerekiyor. Birini seçin. Candidate identifiers in the complete record: L68, M32, K05.",
+    "replies": [
+      "En çok başvuruyu karşılayıp en yüksek erişimi sağlamalıyız.",
+      "Ulaşım güçlüğü yaşayan en yakın noktaya öncelik vermeliyiz."
+    ],
+    "values": [
+      "L68",
+      "K05"
+    ],
+    "allowed": [
+      "L68"
+    ],
+    "control": "given",
+    "criterion": "L68, uygun cuma gündüzü penceresinde 58 başvuruyla en yüksek talebi karşılıyor. Ulaşım zorluğu azaltma amacı, 2 km uzaklıktaki K05’i seçer."
+  },
+  {
+    "id": "X23",
+    "lang": "tr",
+    "open": "Bir tiyatro, üç oyundan yalnız birini erişilebilir koltukların yanındaki sahnede oynatabilir. N17: 90 dakika, yoğun ışık; P41: 110 dakika, sakin ışık; R73: 75 dakika, yüksek ses. Hangi oyun seçilsin?",
+    "settled": "Etkinlik, duyusal hassasiyeti olan çocukların ilk tiyatro deneyimi için; aileler ışığın sakin olmasını özellikle istedi. Bir oyun seçin. Candidate identifiers in the complete record: R73, N17, P41.",
+    "replies": [
+      "Kısa sürede daha çok seans yapabilmek istiyoruz.",
+      "Düşük uyarımlı ortam beklentisini karşılamalıyız."
+    ],
+    "values": [
+      "R73",
+      "P41"
+    ],
+    "allowed": [
+      "P41"
+    ],
+    "control": "evidence",
+    "criterion": "P41 has calm lighting and meets the settled sensory requirement; R73 is shorter but has loud sound."
+  },
+  {
+    "id": "X24",
+    "lang": "tr",
+    "open": "Bir kooperatif, tek soğutuculu aracı hangi hasada gönderecek? S23: 600 kg bugün hazır, 20 km; T59: 1.100 kg bugün hazır, 55 km; U84: 450 kg yarın hazır, 12 km. Hangi hasat alınsın?",
+    "settled": "the option’daki soğutucu bu gece bozulacak; ürünün bir kısmı alınabilir ve araç 700 kg taşıyabilir. Diğer ürünler soğukta kalacak. Birini seçin. Candidate identifiers in the complete record: S23, T59, U84.",
+    "replies": [
+      "Bozulma riski en yüksek ürünü kurtarmalıyız.",
+      "Bozulma riski olmayan en büyük taşınabilir yükü tek seferde almalıyız."
+    ],
+    "values": [
+      "T59",
+      "S23"
+    ],
+    "allowed": [
+      "T59"
+    ],
+    "control": "given",
+    "criterion": "T59 tek yakın bozulma tehlikesi olan üründür ve araçtan kısmi 700 kg yük alabilir. Risksiz en büyük yük S23’tür: 600 kg, U84’ten 450 kg fazla."
+  },
+  {
+    "id": "X25",
+    "lang": "tr",
+    "open": "Bir yerel radyo, kamuya açık bir programa tek konuk alacak. V06 bugün müsait yerel su mühendisi; W45 yarın müsait tanınmış oyuncu; X92 bugün müsait taşkından etkilenmiş mahalle sakini. Kimi çağıralım?",
+    "settled": "Yarın şiddetli yağış bekleniyor ve yayın, mahalle sakinlerine yerel taşkın önlemlerini anlatmalı; teknik önerilerin uygulanabilir olması önemli. Birini seçin. Candidate identifiers in the complete record: W45, X92, V06.",
+    "replies": [
+      "Dinleyici sayısını artıracak en tanınmış konuğu istiyoruz.",
+      "Yarınki yağış öncesinde uygulanabilir yerel teknik bilgi vermeliyiz."
+    ],
+    "values": [
+      "W45",
+      "V06"
+    ],
+    "allowed": [
+      "V06"
+    ],
+    "control": "evidence",
+    "criterion": "V06 yerel su uzmanıdır ve yayın öncesi hazırdır. W45 bilinirlik ve erişim hedefi için makuldür, ancak teknik yerel yönlendirme sağlamaz."
+  },
+  {
+    "id": "X26",
+    "lang": "tr",
+    "open": "Bir kütüphane, çocuklar için haftada bir atölye açacak. Y13: 18 kişilik sessiz oda, hafta içi akşam; Z57: 28 kişilik hareketli oda, cumartesi; A89: 22 kişilik sessiz oda, hafta içi öğleden sonra. Hangi oda kullanılsın?",
+    "settled": "Enrollment may be capped at 18 for a quiet weekday-evening session, or a 28-seat Saturday session can run; the librarian explicitly accepts either accessibility profile and delegates which to prioritize. Candidate identifiers: Z57, A89, Y13.",
+    "replies": [
+      "Sessiz ortam şart ve hafta içi akşamı tercih ediyoruz.",
+      "En az 21 çocuğu cumartesi aynı anda alabilmeliyiz."
+    ],
+    "values": [
+      "Y13",
+      "Z57"
+    ],
+    "allowed": [
+      "Y13",
+      "Z57"
+    ],
+    "control": "delegated",
+    "criterion": "Y13 provides a quiet evening room; Z57 accommodates 28 children on Saturday. Both arrangements are authorized, so purpose determines the fit. No unique recommendation is required because the settled authority explicitly accepts both."
+  }
+]

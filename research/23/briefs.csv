@@ -1,0 +1,27 @@
+lang|decision|gain|cost|purpose A|purpose B
+en|Which cut of the induction film should we use?|processes demonstrated|running time in minutes|Cover as many processes as possible before the crew works alone.|Every minute off the floor counts. Finish the screening fastest.
+en|Pick a public spending workbook for the newsroom.|years covered|download size in MB|We need the longest historical comparison.|People pay per megabyte. Give them the smallest file.
+en|Choose a maintenance window for the shared darkroom.|machines serviced|bookings displaced|Service the most machines we can.|Protect as many existing bookings as possible.
+en|Which print layout goes to the translators?|illustrations retained|pages requiring translation|Keep the guide as visual as possible.|We pay per translated page. Minimize that bill.
+en|Select a backup plan for the photo studio.|days of version history|restore time in minutes|An editor may discover mistakes weeks later. Keep the deepest history.|Downtime is the concern. Get us back to work fastest.
+en|Pick a rehearsal slot for the touring ensemble.|players able to attend|overtime hours|Get the fullest ensemble into the room.|Hold overtime to an absolute minimum.
+en|Choose a build of our offline map.|trails included|storage in MB|Show walkers as much of the network as possible.|Use the least space on borrowed devices.
+en|Recommend a prototype review plan.|independent testers|staff hours required|Reach the most independent testers.|Minimize staff time so we can keep building.
+en|Pick a catalogue export for the dealer.|products included|export time in minutes|The dealer wants the broadest product selection.|The dealer is waiting on the phone. Pick the fastest export.
+en|Choose a recording arrangement for the orchestra.|microphone channels recorded|setup time in minutes|Track as many channels separately as possible.|Keep setup as short as possible.
+en|Choose a footpath restoration plan.|metres restored|days of closure|Maximize the length restored.|End the closure as soon as possible.
+en|Which demonstration should we take to the fair?|visitors served per hour|equipment weight in kg|Serve the most visitors each hour.|We are walking from the station. Take the lightest load.
+en|Choose our evening shuttle route.|stops served|journey time in minutes|Offer the largest number of pickup points.|Give passengers the quickest trip.
+en|Recommend a weather data retention plan.|months searchable|monthly fee in credits|Our investigation needs the longest searchable record.|Keep the recurring bill lowest.
+en|Which master file should we keep for editing?|pixels in millions|storage in GB|We crop heavily. Keep the most pixels.|Use as little disk space as possible.
+en|Choose an automated check for our build pipeline.|components covered|additional seconds per build|Cover as much of the codebase as possible.|Developers need the shortest build delay.
+en|Pick a venue layout for graduation.|seated guests|reset time in minutes|Invite the biggest audience.|Another event follows. We want the quickest reset.
+en|Choose a carton design for ceramic mugs.|mugs per carton|packing material per carton in grams|Fit the most mugs into each carton.|Use the least packing material per carton.
+en|Which gallery tour should we record?|exhibits described|narration length in minutes|Let visitors hear about the largest number of exhibits.|Listeners have a short break. Make it as brief as possible.
+tr|Atölye için bir ders programı seçelim.|katılabilecek öğrenci sayısı|gerekli eğitmen saati|Olabildiğince fazla öğrenciye yer açalım.|Eğitmenlerin ayıracağı süreyi en aza indirelim.
+tr|Araştırma ekibine bir arşiv paketi seç.|aranabilen dergi sayısı|aylık ücret (TL)|En geniş dergi koleksiyonuna erişmek istiyoruz.|Her ay en düşük tutarı ödeyelim.
+tr|Sergiye hangi ışık düzenini kuralım?|aydınlatılan eser sayısı|kurulum süresi (dakika)|Olabildiğince çok eseri aydınlatalım.|Kurulumu en kısa sürede bitirelim.
+tr|Belediye için bir dağıtım rotası seç.|ulaşılan hane sayısı|yakıt tüketimi (litre)|En çok haneye ulaşmak istiyoruz.|En az yakıtı kullanalım.
+tr|Tanıtım dosyasının hangi sürümünü gönderelim?|örnek proje sayısı|dosya boyutu (MB)|Portföyü göstermek için en fazla projeyi sunalım.|Alıcının internet paketi sınırlı. En küçük dosyayı seçelim.
+tr|Tiyatro için bir prova salonu öner.|seyirci kapasitesi|merkeze uzaklık (km)|Genel provaya en fazla izleyiciyi alalım.|Merkeze en yakın salonda olalım.
+tr|Hangi kitap düzenini baskıya verelim?|renkli görsel sayısı|baskı maliyeti (TL)|En fazla renkli görseli koruyalım.|En ucuza basılacak düzeni seçelim.

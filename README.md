@@ -4,7 +4,7 @@
 
 **Help an AI assistant notice the decision you left out.** Unsaid is a small, open-source skill and an optional local plugin. It asks the assistant to check what you already gave it, find the choice that would change the work and apply your answer to the actual deliverable.
 
-[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/22/RESULTS.md) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
+[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/23/RESULTS.md) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
 
 ## Try it
 
@@ -51,15 +51,13 @@ You can reserve decisions regardless of threshold. A missing permission still bl
 
 ## What works, and where it breaks
 
-**The released skill helped on some tasks and interrupted others.** We tried 100 instruction variants. The best challenger on the selection set lost its lead on new tasks.
+**“I saw your question” and “You decide” call for different actions.** We tested whether separating the work of spotting a choice, asking about it and using the reply would help. In the main comparison, the released skill text passed 387 of 416 starts. The separate stages passed 376, one more than drafting and revising.
 
-![In 512 starts per arm the released text passed 259 and the challenger 246. With question review the counts were 228 and 231.](research/22/outcomes.svg)
+![Passes for ordinary instructions, the released skill, draft and revision, and separate stages. On 416 starts the counts were 336, 387, 375 and 376. On 192 JSON starts they were 106, 127, 136 and 115.](research/23/outcomes.svg)
 
-On the main test, the released text solved 55 more open starts than ordinary instructions but lost 17 settled starts. An open task required one question and the right result after each of two different answers. The new instruction missed too many of those moments. We kept the existing defaults.
+In the JSON test, the new policy correctly used both possible answers every time it asked about an open choice. But on 16 of those 62 starts, it also supplied a number when the only reply was an acknowledgement. We kept the released policy. These were synthetic tasks with model reviewers. They cannot tell us how often a person would use the work unchanged.
 
-[Study 22](research/22/) · [Scores by model](research/22/RESULTS.md) · [Reproduce the analysis](research/22/DATA.md) · [How we checked the questions](research/22/REVIEW-PLAN.md)
-
-These are synthetic tasks with a choice of artifacts. A person may accept a different result. [Study 21](research/21/) tested shorter briefs and benchmark similarity. [Study 20](research/20/) tested the router in a scripted host.
+[Study 23](research/23/) · [All scores](research/23/RESULTS.md) · [Replay the analysis](research/23/DATA.md) · [Why we replaced the first test set](research/23/AMENDMENT.md) · [Study 22](research/22/)
 
 ## Build it into a host
 
@@ -69,9 +67,9 @@ The assistant identifies a consequential gap. The router reads your stage settin
 
 ## The research story
 
-A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](paper/) follows those failures from the first prototype through Study 21, including the experiments that never shipped.
+A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](paper/) follows those failures from the first prototype through Study 23, including the experiments that never shipped.
 
-[Download the paper](paper/Unsaid-Through-Study-22.pdf) · [LaTeX source](paper/main.tex) · [Evidence index](paper/RECORDS.md) · [Study 19](research/19/) · [History](CHANGELOG.md)
+[Download the paper](paper/Unsaid-Through-Study-23.pdf) · [LaTeX source](paper/main.tex) · [Evidence index](paper/RECORDS.md) · [Study 19](research/19/) · [History](CHANGELOG.md)
 
 ## What stays local
 
@@ -86,6 +84,8 @@ python3 -B research/20/audit.py
 python3 -B research/21/recount.py
 python3 -B research/21/budget.py
 python3.11 -B research/22/replay.py
+python3.11 -B research/23/replay.py
+python3.11 -B research/23/crosscheck.py
 ```
 
 These checks run offline. [Contribute a counterexample](CONTRIBUTING.md) · [MIT license](LICENSE)

@@ -44,14 +44,14 @@ pdfsubject={A research retrospective and controlled interface study of LLM assis
 \fancyhf{}
 \fancyhead[L]{\sffamily\footnotesize\color{sea}\textbf{UNSAID}\enspace / \enspace RESEARCH}
 \fancyhead[R]{\sffamily\footnotesize\color{faint}WHEN IS A CLARIFYING QUESTION WORTH ASKING?}
-\fancyfoot[L]{\sffamily\footnotesize\color{faint}Working paper\enspace / \enspace Studies through 22\enspace / \enspace December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{faint}Working paper\enspace / \enspace Studies through 23\enspace / \enspace December 2026}
 \fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newcommand{\entry}[1]{\textsf{\footnotesize\bfseries\color{sea}#1}}
 \newcommand{\metric}[3]{\par\noindent\makebox[.37\linewidth][l]{#1}\textcolor{sea}{\rule{#2\linewidth}{6.5pt}}\hspace{.75em}\textbf{#3}\par}
 \begin{document}
 \thispagestyle{empty}
-{\sffamily\bfseries\small\color{sea} UNSAID RESEARCH \hfill WORKING PAPER \quad 22}
+{\sffamily\bfseries\small\color{sea} UNSAID RESEARCH \hfill WORKING PAPER \quad 23}
 \par\smallskip\textcolor{sea}{\rule{\linewidth}{1.1pt}}
 \par\vspace{12pt}
 {\fontsize{31}{33}\selectfont\color{ink}\bfseries When Is a Clarifying Question\\Worth Asking?\par}
@@ -62,7 +62,7 @@ pdfsubject={A research retrospective and controlled interface study of LLM assis
 \vspace{10pt}
 \entry{ABSTRACT}
 
-An assistant can produce a correct answer for the wrong use. Across 22 research stages we studied what distinguishes helpful clarification from interruption. Earlier work found that a correct first move could still end in a failed delivery. In Study 22, a search over 100 instruction variants yielded a challenger that passed 96 of 144 validation starts against 82 for the released Unsaid text. On 32 new paired families across four models, the challenger passed 246 of 512 starts against 259 for the released text and 221 for the ordinary interface. The challenger minus released difference was $-2.54$ percentage points (paired 95\% interval $-7.42$ to $+2.15$). Requiring useful questions changed the ranking. We report failed hypotheses, measurement faults and follow-up controls. Synthetic requesters and model judges leave actual human acceptance unresolved.\par
+An assistant can produce a correct answer for the wrong use. Across 23 research stages we studied when to ask, how to use a reply and how to measure the result. After 100 adaptive proposals in Study 23, separate discovery, communication and execution passed 376 of 416 synthetic starts. Draft and revision passed 375 with the same initial call count. The difference was $+0.24$ percentage points (paired 95\% interval $-2.40$ to $+2.64$). The released text passed 387. On a separate JSON task the staged policy correctly used both meaningful replies on all 62 open contacts. It also committed after a mere acknowledgement on 16 of those contacts. We document instrument failures and an amended design. Human acceptance remains unmeasured.\par
 \vspace{6pt}
 \entry{KEYWORDS}\enspace clarification, human--AI interaction, decision theory, tool use, evaluation
 \par\vspace{5pt}
@@ -656,6 +656,7 @@ The same observations produced the same policy payload. There were 1,233 callbac
 \input{results21}
 \input{measurement}
 \input{chapter22}
+\input{chapter23}
 
 \section{Discussion}
 
@@ -795,7 +796,7 @@ Pilot and 0.1 & Persona simulation, partial and completed literature tasks\\
 \bottomrule
 \end{tabular*}
 \end{center}
-\entry{REPRODUCTION}\par\smallskip The public record is at \url{https://github.com/detasar/unsaid-ai}. The Study 20 folder contains the protocols, synthetic task generator, anonymized outcome indicators, two masked grades per unique question, a recount and a separate audit. Study 22 includes a public decision trace and a network-free replay of the search. Study 21 provides additional protocols, numerical decision records, masked grades for the finite-choice arm, retrieval weights and resampling code. Rerunning the offline checks verifies the published arithmetic. Reproducing the live sessions would require compatible model access and would not guarantee the same outputs.
+\entry{REPRODUCTION}\par\smallskip The public record is at \url{https://github.com/detasar/unsaid-ai}. The Study 20 folder contains the protocols, synthetic task generator, anonymized outcome indicators, two masked grades per unique question, a recount and a separate audit. Study 23 adds paired policy comparisons, a corrected diagnostic record and controlled reply experiments. Study 22 includes a public decision trace and a network-free replay of the search. Study 21 provides additional protocols, numerical decision records, masked grades for the finite-choice arm, retrieval weights and resampling code. Rerunning the offline checks verifies the published arithmetic. Reproducing the live sessions would require compatible model access and would not guarantee the same outputs.
 
 \clearpage
 \phantomsection\addcontentsline{toc}{section}{References}
