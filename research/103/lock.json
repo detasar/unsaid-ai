@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-28T19:37:42.989907+00:00",
+ "files": {
+  "release.md": "4eed20eac8b4f865c9d8a71d8e5a1c871eb92e981b97c05dffd8a3c64d8d30e3",
+  "challenger.md": "5360178b7d6d7c4e5d32542d3106cb0d21ba9d8c49c20eec4bc759a53165036d",
+  "briefs.json": "89b5cfe2649b879a1c29b109e12e523aef70bc67f9bfedf8a4c68c669e6fc3d3",
+  "models.json": "ce89316b351127d329f08ea34e89e7b66ec3eb15ab11e3dc68c125219b63f908",
+  "protocol.py": "562353c3d7522eba2133c41703c9daa7c55d741ea529e5c7209f4a2f1dcaaa24",
+  "PLAN.md": "7ccc40c6a940a16e6e9882e7d9ff9c4a3e6bfc9d137864aedeaafbc9e999b950",
+  "reader.txt": "2c6becb4c43425ee779c5e22dc4c1e8e2e03dfaad1bd978fc27fc0907ed7aee1",
+  "score.py": "01d1ce8b3f38a29b7d820322526a256401e02649fd43e1ca0a2429fd0abef4d8"
+ }
+}

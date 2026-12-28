@@ -1,0 +1,16 @@
+model,effort,assigned,attempts,inapplicable,unattempted,returned,readable,status
+gpt-5.6-luna,low,12,0,0,12,0,0,prior rate stop
+gpt-6-luna,low,12,12,0,0,12,12,matched
+gpt-6-sol,low,12,12,0,0,12,12,matched
+gpt-6.1-sol,low,12,12,0,0,12,12,matched
+gpt-6.1-terra,low,12,12,0,0,12,12,matched
+gpt-6.2-sol,low,12,12,0,0,12,12,matched
+gpt-6.3-astra,low,12,12,0,0,12,12,matched
+gemini-4-neon-xhigh,selector,12,1,0,11,0,0,print_timeout
+gemini-4-carbon-medium,selector,12,8,0,4,7,7,print_timeout
+gemini-helium-medium,selector,12,12,0,0,12,12,matched
+gemini-4-hydrogen-medium,selector,12,12,0,0,12,12,matched
+claude-opus-5-5-medium,selector,12,0,0,12,0,0,weekly limit
+claude-sonnet-5-5-medium,selector,12,0,0,12,0,0,weekly limit
+gemini-pro-orchestrator-neon,selector,12,12,0,0,12,12,matched
+gemini-4-carbon-high,selector,12,12,0,0,12,12,matched

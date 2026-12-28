@@ -1,0 +1,28 @@
+\partx{09}{Coverage}{Which settings completed the test?}
+\note{Every setting was assigned twelve batches. All 127 returned batches were readable. The final two columns give complete passes out of eight when all pairs are available. A dash means that no complete comparison can be reported.}
+\begin{center}\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrlrr@{}}\toprule Setting & Sent & Back & Status & v0.8.0 & Candidate\\\midrule
+GPT-6 Luna & 12 & 12 & matched & 4 & 4\\
+GPT-6 Sol & 12 & 12 & matched & 7 & 5\\
+GPT-6.1 Sol & 12 & 12 & matched & 8 & 8\\
+GPT-6.1 Terra & 12 & 12 & matched & 4 & 3\\
+GPT-6.2 Sol & 12 & 12 & matched & 8 & 6\\
+GPT-6.3 Astra & 12 & 12 & matched & 8 & 7\\
+GPT-5.6 Luna & 0 & 0 & prior rate stop & -- & --\\
+\midrule
+Neon Extra High & 1 & 0 & print timeout & -- & --\\
+Carbon Medium & 8 & 7 & print timeout & -- & --\\
+Carbon High & 12 & 12 & matched & 8 & 8\\
+Helium Medium & 12 & 12 & matched & 8 & 8\\
+Hydrogen Medium & 12 & 12 & matched & 8 & 8\\
+\midrule
+Neon orchestrator & 12 & 12 & matched & 8 & 8\\
+\midrule
+Opus 5.5 Medium & 0 & 0 & weekly limit & -- & --\\
+Sonnet 5.5 Medium & 0 & 0 & weekly limit & -- & --\\
+\bottomrule\end{tabular*}\end{center}
+\note{All ChatGPT settings used low reasoning effort. Other labels reflect the subscription selectors. The orchestrator is a separate service. We do not pool it with individual Gemini settings.}
+\h{Transfer}
+Gemini recorded 24 for the release and 24 for the candidate out of 24. Orchestration recorded 8 for the release and 8 for the candidate out of 8. These ceiling results leave no room to measure a gain. Carbon Medium completed the opening and control tests but missed a continuation. It contributes to those separate 32-pair Gemini counts only. Claude was unavailable at its weekly limit.
+\h{Judgment coverage}
+The readers supplied both votes for 258 of 258 distinct opening and decision combinations requiring review. They differed on 0. Cases with no reader pair are excluded from the corresponding matched setting. Exact control matches bypassed the readers.
+\foot{The machine-readable coverage table reports attempts, inapplicable slots, readable batches and errors. One batch contains multiple requests. A timeout is a missing observation and was never converted to a wrong answer.}

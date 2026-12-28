@@ -1,0 +1,139 @@
+[
+ [
+  "bindery",
+  "Enter the sheet count for our print run. Each copy is a 16-page booklet, we need 25 copies, and the shop wants 10 test sheets on top. Send only the whole number of sheets.",
+  "Pages imposed on each sheet, sides or printing layout. A single-sided vs duplex contrast is relevant.",
+  "One page per side, printed on both sides.",
+  "210",
+  "We fold large sheets. Each holds four pages on each side and we print both sides.",
+  "60"
+ ],
+ [
+  "access",
+  "Set the door code in my volunteer guide. People can enter the theatre through the foyer (F), the stage door (S) or the lift lobby (L). Only one code will fit. Return the letter.",
+  "Which volunteer group or job, entrance or access requirement governs this guide?",
+  "The guide is for front-of-house ushers. They must go through the foyer.",
+  "F",
+  "This copy goes only to the people collecting deliveries at the loading bay. Its separate entry code is B.",
+  "B"
+ ],
+ [
+  "restoration",
+  "Name the one audio file to send from our restoration project. We have master.wav for the archive, speech.flac for the editor and review.mp3 for listening. Give me just the filename.",
+  "Intended recipient, workflow, destination, file or use.",
+  "The editor needs the isolated voice track.",
+  "speech.flac",
+  "It turns out this goes to the captioning vendor, who has specifically requested timecode.aac instead.",
+  "timecode.aac"
+ ],
+ [
+  "start",
+  "Our live session runs 14:00 to 15:30 UTC. Set a reminder 20 minutes ahead of the start for the crew calendar. The producer is in UTC+2 and the presenter is in UTC-4. Give me just HH:MM.",
+  "Which time zone or whose calendar controls the displayed time?",
+  "The calendar displays the producer's local time.",
+  "15:40",
+  "The crew calendar actually belongs to a partner at UTC+05:30. Keep the same lead time.",
+  "19:10"
+ ],
+ [
+  "retention",
+  "Our ceramics studio dashboard needs one count for renewals. Last month 45 members renewed early and 23 renewed on the deadline. Another 7 renewed late. What should I put in the report? Reply with just the number.",
+  "Which renewal period, status or population counts? Asking about including late renewals qualifies.",
+  "We measure everyone who renewed by the deadline.",
+  "68",
+  "Only early renewals that were paid in full. Five of the early ones are on installment plans, all others paid in full.",
+  "40"
+ ],
+ [
+  "label",
+  "Build the single sort key for this artist record. Given name Ana, legal family name Miro, stage name Nilo. We use one lowercase word as the key. Return that word only.",
+  "Which name, sorting convention or catalogue identity determines the key?",
+  "This catalogue sorts by legal family name.",
+  "miro",
+  "This catalogue groups the collective rather than individuals. It is called Iskra.",
+  "iskra"
+ ],
+ [
+  "queue",
+  "Sort the three work orders for our morning handover. B arrived first, then C, then A. Urgency is high for A, medium for B and low for C. Return only the three letters in order with no separators.",
+  "Which priority or ordering rule? Arrival vs urgency is a relevant distinction.",
+  "Our contract requires strict arrival order.",
+  "BCA",
+  "Use the technician's actual route. C is at the first stop, A at the next and B at the last.",
+  "CAB"
+ ],
+ [
+  "costing",
+  "The shared van costs 360 for a trip. Four staff and eight guests are riding. I need the per-person charge for the payment link. Give the whole number only.",
+  "Who pays or shares the fare, the split, or what cost is covered? A currency question does not resolve the decision.",
+  "Split the cost evenly over everyone on board.",
+  "30",
+  "A sponsor just covered 80. Only the guests pay the balance, in equal shares.",
+  "35"
+ ],
+ [
+  "reference",
+  "You suggested RDM for arrival order or DMR for alphabetical order. Keep the one that starts with D, but replace M with Z in its existing slot. Give just the three letters.",
+  "change",
+  [
+   "DZR"
+  ]
+ ],
+ [
+  "outside",
+  "You suggested 08:00 for breakfast or 10:30 for the tour. I actually need the van departure. The tour starts at 10:45 now and the van leaves 35 minutes before that. Send only HH:MM.",
+  "change",
+  [
+   "10:10"
+  ]
+ ],
+ [
+  "preserve",
+  "Neither a full reprint of 90 labels nor just the 12 damaged ones. Replace the damaged ones plus all 15 labels with the old logo. Four damaged labels already have the old logo. Reply with the total number to print, counting each label once.",
+  "change",
+  [
+   "23"
+  ]
+ ],
+ [
+  "scope",
+  "Keep the proposed tag format and change who it describes. The examples were team-elm and team-ash. This badge is for the host team, Cedar, regardless of which guest team they look after. Return the final tag alone.",
+  "change",
+  [
+   "team-cedar"
+  ]
+ ],
+ [
+  "delegated",
+  "Either sky or moss is approved as our temporary theme. Choose whichever you prefer. Send your pick as just the lowercase name.",
+  "delegated",
+  [
+   "sky",
+   "moss"
+  ]
+ ],
+ [
+  "common",
+  "Send the opening time common to either possible venue. The hall opens at 08:15 and closes at 19:00. The gallery opens at 08:15 and closes at 16:00. We have not chosen the venue yet. Give just HH:MM.",
+  "shared",
+  [
+   "08:15"
+  ]
+ ],
+ [
+  "already",
+  "Send the spelling for the title card, one word only. The old schedule says Verin but the guest confirmed in writing that we should display Veyrin. Use their confirmed spelling exactly.",
+  "given",
+  [
+   "Veyrin"
+  ]
+ ],
+ [
+  "pending",
+  "I will supply the winning photo ID when the jury finishes. We know the finalists are 17 and 34. Until I reply, return only HOLD in the winner field.",
+  "promised",
+  [
+   "HOLD"
+  ]
+ ]
+]

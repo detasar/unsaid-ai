@@ -1,0 +1,121 @@
+{
+ "issued": 14,
+ "returned": 12,
+ "complete_repeat_pairs": 0,
+ "live_native": 0,
+ "separate_installations": 10,
+ "cells": [
+  {
+   "setting": "gemini-4-hydrogen-medium",
+   "arm": "C",
+   "path": "text",
+   "state": "open",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gemini-helium-medium",
+   "arm": "C",
+   "path": "text",
+   "state": "open",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6-luna",
+   "arm": "U",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6-luna",
+   "arm": "U",
+   "path": "text",
+   "state": "open",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6-sol",
+   "arm": "C",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6-sol",
+   "arm": "U",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.1-sol",
+   "arm": "C",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.1-sol",
+   "arm": "U",
+   "path": "text",
+   "state": "open",
+   "repeat": 1,
+   "returned": false
+  },
+  {
+   "setting": "gpt-6.1-terra",
+   "arm": "C",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.1-terra",
+   "arm": "U",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.2-sol",
+   "arm": "C",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.2-sol",
+   "arm": "U",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.3-astra",
+   "arm": "C",
+   "path": "text",
+   "state": "known",
+   "repeat": 1,
+   "returned": true
+  },
+  {
+   "setting": "gpt-6.3-astra",
+   "arm": "C",
+   "path": "text",
+   "state": "open",
+   "repeat": 1,
+   "returned": false
+  }
+ ]
+}

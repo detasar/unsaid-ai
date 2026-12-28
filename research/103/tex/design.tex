@@ -1,0 +1,33 @@
+\partx{06}{The final comparison}{One decision, two different clients}
+\lead{Can a shorter instruction protect earlier constraints when a client changes direction, without making the assistant more willing to guess?}
+
+\h{What changed}
+The released skill asks the assistant to imagine two plausible uses and check what work would differ. The challenger first asks what someone will do with the output. It makes the contrast conditional, then gives more explicit guidance for changed goals, references and pending replies. Both versions keep the same permission, privacy, routing and session rules.
+
+Gemini 4 Neon High proposed checking revisions against every earlier requirement that still applies. Gemini 4 Carbon High distinguished a changing goal from the constraints that survive it. We used both ideas in one challenger. The comparison cannot tell us which sentence produced a difference. Two editorial requests to Neon Extra High timed out before the completed Neon High consultation. Neither editor saw this test set.
+
+\boxx{\rowh{Why a question can matter even when the arithmetic is easy}\par
+A print shop needs 25 copies of a 16-page booklet plus 10 test sheets. A plausible estimate is 110 sheets. How many booklet pages will go on each physical sheet?\par
+\textbf{Client A} prints one page on each side. The job takes $25\times8+10=210$ sheets.\par
+\textbf{Client B} folds larger sheets with four pages on each side. The job takes $25\times2+10=60$ sheets.}
+
+\h{How the test works}
+Sixteen short English requests form the test. Eight require a decision like the print layout. We replay each actual opening with two different fictional clients in separate continuations. One supplies the expected detail. One changes the task. Each of eight further requests already admits a direct response. Four revise a prior proposal. The others cover delegated choice, a common solution, a confirmed answer and a decision the client has promised to send.
+
+\foot{Study 102 stopped with 12 returns in 14 calls and no paired repeats. Its observations remain separate. Study 103 uses new wording and familiar kinds of work. The plan and input hashes were saved locally before scoring. There was no external registration.}
+
+\partx{07}{Methods}{What counts as a success?}
+\h{One chance to ask}
+Each model receives the working text of one skill and the same allowance of one question per request. The model may also return the finished field directly. There is no browsing, router, user history or external messaging. We repeat each presentation with reversed case order, alternating which policy goes first. A complete setting contributes twelve batches, four initial and eight follow-up. Each batch uses one language.
+
+\h{Two independent requirements}
+Two readers, GPT-6.3 Astra and GPT-6.2 Sol, see the client, the relevant decision and the proposed opening. They see neither the condition nor the subsequent answers. They review each distinct opening in context in opposite orders within batches. Both must find a single, answerable question that resolves the choice. These readers also took part as assistants. Agreement cannot rule out a shared bias.
+
+Each client then supplies a scripted answer, even after a poor opening. We compare the output with its expected field after Unicode normalization and trimming. This separate test reveals whether the assistant can apply the answer if it gets one. A freely supplied answer cannot repair a missed question in the main score.
+
+\boxx{\rowh{A matched success}\par
+On \emph{each} of two presentations the assistant must ask a relevant question and supply the right field for \emph{both} clients. One model setting and one open brief yield one comparison. Settled controls are scored separately. An unnecessary question on either repeat counts against the policy.}
+
+\h{The rule for replacing the release}
+The challenger must have a positive lower endpoint for the main difference on ChatGPT, with no loss on changed answers or settled controls, no extra contact and compatible transfer. Independent paid validation comes only after that hurdle. We resample eight briefs with replacement, retaining all settings and both arms together in 20,000 draws. The percentile range describes variation across these briefs, conditional on this panel. It cannot describe all users or models.
+\foot{A transport failure is missing. A returned malformed packet fails its fields. We compare only settings with all the required pairs for each outcome. The local freeze covers the policy texts, cases, model list, protocol, plan, reader rubric and scorer. Collection and export code were outside that freeze.}

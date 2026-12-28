@@ -1,4 +1,14 @@
-# When Is a Clarifying Question Worth Asking?
+# The missing decision
+
+[Read the final review](../research/103/Unsaid-Final-Review.pdf) · [Inspect the final comparison](../research/103/) · [Research register](../research/103/HISTORY.md) · [LaTeX](../research/103/tex/)
+
+The review follows an AI assistant from a plausible guess to a question, a reply and a finished field. It explains why success before the answer can diverge from success afterward. The final comparison keeps v0.8.0. Its synthetic tasks cannot establish that a person would prefer the finished work.
+
+The records below preserve the earlier manuscript and its original build instructions.
+
+## Earlier manuscript through Study 24
+
+**When Is a Clarifying Question Worth Asking?**
 
 *Missing intent, interruption costs and the work AI assistants deliver*
 

@@ -1,0 +1,1098 @@
+{
+ "GPT": {
+  "full": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 39,
+   "F": 33,
+   "gains": 0,
+   "losses": 6,
+   "Usingle": 85,
+   "Fsingle": 76,
+   "interval": [
+    -22.92,
+    -4.17
+   ]
+  },
+  "question": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 39,
+   "F": 33,
+   "gains": 0,
+   "losses": 6,
+   "Usingle": 85,
+   "Fsingle": 76
+  },
+  "ordinary": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 48,
+   "F": 48,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 96,
+   "Fsingle": 96
+  },
+  "changed": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 48,
+   "F": 47,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 96,
+   "Fsingle": 95
+  },
+  "settled": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 48,
+   "F": 47,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 96,
+   "Fsingle": 95
+  },
+  "extra": {
+   "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 48,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "Gemini": {
+  "full": {
+   "eligible": [
+    9,
+    10,
+    14
+   ],
+   "n": 24,
+   "U": 24,
+   "F": 24,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 48,
+   "Fsingle": 48,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "question": {
+   "eligible": [
+    8,
+    9,
+    10,
+    14
+   ],
+   "n": 32,
+   "U": 32,
+   "F": 32,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 64,
+   "Fsingle": 64
+  },
+  "ordinary": {
+   "eligible": [
+    9,
+    10,
+    14
+   ],
+   "n": 24,
+   "U": 24,
+   "F": 24,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 48,
+   "Fsingle": 48
+  },
+  "changed": {
+   "eligible": [
+    9,
+    10,
+    14
+   ],
+   "n": 24,
+   "U": 24,
+   "F": 24,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 48,
+   "Fsingle": 48
+  },
+  "settled": {
+   "eligible": [
+    8,
+    9,
+    10,
+    14
+   ],
+   "n": 32,
+   "U": 32,
+   "F": 32,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 64,
+   "Fsingle": 64
+  },
+  "extra": {
+   "eligible": [
+    8,
+    9,
+    10,
+    14
+   ],
+   "n": 32,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "Orchestration": {
+  "full": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "Claude": {
+  "full": null,
+  "question": null,
+  "ordinary": null,
+  "changed": null,
+  "settled": null,
+  "extra": null
+ },
+ "gpt-5.6-luna": {
+  "full": null,
+  "question": null,
+  "ordinary": null,
+  "changed": null,
+  "settled": null,
+  "extra": null
+ },
+ "gpt-6-luna": {
+  "full": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 4,
+   "F": 4,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 12,
+   "Fsingle": 10
+  },
+  "question": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 4,
+   "F": 4,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 12,
+   "Fsingle": 10
+  },
+  "ordinary": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 7,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 16,
+   "Fsingle": 15
+  },
+  "settled": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 7,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 16,
+   "Fsingle": 15
+  },
+  "extra": {
+   "eligible": [
+    1
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gpt-6-sol": {
+  "full": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 7,
+   "F": 5,
+   "gains": 0,
+   "losses": 2,
+   "Usingle": 15,
+   "Fsingle": 12
+  },
+  "question": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 7,
+   "F": 5,
+   "gains": 0,
+   "losses": 2,
+   "Usingle": 15,
+   "Fsingle": 12
+  },
+  "ordinary": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    2
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gpt-6.1-sol": {
+  "full": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    3
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gpt-6.1-terra": {
+  "full": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 4,
+   "F": 3,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 10,
+   "Fsingle": 9
+  },
+  "question": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 4,
+   "F": 3,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 10,
+   "Fsingle": 9
+  },
+  "ordinary": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    4
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gpt-6.2-sol": {
+  "full": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 6,
+   "gains": 0,
+   "losses": 2,
+   "Usingle": 16,
+   "Fsingle": 14
+  },
+  "question": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 6,
+   "gains": 0,
+   "losses": 2,
+   "Usingle": 16,
+   "Fsingle": 14
+  },
+  "ordinary": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    5
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gpt-6.3-astra": {
+  "full": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 7,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 16,
+   "Fsingle": 15
+  },
+  "question": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 7,
+   "gains": 0,
+   "losses": 1,
+   "Usingle": 16,
+   "Fsingle": 15
+  },
+  "ordinary": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    6
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gemini-4-neon-xhigh": {
+  "full": null,
+  "question": null,
+  "ordinary": null,
+  "changed": null,
+  "settled": null,
+  "extra": null
+ },
+ "gemini-4-carbon-medium": {
+  "full": null,
+  "question": {
+   "eligible": [
+    8
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": null,
+  "changed": null,
+  "settled": {
+   "eligible": [
+    8
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    8
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gemini-helium-medium": {
+  "full": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    9
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gemini-4-hydrogen-medium": {
+  "full": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    10
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "claude-opus-5-5-medium": {
+  "full": null,
+  "question": null,
+  "ordinary": null,
+  "changed": null,
+  "settled": null,
+  "extra": null
+ },
+ "claude-sonnet-5-5-medium": {
+  "full": null,
+  "question": null,
+  "ordinary": null,
+  "changed": null,
+  "settled": null,
+  "extra": null
+ },
+ "gemini-pro-orchestrator-neon": {
+  "full": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    13
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ },
+ "gemini-4-carbon-high": {
+  "full": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "question": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "ordinary": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "changed": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "settled": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 8,
+   "F": 8,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 16,
+   "Fsingle": 16
+  },
+  "extra": {
+   "eligible": [
+    14
+   ],
+   "n": 8,
+   "U": 0,
+   "F": 0,
+   "gains": 0,
+   "losses": 0,
+   "Usingle": 0,
+   "Fsingle": 0
+  }
+ }
+}

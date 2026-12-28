@@ -1,0 +1,14 @@
+{
+ "input_commit": "964850cb1e783044568886abfd01947ffc6af429",
+ "tag": "v0.8.0",
+ "tag_commit": "91bf494dca390f1a4624576072ee63bb08c6776e",
+ "local_input_lock_verified": true,
+ "postrun_tool_digests": {
+  "collect.py": "4c084b8d09a212d0c23ef44d31d288ddce75f92cc3a3d3cb1d948ff893738a8c",
+  "review.py": "fe06f0f9d3eddb899dd49dd1f9cd25fa9245d6eb38698fb8d995a1a1507230e7",
+  "export.py": "a5d997681fecdc843cd6b1fb9f03a3c01596c8df3e875f8b6060461f0b3f9393",
+  "preflight.py": "a6b0f9f43fda20dc56ce323d47dc72897e10678cca71ab98da4bb8661d62b7e4",
+  "verify_delivery.py": "e6f587d694fb75bb86d355671cb7e33d8689f8a26f7c0491d2d7986a0e6f20be"
+ },
+ "history_review_sha256": "4963676c3b988c365627a6ce16dc2419ba1558add6e24e2647244f741f52d606"
+}

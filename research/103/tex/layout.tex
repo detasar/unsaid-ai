@@ -1,0 +1,36 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=.93]{helvet}
+\usepackage[margin=23mm,top=22mm,bottom=22mm,headheight=16pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{microtype,booktabs,array,tabularx,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{132E3A}
+\definecolor{teal}{HTML}{00665A}
+\definecolor{ochre}{HTML}{9B4826}
+\definecolor{rule}{HTML}{A4C6C1}
+\usepackage[unicode,colorlinks=true,urlcolor=teal,linkcolor=teal,pdfauthor={Unsaid Research},pdftitle={The missing decision}]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{25pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}UNSAID \quad / \quad RESEARCH}
+\fancyhead[R]{\footnotesize\sffamily\color{ink}The missing decision \quad 28 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{teal}WORKING PAPER \quad / \quad Evidence review}
+\fancyfoot[R]{\small\sffamily\bfseries \thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\titlex}[2]{{\sffamily\bfseries\small\color{ochre}#1\par}\vspace{4pt}{\fontsize{24}{26}\selectfont\bfseries\color{ink}#2\par}\vspace{7pt}}
+\newcommand{\h}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{teal}#1\par}\nopagebreak}
+\newcommand{\lead}[1]{{\large\color{ink}#1\par}}
+\newcommand{\note}[1]{{\small\color{ink}#1\par}}
+\definecolor{mint}{HTML}{E9F3F0}
+\setlength\fboxsep{12pt}
+\newcommand{\partx}[3]{\clearpage\hypertarget{p#1}{}\pdfbookmark[1]{#3}{p#1}\titlex{#1\qquad #2}{#3}}
+\newcommand{\boxx}[1]{\par\smallskip\noindent\colorbox{mint}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\par\smallskip}
+\newcommand{\foot}[1]{\par\vfill{\color{rule}\hrule}\vspace{5pt}{\small\color{ink}#1\par}}
+\newcommand{\sr}[2]{\href{#1}{\textsf{#2}}}
+\newcommand{\rowh}[1]{\textsf{\bfseries\color{teal}#1}}
+\renewcommand{\arraystretch}{1.23}
+
+\usepackage{tikz}

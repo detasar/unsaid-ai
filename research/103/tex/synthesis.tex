@@ -1,0 +1,56 @@
+\partx{02}{Synthesis}{When does a missing detail matter?}
+\lead{Two teams book the same room. The first books 9 to 10, the second 9:30 to 11. How many minutes should the report show?}
+The teams booked 150 minutes of work. The room was occupied for 120 minutes. A confident model can compute both and still give the wrong number. What the report is for determines which calculation matters. A question about rounding cannot resolve that.
+
+\h{What the original experiments missed}
+The first prototypes treated ambiguity as something to detect and then route. In one qualification, a skill chose the expected first action in 47 of 52 cases. Only 29 deliveries could be verified. A host can misread an answer, a model can choose the wrong field, or an evaluation can miss a valid action. Counting the first move concealed all three.
+
+At the other extreme, a correct answer can be spoiled by another review. In Study 19 an extra check repaired four outputs and damaged three. In Study 86 revising selected drafts helped on already settled replies and lost ground when a decision remained open. The user needs a reason for an interruption and the assistant needs evidence for a revision.
+
+\h{Why we abandoned a universal trigger}
+One proposal matched a request to benchmarks and raised the tendency to ask when the model had struggled with similar problems. In Study 21, prioritizing neighbors in an internal bank gave 111 expected successes in 156 slots. The random allocation gave 111.5. The small MMLU and CLAMBER checks did not establish a transferable rule for choosing which user to interrupt. Similarity to a hard problem can indicate a need to verify a calculation. It cannot reveal whether the requester wants room occupancy or team time.
+
+\h{The practical criterion}
+For an open decision, compare the expected reduction in wasted work with the cost of asking. This depends both on whether the answer would change the result and on who can supply it. When two plausible uses share one good output, the value of asking may be negligible. When an authorized source already settles a fact, checking the source can spare a question. Permission remains a separate requirement.
+\foot{The early record is reconstructed from the project evidence index. Numerical comparisons refer to their original samples. No continuous learning curve or cumulative success rate is implied.}
+
+\partx{03}{Research history}{How the evaluation changed}
+\h{The person answering the question mattered}
+In Study 9 a contrast led to 77 successes in 108 simulated cases compared with 52 for silence. In Study 14 changing the simulator's reply rule reversed a ranking. In Study 52 the simulator supplied a useful answer even after an unsuccessful opening. Plain assistance then delivered 28 usable continuations out of 36 and Unsaid delivered 27. Requiring the question and the continuation changed the counts to 10 and 20. Adding the feasible request gave 10 and 19. The price of a poorly chosen question depends on how the other person responds.
+
+\h{Optimizing the instructions did not settle the problem}
+Study 22 explored 100 proposals. A design that separated work into parts scored 96 of 144 on validation against 82 for the reference. On a new panel it scored 246 of 512 against 259. Two further searches tested separation of discovery, communication and execution, then ownership of a decision. In Study 24 the candidate beat the release on one comparison, 2,085 against 1,939 of 2,496, but the interface-only comparison reached 2,139. These were different interventions. The apparent gain could not be attributed to the new policy alone.
+
+\h{People can discover preferences while doing the work}
+Studies 25--27 examined whether a trial, a prediction or a contrasting example helps people recognize what they value. The first simulation found a difference of less than half a percentage point and an interval spanning gains and losses. Later checks on public preference data sometimes favored selecting a comparison by its effect on a decision. A recorded rating does not demonstrate that showing an example helped someone form an independent preference.
+
+\h{The aim shifted from finding a gap to using the reply}
+Later trials studied changed goals, postponed answers, delegated judgment and corrections that supersede only part of a plan. The strongest software effects occurred where the host could verify a specific dependency. In the Study 83 replay, checking both the updated reply and the destination avoided all 16 wrong saves seen with a stale receipt. The same mechanism cannot decide what a person likes. Its contribution is preserving evidence and protecting work already done.
+\foot{Studies 1--6 cannot be mapped to individual numbered trials reliably. The unnumbered prototype record and the study-by-study register preserve that gap. Some later study numbers identify software checks or reanalyses of the same observations.}
+
+\input{tradeoffs}
+\partx{05}{Evidence}{Two comparisons that look contradictory}
+\h{Study 100 \quad Before the answer}
+The first study required an appropriate question, a usable result for each of two incompatible clients and a correct settled control, twice. Each cohort saw twelve briefs. A guess can work for a single recipient and still earn zero on the joint measure.
+\begin{center}\small\begin{tabular}{@{}lrrrl@{}}\toprule
+Setting & Plain & Release & Pairs & Change in points [95\% interval]\\\midrule
+ChatGPT, six & 22 & 59 & 72 & $+51.4$ [$41.7,62.5$]\\
+Gemini, two & 21 & 20 & 24 & $-4.2$ [$-16.7,8.3$]\\
+API, eleven & 0 & 19 & 132 & $+14.4$ [$9.1,20.4$]\\
+API, three high effort & 0 & 15 & 36 & $+41.7$ [$27.8,55.6$]\\
+\bottomrule\end{tabular}\end{center}
+\smallskip
+The API baseline still served 180 of 528 individual open uses. Its weakness was the requirement to serve both clients twice. The high-effort comparison overlaps the primary model families. When a shop requested sales before refunds, plain assistance completed all 22 API presentations. The release lost five to an after-refund number. These results concern the earlier release comparison.
+
+\h{Study 101 \quad After the answer}
+The client had already seen two proposals. Each of twelve other projects had four reply types, tested twice on six settings. Each entry below is out of 72 matched pairs.
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule
+Condition & New goal & Reference & Missing & Promised & All four\\\midrule
+Plain & 68 & 70 & 61 & 72 & 56\\
+One sentence & 71 & 69 & 57 & 72 & 54\\
+Release & 67 & 71 & 62 & 72 & 57\\
+Grouped history & 67 & 67 & 59 & 71 & 50\\
+Earlier rewrite & 71 & 69 & 63 & 69 & 56\\
+\bottomrule\end{tabular}\end{center}
+The earlier rewrite solved four more new directions, but passed one fewer joint comparison. Each version delivered 557 of 576 individual fields. Selecting an instruction retrospectively using the known reply type reached 61 of 72. Withholding each project from rule selection reduced the score to 58. A live assistant would also have to infer the type correctly.
+\foot{The large difference before the answer and the small one afterward concern different tasks. These tables never serve as observations in the final comparison. Read the original two studies in the accompanying history for methods, costs, missingness and model detail.}

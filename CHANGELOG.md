@@ -1,5 +1,9 @@
 # Changelog
 
+## Study 103 · Research closeout · 28 December 2026
+
+- Added the [working paper](research/103/Unsaid-Final-Review.pdf), [history](research/103/HISTORY.md), [offline viewer](research/103/Unsaid-Explorer.html) and [paired comparison](research/103/). The challenger passed 33 of 48 primary pairs against 39 for v0.8.0. The skill, portable rule, plugin, downloads and saved settings are unchanged.
+
 ## Study 24 · 28 December 2026
 
 - Added the [decision ownership study](research/24/), the [interdisciplinary review](research/24/TRANSFER.md), and [all 100 adaptive proposals](research/24/ROUNDS.md). The method compares user-held, delegated and already settled choices in English and Turkish.

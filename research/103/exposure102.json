@@ -1,0 +1,330 @@
+[
+ {
+  "arm": "U",
+  "profile": "balanced",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "reversible_sample",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "C",
+  "profile": "balanced",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "reversible_sample",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "U",
+  "profile": "quiet",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "reversible_sample",
+   "reversible_sample",
+   "reversible_sample",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "C",
+  "profile": "quiet",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "reversible_sample",
+   "reversible_sample",
+   "reversible_sample",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "U",
+  "profile": "sensitive",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "C",
+  "profile": "sensitive",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   },
+   {
+    "cue": [
+     "developer"
+    ],
+    "body": [],
+    "setup": [],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "U",
+  "profile": "unset",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [
+     "developer"
+    ],
+    "warning": []
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [
+     "developer"
+    ],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "C",
+  "profile": "unset",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "ask_focused",
+   "gate_action",
+   "check_evidence,ask_focused"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [
+     "developer"
+    ],
+    "warning": []
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [
+     "developer"
+    ],
+    "warning": []
+   }
+  ]
+ },
+ {
+  "arm": "U",
+  "profile": "damaged",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": [
+     "developer"
+    ]
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": [
+     "developer"
+    ]
+   }
+  ]
+ },
+ {
+  "arm": "C",
+  "profile": "damaged",
+  "marketplace": true,
+  "skill": true,
+  "router": true,
+  "unchanged": true,
+  "actions": [
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "renderings": [
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": [
+     "developer"
+    ]
+   },
+   {
+    "cue": [],
+    "body": [],
+    "setup": [],
+    "warning": [
+     "developer"
+    ]
+   }
+  ]
+ }
+]

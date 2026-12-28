@@ -1,0 +1,268 @@
+{
+ "version": "codex-cli 0.177.4",
+ "distributions": {
+  "U": {
+   "plugin": "6af9ac1bad53d032b0ac267b3a15f34401beb10aa6e3d4c96fdbfcff9916c802",
+   "skill": "ba32a8d12e23df5dc6efc70e60cee5d7d80f8a24aab5942676d57d0f9c0a917e",
+   "agents-md": "f25296f6d98fc5bc118fdff2617c659d521a00d91363047950c77c7c73f53dd5"
+  },
+  "F": {
+   "plugin": "21700ddeeda9d51145b0515603962a85e71778265a6942eeddd2fdc36ae72bf7",
+   "skill": "a3e69e9ce452f93c2735e6f5ffa983978a841048afd940a853341a67c343bb7a",
+   "agents-md": "ea2d95d3a0fc1d6fad69c0d169130126d3b21dce410ad40f845fcf36882cdf7b"
+  }
+ },
+ "tests_each": 50,
+ "checks": [
+  {
+   "profile": "balanced",
+   "package": "U",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "reversible_sample",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "balanced",
+   "package": "F",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "reversible_sample",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "quiet",
+   "package": "U",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "reversible_sample",
+    "reversible_sample",
+    "reversible_sample",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "quiet",
+   "package": "F",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "reversible_sample",
+    "reversible_sample",
+    "reversible_sample",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "sensitive",
+   "package": "U",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "sensitive",
+   "package": "F",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    0,
+    0
+   ],
+   "explicit": [
+    1,
+    0,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "unset",
+   "package": "U",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    1,
+    0
+   ],
+   "explicit": [
+    1,
+    1,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "unset",
+   "package": "F",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "ask_focused",
+    "gate_action",
+    "check_evidence,ask_focused"
+   ],
+   "standalone": [
+    0,
+    1,
+    0
+   ],
+   "explicit": [
+    1,
+    1,
+    0
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "damaged",
+   "package": "U",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected"
+   ],
+   "standalone": [
+    0,
+    0,
+    1
+   ],
+   "explicit": [
+    1,
+    0,
+    1
+   ],
+   "unchanged": true
+  },
+  {
+   "profile": "damaged",
+   "package": "F",
+   "marketplace_skill": true,
+   "router": true,
+   "actions": [
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected",
+    "rejected"
+   ],
+   "standalone": [
+    0,
+    0,
+    1
+   ],
+   "explicit": [
+    1,
+    0,
+    1
+   ],
+   "unchanged": true
+  }
+ ]
+}

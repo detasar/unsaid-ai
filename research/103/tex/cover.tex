@@ -1,0 +1,30 @@
+\pdfbookmark[1]{Decision}{cover}
+{\small\sffamily\bfseries\color{ochre}01\qquad FINAL COMPARISON \enspace / \enspace STUDY 103\par}
+\vspace{7mm}
+{\fontsize{37}{39}\selectfont\bfseries\color{ink}The missing decision\par}
+{\Large\color{teal}When a clarifying question changes what an AI assistant delivers\par}
+\vspace{3mm}
+\lead{We retain Unsaid v0.8.0. A shorter rewrite gave more explicit guidance for changing course. Its main weakness appeared earlier, when the assistant had to decide whether to ask at all.}
+\h{Complete successes on the same 48 comparisons}
+\begin{center}
+\begin{tikzpicture}[x=.01\linewidth,y=1cm]
+\foreach \n/\leftvalue/\p/\b/\col in {1/v0.8.0/39/81.25/teal,0/Challenger/33/68.75/ochre}{
+ \node[anchor=east,font=\sffamily\bfseries,text=ink] at (16,\n) {\leftvalue};
+ \fill[mint] (18,\n-.17) rectangle (81,\n+.17);
+ \fill[\col] (18,\n-.17) rectangle ({18+63*\p/48},\n+.17);
+ \node[anchor=west,font=\sffamily\bfseries,text=ink] at (82,\n) {\p\ / 48};
+}
+\end{tikzpicture}
+\end{center}
+\note{Six ChatGPT settings, eight synthetic briefs, two presentations, two possible clients. Each bar spans zero to 48. The plotted unit is a brief paired within a setting.}
+\boxx{\textbf{The difference was 12.5 percentage points in favor of the release.} The candidate lost six pairs and won none. Its difference from the release ranged from $-22.92$ to $-4.17$ points in the central 95\% of resamples by brief. Eight briefs provide limited information about other tasks.}
+\h{Why this is a narrower claim than it sounds}
+When we supplied the missing answer regardless of the opening, the release completed both paths twice on 48 pairs and the challenger on 47. A reliable correction after the fact can coexist with an unreliable decision to interrupt. This study checks scripted outcomes. It cannot tell us how often people would use the work unchanged or welcome a question.
+\h{Three questions, three different tests}
+\rowh{Does the skill help at all?} Study 100 compares the release with plain assistance. The answer varied across model groups.
+
+\rowh{Does the rewrite help?} Study 103 compares two policy texts. The challenger did not meet the replacement rule.
+
+\rowh{Will the installed plugin run?} A separate software check tests what the host places in a new session. Automatic use remains unproven.
+\par\input{transfer}
+\foot{Unsaid Research \enspace / \enspace Working paper and research register. \hyperlink{p02}{Origins, p. 2} \enspace $\cdot$ \enspace \hyperlink{p06}{Design, p. 6} \enspace $\cdot$ \enspace \hyperlink{p08}{Results, p. 8} \enspace $\cdot$ \enspace \hyperlink{p12}{Register, p. 12}. This manuscript has not been submitted or peer reviewed.}

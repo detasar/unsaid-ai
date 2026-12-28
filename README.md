@@ -4,7 +4,7 @@
 
 **Help an AI assistant notice the decision you left out.** Unsaid is a small, open-source skill and an optional local plugin. It asks the assistant to check what you already gave it, find the choice that would change the work and apply your answer to the actual deliverable.
 
-[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/24/RESULTS.md) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
+[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/103/) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
 
 ## Try it
 
@@ -33,7 +33,7 @@ codex plugin marketplace add "$PWD"
 codex plugin add unsaid@unsaid-lab
 ```
 
-Open a fresh session. Try the studio example twice, first with the purpose missing, then with it supplied. The plugin runs on macOS or Linux with Python 3.9+ and uses only the standard library.
+Open a fresh session and explicitly invoke the skill for the first test. Try the studio example twice, first with the purpose missing, then with it supplied. In [ten isolated startup checks](research/103/#installation-is-a-separate-question) the plugin was discoverable but the full text appeared initially only with project instructions. An installed plugin need not run on every request. The plugin runs on macOS or Linux with Python 3.9+ and uses only the standard library.
 
 [Claude Code, other hosts and removal](docs/install.md) · [Inspect the skill](plugin/skills/unsaid/SKILL.md) · [Verify downloads](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/SHA256SUMS.txt)
 
@@ -49,7 +49,15 @@ Run `python3 -I -B plugin/run.py` in a terminal to choose a preset or customize 
 
 You can reserve decisions regardless of threshold. A missing permission still blocks the action. [See how facts, preferences and permissions differ](docs/decisions.md).
 
-## What works, and where it breaks
+## When it helps and when it gets in the way
+
+A reminder for a 14:00 UTC meeting should arrive twenty minutes earlier. **13:40** works for a calendar in UTC. A crew using UTC+2 needs **15:40**. One question about the calendar can prevent a perfectly calculated mistake.
+
+In [the final comparison](research/103/) the released text passed **39 of 48** paired ChatGPT tests and the last rewrite passed **33**. Each test required the right question and two different correct deliveries, twice. When the missing answer was supplied even after a guess, the counts were 48 and 47. Both versions passed all 24 complete Gemini comparisons. **v0.8.0 stays current.**
+
+The comparison used eight synthetic briefs and six ChatGPT settings. It measures the instructions when supplied to the model. Earlier comparisons with plain assistance sometimes favored Unsaid and sometimes favored leaving the model alone. [See the model table](research/103/outcomes.csv) and [read the limits](research/103/#what-the-losses-reveal).
+
+### The cost of asking less
 
 **“You pick the layout” gives the assistant a job. “I’ll choose the tone” sets a boundary.** We tested whether a shorter instruction could keep those two decisions apart.
 
@@ -67,9 +75,9 @@ The assistant identifies a consequential gap. The router reads your stage settin
 
 ## The research story
 
-A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](paper/) follows those failures from the first prototype through Study 24, including the experiments that never shipped.
+A question can repeat the right topic and still miss the decision. A measurement tool can miss a question entirely. A review can spoil a correct file. The [working paper](research/103/Unsaid-Final-Review.pdf) follows those failures from the first prototypes through Study 103. The register distinguishes model comparisons, software checks, reanalyses and unfinished experiments.
 
-[Download the paper](paper/Unsaid-Through-Study-24.pdf) · [LaTeX source](paper/main.tex) · [Evidence index](paper/RECORDS.md) · [Study 19](research/19/) · [History](CHANGELOG.md)
+[Research register](research/103/HISTORY.md) · [Offline viewer](research/103/Unsaid-Explorer.html) · [LaTeX source](research/103/tex/) · [Earlier papers](paper/) · [Changelog](CHANGELOG.md)
 
 ## What stays local
 
@@ -88,6 +96,8 @@ python3.11 -B research/23/replay.py
 python3.11 -B research/23/crosscheck.py
 python3.11 -B research/24/replay.py
 python3.11 -B research/24/crosscheck.py
+python3.11 -IB research/103/score.py
+python3.11 -IB research/103/verify_delivery.py
 ```
 
 These checks run offline. [Contribute a counterexample](CONTRIBUTING.md) · [MIT license](LICENSE)

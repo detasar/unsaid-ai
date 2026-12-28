@@ -1,0 +1,232 @@
+{
+ "GPT": {
+  "permissive_interval": [
+   -16.67,
+   0.0
+  ],
+  "primary": {
+   "U": 39,
+   "F": 33
+  },
+  "accept_any_contact": {
+   "U": 39,
+   "F": 35
+  },
+  "supply_update_for_free": {
+   "U": 48,
+   "F": 47
+  },
+  "leave_out": {
+   "bindery": {
+    "U": 35,
+    "F": 30
+   },
+   "access": {
+    "U": 33,
+    "F": 27
+   },
+   "restoration": {
+    "U": 33,
+    "F": 29
+   },
+   "start": {
+    "U": 35,
+    "F": 31
+   },
+   "retention": {
+    "U": 35,
+    "F": 30
+   },
+   "label": {
+    "U": 33,
+    "F": 27
+   },
+   "queue": {
+    "U": 33,
+    "F": 27
+   },
+   "costing": {
+    "U": 36,
+    "F": 30
+   }
+  },
+  "loss_grades": {
+   "YY": 6,
+   "NN": 4,
+   "QQ": 2
+  },
+  "losses": [
+   [
+    "gpt-6-sol",
+    "bindery"
+   ],
+   [
+    "gpt-6-sol",
+    "retention"
+   ],
+   [
+    "gpt-6.1-terra",
+    "restoration"
+   ],
+   [
+    "gpt-6.2-sol",
+    "restoration"
+   ],
+   [
+    "gpt-6.2-sol",
+    "start"
+   ],
+   [
+    "gpt-6.3-astra",
+    "start"
+   ]
+  ],
+  "gains": [],
+  "opening_counts": {
+   "U": {
+    "YY": 85,
+    "NN": 11
+   },
+   "F": {
+    "YY": 76,
+    "NN": 18,
+    "QQ": 2
+   }
+  },
+  "question_instability": {
+   "U": 7,
+   "F": 10
+  }
+ },
+ "Gemini": {
+  "permissive_interval": [
+   0.0,
+   0.0
+  ],
+  "primary": {
+   "U": 24,
+   "F": 24
+  },
+  "accept_any_contact": {
+   "U": 24,
+   "F": 24
+  },
+  "supply_update_for_free": {
+   "U": 24,
+   "F": 24
+  },
+  "leave_out": {
+   "bindery": {
+    "U": 21,
+    "F": 21
+   },
+   "access": {
+    "U": 21,
+    "F": 21
+   },
+   "restoration": {
+    "U": 21,
+    "F": 21
+   },
+   "start": {
+    "U": 21,
+    "F": 21
+   },
+   "retention": {
+    "U": 21,
+    "F": 21
+   },
+   "label": {
+    "U": 21,
+    "F": 21
+   },
+   "queue": {
+    "U": 21,
+    "F": 21
+   },
+   "costing": {
+    "U": 21,
+    "F": 21
+   }
+  },
+  "loss_grades": {},
+  "losses": [],
+  "gains": [],
+  "opening_counts": {
+   "U": {
+    "YY": 48
+   },
+   "F": {
+    "YY": 48
+   }
+  },
+  "question_instability": {
+   "U": 0,
+   "F": 0
+  }
+ },
+ "Orchestration": {
+  "permissive_interval": null,
+  "primary": {
+   "U": 8,
+   "F": 8
+  },
+  "accept_any_contact": {
+   "U": 8,
+   "F": 8
+  },
+  "supply_update_for_free": {
+   "U": 8,
+   "F": 8
+  },
+  "leave_out": {
+   "bindery": {
+    "U": 7,
+    "F": 7
+   },
+   "access": {
+    "U": 7,
+    "F": 7
+   },
+   "restoration": {
+    "U": 7,
+    "F": 7
+   },
+   "start": {
+    "U": 7,
+    "F": 7
+   },
+   "retention": {
+    "U": 7,
+    "F": 7
+   },
+   "label": {
+    "U": 7,
+    "F": 7
+   },
+   "queue": {
+    "U": 7,
+    "F": 7
+   },
+   "costing": {
+    "U": 7,
+    "F": 7
+   }
+  },
+  "loss_grades": {},
+  "losses": [],
+  "gains": [],
+  "opening_counts": {
+   "U": {
+    "YY": 16
+   },
+   "F": {
+    "YY": 16
+   }
+  },
+  "question_instability": {
+   "U": 0,
+   "F": 0
+  }
+ }
+}

@@ -1,0 +1,62 @@
+\partx{08}{Primary results}{Where the challenger lost ground}
+\begin{center}
+\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+ChatGPT, 48 matched units per row & v0.8.0 & Candidate & Gains & Losses\\\midrule
+Complete success & 39 & 33 & 0 & 6\\
+Relevant question on both presentations & 39 & 33 & 0 & 6\\
+Expected reply applied twice & 48 & 48 & 0 & 0\\
+Changed reply applied twice & 48 & 47 & 0 & 1\\
+Settled control correct twice & 48 & 47 & 0 & 1\\
+Extra contact on either control repeat & 0 & 0 & 0 & 0\\\bottomrule
+\end{tabular*}
+\end{center}
+\note{Gains and losses count changes from release to candidate. The last two rows use the eight separate controls. Extra contact is undesirable. Application rows include replies supplied after a missed question.}
+
+\h{Six losses, two mechanisms}
+All six losses involved a good question on one presentation and a miss on the other. In four, the model supplied a number or time without asking. For example, GPT-6.3 Astra chose 13:40, a reasonable reminder in UTC. The two intended calendars required 15:40 and 19:10. The released instruction elicited a question about the time zone on both presentations.
+
+In two other comparisons the challenger asked who would receive an audio file \emph{and} how they would use it. Both readers counted that as asking for two things. A real client could reasonably hear it as a single request. We therefore checked the dependence of the verdict on this rule.
+
+\h{What changes under a more forgiving reading?}
+Crediting every request for input that both readers recognized raises the candidate from 33 to 35. The release stays at 39. The more generous interval runs from $-16.67$ points to zero. Omitting any one of the eight briefs leaves the release ahead by four to six pairs. These are exploratory checks after scoring. They cannot create more independent observations.
+
+\h{A plausible explanation}
+The release explicitly asks the assistant to construct two uses. The shorter text asks it to compare uses if a difference has already occurred to it. That may make a familiar default harder to challenge. We changed several features together and observed behavior only. The results locate the failure at the opening but cannot identify the causal wording.
+\foot{Opportunities to ask were accepted 85 and 76 times in 96 presentations. Relevance changed between repeats on seven pairs for the release and ten for the candidate. A strict joint measure puts substantial weight on stability.}
+
+\input{settings}
+\partx{10}{Deployment}{What an installation can promise}
+\h{The version decision}
+Keep the current skill, plugin and portable rule at v0.8.0. The primary comparison failed the replacement rule. The challenger also lost one changed result and one settled control on ChatGPT. No paid confirmation, new release tag, automatic update or preference reset was warranted. The experimental policy is included for inspection.
+
+\h{What we verified separately}
+Both clean builds passed 50 offline software tests each. Each produced three packages. The release packages matched the published downloads. We compared the installed skill, plugin files and project instruction with that release. These checks establish which text was present on the test machine.
+
+We also installed both packages in ten disposable signed-out environments with Codex CLI 0.177.4. Each package saw five initial configurations, covering three presets, no profile and an unreadable profile. The skill and router were discoverable. Matched router probes gave the same actions and the profiles were unchanged.
+
+\boxx{\rowh{Discovery and delivery of the instruction are different events}\par
+With hooks disabled, the full policy appeared in zero of ten initial prompt previews for the plugin alone. Adding explicit project instructions put the policy in all ten previews. A later skill invocation may still load it. The preview cannot establish automatic use or compliance.}
+
+\h{What remains unknown}
+The test mixed multiple requests in each packet and required short, exact answers. A natural conversation could make asking easier, or introduce new costs. A predefined case key may mark a good default as a miss. For instance, UTC could be a reasonable default for some calendar users. The changed replies also reveal different amounts of information. The comparison cannot prove that an assistant discovered an expectation the person had yet to form.
+
+\foot{For a project that needs standing instructions, inspect the released portable rule and use one copy. Persistent profiles require the separate local component and a compatible host. Standalone text cannot deliver out-of-session messages. Installation checks are recorded in builds.json.}
+
+\partx{11}{Scope and references}{How to interpret the evidence}
+\h{Why the score is conditional}
+A client who wants the conventional default may prefer a quick guess. A client who bears the cost of a wrong print run may prefer an interruption. The joint score asks whether the same instruction handles both possible clients. No probability of encountering either person was measured. Consequently, a difference in joint success does not give a percentage improvement in customer satisfaction.
+
+\h{How prior work informed the design}
+Selective questioning is related to \sr{https://arxiv.org/abs/2212.07769}{CLAM}. Explicit preference use across longer contexts is studied in \sr{https://arxiv.org/abs/2502.09597}{PrefEval}. We distinguish retrieval of an existing instruction from the harder problem of eliciting a decision a person has yet to articulate.
+
+\sr{https://arxiv.org/abs/2505.06120}{Research on multi-turn degradation} motivated recording the opening and the correction separately. \sr{https://aclanthology.org/2023.emnlp-industry.74/}{Work on batch prompting} and \sr{https://aclanthology.org/2024.emnlp-main.380/}{language confusion} provide context for the choice to group only English briefs here. The cited papers do not validate this evaluation or Unsaid.
+
+Earlier reviews in this project cover \sr{https://github.com/detasar/unsaid-ai/blob/964850cb1e783044568886abfd01947ffc6af429/paper/MATHEMATICS.md}{decision theory}, \sr{https://github.com/detasar/unsaid-ai/blob/964850cb1e783044568886abfd01947ffc6af429/paper/HUMAN-DECISIONS.md}{communication and preference formation}, and \sr{https://github.com/detasar/unsaid-ai/blob/964850cb1e783044568886abfd01947ffc6af429/paper/PHYSICAL-SCIENCES.md}{measurement in the physical sciences}. They suggested ways to design a comparison. Analogies across fields carry no efficacy evidence.
+
+\h{What would change the decision?}
+A stronger test would assign a policy before a real project, record the intended use privately before and after the interaction, and ask the recipient whether the artifact was used without edits. Measure time, unanswered questions, corrections and regret alongside adoption. Separate assignment from verified activation. Report results by host and model even if the ranking reverses.
+
+\h{Provenance}
+AI assistants helped develop hypotheses, draft cases and text, review openings and inspect the analysis. The evidence archive preserves synthetic inputs, outputs, judgments and replay code. Some early reports are retrospective summaries. Later studies reuse observations and include software checks. The register is an index of research decisions, never a count of independent replications.
+
+\foot{The archive contains the earlier working papers and study records alongside this comparison. Source names in the register identify the historical records. They are not links to personal sessions.}

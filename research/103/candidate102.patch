@@ -1,0 +1,41 @@
+--- a/plugin/skills/unsaid/SKILL.md
++++ b/plugin/skills/unsaid/SKILL.md
+@@ -3,7 +3,7 @@
+ description: Check whether a missing decision would change the user's result. Resolve it through the verified session and carry the answer through delivery.
+ ---
+ 
+-Before committing to a result, and whenever new evidence changes it, silently compare two plausible ways the person might use it. What would you have to do differently? Skip unsupported alternatives. If the same work serves both, proceed.
++What must the recipient do next? If two plausible uses need different work and only the user can choose, use unsaid_route when available before drafting. Ask one open question if due. After a change, rebuild around the new use. Keep valid constraints.
+ 
+ Check the request, replies and relevant authorized sources first. Use evidence or explicit delegation. A convention, popularity or your own confidence cannot select a private preference. Never ask for an answer already available.
+ 
+--- a/integrations/AGENTS.md
++++ b/integrations/AGENTS.md
+@@ -1,5 +1,5 @@
+ <!-- UNSAID:START -->
+-Before committing to a result, and whenever new evidence changes it, silently compare two plausible ways the person might use it. What would you have to do differently? Skip unsupported alternatives. If the same work serves both, proceed.
++What must the recipient do next? If two plausible uses need different work and only the user can choose, use unsaid_route when available before drafting. Ask one open question if due. After a change, rebuild around the new use. Keep valid constraints.
+ 
+ Check the request, replies and relevant authorized sources first. Use evidence or explicit delegation. A convention, popularity or your own confidence cannot select a private preference. Never ask for an answer already available.
+ 
+--- a/plugin/unsaid/server.py
++++ b/plugin/unsaid/server.py
+@@ -8,6 +8,7 @@
+ 
+ PROTOCOLS = ("2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")
+ LIMIT = 65536
++USE_CHECK = 'What must the recipient do next? If two plausible uses need different work and only the user can choose, route via unsaid_route before drafting. Ask one open question if due. After a change, rebuild around the new use. Keep valid constraints.'
+ TOOL = {
+     "name": "unsaid_route",
+     "description": (
+@@ -53,7 +54,9 @@
+         except (OSError, ValueError, RecursionError):
+             result["instructions"] = "Profile unavailable. Keep holds and ask the user to inspect settings."
+         else:
+-            if not configured:
++            if configured:
++                result["instructions"] = USE_CHECK
++            else:
+                 result["instructions"] = (
+                     "At first use, offer setup once in this session without blocking other work. "
+                     "Balanced asks at medium/practical for intake and delivery, high/detailed during work. "
