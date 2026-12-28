@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0 · 29 December 2026
+
+- Added a standing Codex installation with setup, verification and removal commands. The manual marketplace plugin can now supply the full decision policy at session start after hook review. Use one path per host.
+- Added [first-request acceptance tests](research/104/), package regression checks and [upgrade instructions](docs/install.md#upgrade-and-removal). Kept the v0.8.0 skill, portable rule, preference schema and router behavior.
+
 ## Study 103 · Research closeout · 28 December 2026
 
 - Added the [working paper](research/103/Unsaid-Final-Review.pdf), [history](research/103/HISTORY.md), [offline viewer](research/103/Unsaid-Explorer.html) and [paired comparison](research/103/). The challenger passed 33 of 48 primary pairs against 39 for v0.8.0. The skill, portable rule, plugin, downloads and saved settings are unchanged.

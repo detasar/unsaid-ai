@@ -4,7 +4,7 @@
 
 **Help an AI assistant notice the decision you left out.** Unsaid is a small, open-source skill and an optional local plugin. It asks the assistant to check what you already gave it, find the choice that would change the work and apply your answer to the actual deliverable.
 
-[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/103/) · [Download v0.8.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.8.0)
+[Install](docs/install.md) · [Try an example](#try-it) · [Set preferences](docs/decisions.md) · [Read the paper](paper/) · [Compare models](research/103/) · [Download v0.9.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.9.0)
 
 ## Try it
 
@@ -16,26 +16,39 @@ For a staffing report the teams contributed **150 minutes**. For a building repo
 
 If the brief already says “room occupancy,” the assistant should give 120 and move on.
 
-## Choose one way to use it
+## Use Unsaid in every new local Codex session
 
-| You want | Use | What you get |
-| --- | --- | --- |
-| A quick trial | [Skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/unsaid-skill.zip) | One readable instruction, no runtime |
-| A rule for a project | [AGENTS.md block](integrations/AGENTS.md) | Paste the marked section into your existing file |
-| Persistent preferences | [Plugin ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/unsaid-plugin.zip) | Skill, local settings and a read-only MCP tool |
-
-### Codex quick start
+On macOS or Linux, use the Codex CLI and Python 3.9 or later. Clone into a folder you plan to keep.
 
 ```sh
-git clone --depth 1 --branch v0.8.0 https://github.com/detasar/unsaid-ai.git
+git clone --depth 1 --branch v0.9.0 https://github.com/detasar/unsaid-ai.git
 cd unsaid-ai
-codex plugin marketplace add "$PWD"
-codex plugin add unsaid@unsaid-lab
+python3 -IB plugin/run.py codex install
 ```
 
-Open a fresh session and explicitly invoke the skill for the first test. Try the studio example twice, first with the purpose missing, then with it supplied. In [ten isolated startup checks](research/103/#installation-is-a-separate-question) the plugin was discoverable but the full text appeared initially only with project instructions. An installed plugin need not run on every request. The plugin runs on macOS or Linux with Python 3.9+ and uses only the standard library.
+**Start a new session and try the studio example without naming Unsaid.** Setup adds one section to your user-level Codex instructions, registers this folder’s local decision tool and checks that the rule loads in a clean project with hooks off. It leaves your preferences alone.
 
-[Claude Code, other hosts and removal](docs/install.md) · [Inspect the skill](plugin/skills/unsaid/SKILL.md) · [Verify downloads](https://github.com/detasar/unsaid-ai/releases/download/v0.8.0/SHA256SUMS.txt)
+If you downloaded [the plugin ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-plugin.zip), extract it first and run `python3 -IB run.py codex install` from the extracted folder. **Choose one installation path.** For an existing installation, see [upgrade and removal](docs/install.md#upgrade-and-removal).
+
+| What to do | From the checkout |
+| --- | --- |
+| Verify the standing installation | `python3 -IB plugin/run.py codex check` |
+| Choose when to ask | `python3 -IB plugin/run.py` |
+| Remove this installation | `python3 -IB plugin/run.py codex remove` |
+
+### Other ways to use it
+
+| You want | Use | When it runs |
+| --- | --- | --- |
+| A manual marketplace plugin | [SessionStart setup](docs/install.md#manual-codex-plugin) | When Codex runs the reviewed, trusted hook |
+| An occasional skill | [Skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-skill.zip) | When the host selects it or you invoke it |
+| One project only | [AGENTS.md block](integrations/AGENTS.md) | When the host reads that project's instructions |
+
+## What changed in 0.9.0
+
+In [clean local Codex tests](research/104/), the full instructions reached the first model request **10/10** times with the standing installation and **10/10** times with the enabled hook, against **0/10** for the old plugin alone. These checks inspected the requests sent to a local test receiver. An assistant can still miss a consequential choice. The installation test measures delivery of the policy separately from the quality of the assistant’s answer.
+
+[Claude Code, other hosts and removal](docs/install.md) · [Inspect the skill](plugin/skills/unsaid/SKILL.md) · [Verify downloads](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/SHA256SUMS.txt)
 
 ## How much should it ask?
 
@@ -53,7 +66,7 @@ You can reserve decisions regardless of threshold. A missing permission still bl
 
 A reminder for a 14:00 UTC meeting should arrive twenty minutes earlier. **13:40** works for a calendar in UTC. A crew using UTC+2 needs **15:40**. One question about the calendar can prevent a perfectly calculated mistake.
 
-In [the final comparison](research/103/) the released text passed **39 of 48** paired ChatGPT tests and the last rewrite passed **33**. Each test required the right question and two different correct deliveries, twice. When the missing answer was supplied even after a guess, the counts were 48 and 47. Both versions passed all 24 complete Gemini comparisons. **v0.8.0 stays current.**
+In [the final comparison](research/103/) the released text passed **39 of 48** paired ChatGPT tests and the last rewrite passed **33**. Each test required the right question and two different correct deliveries, twice. When the missing answer was supplied even after a guess, the counts were 48 and 47. Both versions passed all 24 complete Gemini comparisons. Version 0.9.0 keeps the tested v0.8.0 policy.
 
 The comparison used eight synthetic briefs and six ChatGPT settings. It measures the instructions when supplied to the model. Earlier comparisons with plain assistance sometimes favored Unsaid and sometimes favored leaving the model alone. [See the model table](research/103/outcomes.csv) and [read the limits](research/103/#what-the-losses-reveal).
 
@@ -63,7 +76,7 @@ The comparison used eight synthetic briefs and six ChatGPT settings. It measures
 
 ![In an exploratory test of everyday requests, unnecessary questions fell from 32 to 4 while premature choices rose from 11 to 27. Each comparison used 48 starts per policy.](research/24/outcomes.svg)
 
-In this small test the candidate got **113 of 144** first actions right, up from **100** with the released skill text. It also chose for the user more than twice as often when the user still owned the decision. We kept **v0.8.0**. The chart uses a separate exploratory set of synthetic requests. The [main comparison](research/24/RESULTS.md) tests whether models can identify the decision and act on it.
+In this small test the candidate got **113 of 144** first actions right, up from **100** with the released skill text. It also chose for the user more than twice as often when the user still owned the decision. We kept the earlier policy. The chart uses a separate exploratory set of synthetic requests. The [main comparison](research/24/RESULTS.md) tests whether models can identify the decision and act on it.
 
 [Study 24](research/24/) · [Model results](research/24/RESULTS.md) · [Why the cost of a mistake matters](research/24/TRADEOFF.md) · [All 100 rounds](research/24/ROUNDS.md) · [Study 23](research/23/)
 

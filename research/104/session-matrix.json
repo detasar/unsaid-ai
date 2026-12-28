@@ -1,0 +1,287 @@
+[
+  {
+    "arm": "release",
+    "profile": "balanced",
+    "first_request_copies": [
+      0,
+      0
+    ],
+    "disabled_or_removed": null,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "reversible_sample",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "managed",
+    "profile": "balanced",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "reversible_sample",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "hook",
+    "profile": "balanced",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "reversible_sample",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "release",
+    "profile": "sensitive",
+    "first_request_copies": [
+      0,
+      0
+    ],
+    "disabled_or_removed": null,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "managed",
+    "profile": "sensitive",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "hook",
+    "profile": "sensitive",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "release",
+    "profile": "quiet",
+    "first_request_copies": [
+      0,
+      0
+    ],
+    "disabled_or_removed": null,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "reversible_sample",
+      "reversible_sample",
+      "reversible_sample",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "managed",
+    "profile": "quiet",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "reversible_sample",
+      "reversible_sample",
+      "reversible_sample",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "hook",
+    "profile": "quiet",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "reversible_sample",
+      "reversible_sample",
+      "reversible_sample",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "release",
+    "profile": "damaged",
+    "first_request_copies": [
+      0,
+      0
+    ],
+    "disabled_or_removed": null,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected"
+    ]
+  },
+  {
+    "arm": "managed",
+    "profile": "damaged",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected"
+    ]
+  },
+  {
+    "arm": "hook",
+    "profile": "damaged",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected",
+      "rejected"
+    ]
+  },
+  {
+    "arm": "release",
+    "profile": "unset",
+    "first_request_copies": [
+      0,
+      0
+    ],
+    "disabled_or_removed": null,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "managed",
+    "profile": "unset",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  },
+  {
+    "arm": "hook",
+    "profile": "unset",
+    "first_request_copies": [
+      1,
+      1
+    ],
+    "disabled_or_removed": 0,
+    "profile_unchanged": true,
+    "original_instructions_restored": true,
+    "router": [
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "ask_focused",
+      "gate_action",
+      "check_evidence,ask_focused"
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-"""Human-only settings commands."""
+"""Human settings, instruction rendering and local host entry points."""
 import argparse
 import json
 import os
@@ -92,6 +92,16 @@ def _preferences(args: argparse.Namespace) -> int:
     return 0
 
 
+def instructions() -> str:
+    """Use one policy source for the host event and the manual rule."""
+    from .route import signature
+    skill = Path(__file__).resolve().parents[1] / "skills" / "unsaid" / "SKILL.md"
+    front, _, body = skill.read_text(encoding="utf-8").split("---", 2)
+    if front or not body.strip():
+        raise ValueError("Invalid skill")
+    return body.strip() + "\n" + signature()
+
+
 def main():
     parser = argparse.ArgumentParser(prog="unsaid")
     parser.add_argument("--inbox", type=Path, default=Path.home() / ".config" / "unsaid" / "inbox",
@@ -100,6 +110,9 @@ def main():
     parser.add_argument("--version", action="version", version=__version__)
     sub = parser.add_subparsers(dest="cmd")
     sub.add_parser("instructions", help="Print the policy with the optional router call shape")
+    sub.add_parser("session-start", help="Supply the bundled policy to a host startup hook")
+    codex = sub.add_parser("codex", help="Manage the standing rule and local server for Codex")
+    codex.add_argument("operation", choices=("install", "check", "remove"))
     sub.add_parser("mcp", help="Start the local read-only stdio server")
     options = sub.add_parser("preferences").add_subparsers(dest="preferences_op", required=True)
     for name in ("show", "setup", "edit"):
@@ -115,12 +128,22 @@ def main():
         if args.cmd is None:
             args.preferences_op = "show" if inspect_profile(args.inbox)["available"] else "setup"
             return _preferences(args)
-        if args.cmd == "instructions":
-            from .route import signature
-            skill = Path(__file__).resolve().parents[1] / "skills" / "unsaid" / "SKILL.md"
-            print(skill.read_text(encoding="utf-8").split("---", 2)[-1].strip())
-            print(signature())
+        if args.cmd in ("instructions", "session-start"):
+            try:
+                policy = instructions()
+            except (OSError, ValueError):
+                print("Unsaid policy unavailable. Check the installed package.", file=sys.stderr)
+                return 1
+            if args.cmd == "session-start":
+                # Never open transcripts or forward the host payload. This event only adds context.
+                print(json.dumps({"hookSpecificOutput": {
+                    "hookEventName": "SessionStart", "additionalContext": policy}}))
+            else:
+                print(policy)
             return 0
+        if args.cmd == "codex":
+            from .codex import manage
+            return manage(args.operation)
         if args.cmd == "mcp":
             from .server import serve
             serve(args.inbox)

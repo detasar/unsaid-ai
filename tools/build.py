@@ -6,10 +6,10 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ("__init__", "__main__", "cli", "models", "preferences", "route", "server", "session", "pending", "relay", "inline", "choice", "workflow")
+MODULES = ("__init__", "__main__", "cli", "codex", "models", "preferences", "route", "server", "session", "pending", "relay", "inline", "choice", "workflow")
 SKILL = "skills/unsaid/SKILL.md"
 PACKAGE = ("plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
-           "mcp.json", "README.md", "run.py", SKILL) + tuple(f"unsaid/{m}.py" for m in MODULES)
+           "mcp.json", "hooks/hooks.json", "README.md", "run.py", SKILL) + tuple(f"unsaid/{m}.py" for m in MODULES)
 INVENTORY = {
     "unsaid-plugin.zip": {**{p: "plugin/" + p for p in PACKAGE}, "LICENSE": "LICENSE"},
     "unsaid-skill.zip": {"unsaid/SKILL.md": "plugin/" + SKILL, "unsaid/LICENSE": "LICENSE"},

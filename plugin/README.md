@@ -2,6 +2,18 @@
 
 The skill looks for a missing decision that would change the work. Its optional local router, `unsaid_route`, checks which action a saved profile calls for. Your host reads the sources, asks the question and completes the task.
 
+## Start in every local Codex session
+
+For the standing installation, extract this package in a permanent folder and run the following command there with Python 3.9+ on macOS or Linux. You need the Codex CLI on your path.
+
+```sh
+python3 -IB run.py codex install
+```
+
+This appends one managed section to the user-level Codex instructions and registers this folder’s local router. It verifies a fresh startup preview with hooks disabled and probes the tool. Reopen Codex. Use `python3 -IB run.py codex check` to verify again or `python3 -IB run.py codex remove` before moving or deleting this folder. Both leave saved preferences intact.
+
+For a manual marketplace installation instead, review the packaged **SessionStart** command in Codex and trust it if appropriate. The hook supplies the same instructions to supporting hosts without writing to your project or reading the transcript. When disabled or untrusted, the hook cannot supply the rule. Use only one installation path. Loading instructions does not guarantee that a model will follow them.
+
 ## Run from this folder
 
 Use Python 3.9 or newer on macOS or Linux. There are no Python package dependencies.
@@ -26,9 +38,9 @@ The router evaluates up to three observations in dependency order. It returns ad
 
 ## For host developers
 
-The optional Python module `unsaid.session` accepts a trusted in-session callback. It is not registered by the MCP server. The host must authenticate the requester, retain pending state, match each reply to the correct decision revision and enforce permissions. Keep the default server if the host cannot do this. Read the [integration guide](https://github.com/detasar/unsaid-ai/blob/v0.8.0/docs/host.md) before using the adapter.
+The optional Python module `unsaid.session` accepts a trusted in-session callback. It is not registered by the MCP server. The host must authenticate the requester, retain pending state, match each reply to the correct decision revision and enforce permissions. Keep the default server if the host cannot do this. Read the [integration guide](https://github.com/detasar/unsaid-ai/blob/v0.9.0/docs/host.md) before using the adapter.
 
-## First use in 0.8
+## First use
 
 Run `python3 -I -B run.py` in a terminal. If there is no saved profile, choose a preset or customize. On later launches the command displays your choices. MCP startup advertises optional setup only when needed. A client may ignore this hint. You can also run `preferences first-use balanced --confirm` after selecting that preset. This cannot replace an existing profile.
 

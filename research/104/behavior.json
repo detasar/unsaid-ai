@@ -1,0 +1,194 @@
+[
+  {
+    "model": "gpt-6-luna",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-luna",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-luna",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-luna",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-sol",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 1,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-sol",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-sol",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6-sol",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-sol",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-sol",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-sol",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-sol",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-terra",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-terra",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-terra",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.1-terra",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 1,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "pair": 1,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "pair": 1,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "pair": 2,
+    "condition": "open",
+    "first_turn_focused_routes": 1,
+    "first_turn_question_messages": 2,
+    "exact_last_message": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "pair": 2,
+    "condition": "settled",
+    "first_turn_focused_routes": 0,
+    "first_turn_question_messages": 0,
+    "exact_last_message": true
+  }
+]
