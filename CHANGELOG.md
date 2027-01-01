@@ -1,5 +1,10 @@
 # Changelog
 
+## Documentation · 1 January 2027
+
+- Added [setup and integration guides](docs/), a [research overview](research/) and an [index of working papers](paper/).
+- Summarized [Study 105 and its follow-ups](research/105/), including the limitations of scripted answers. The v0.9.0 downloads, decision policy and historical scores are unchanged.
+
 ## 0.9.0 · 29 December 2026
 
 - Added a standing Codex installation with setup, verification and removal commands. The manual marketplace plugin can now supply the full decision policy at session start after hook review. Use one path per host.

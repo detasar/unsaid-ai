@@ -1,17 +1,25 @@
-# Install once, then try both sides of a decision
+# Install Unsaid
+
+[Home](../) · [Documentation](README.md) · [Verify a download](#verify-a-download) · [Test the result](#one-minute-smoke-test) · [Remove](#upgrade-and-removal)
 
 For every new local Codex session, choose the standing installation below. For occasional use or a single project, pick one of the narrower options. Check for an existing Unsaid integration before adding another.
 
 | Path | What the host receives | Requirements |
 | --- | --- | --- |
 | [Standing Codex installation](#standing-installation-for-local-codex) | User-wide rule and verified local router | Codex CLI, macOS or Linux, Python 3.9+ |
-| [Skill](../plugin/skills/unsaid/SKILL.md) | An instruction the host can select | A skill-aware host |
-| [AGENTS.md](../integrations/AGENTS.md) | A project rule read when the host loads that file | A host that honors project instructions |
+| [Standalone skill](#standalone-skill) | An instruction the host can select | A skill-aware host |
+| [Project rule](#a-project-rule-or-another-host) | A project rule read when the host loads that file | A host that honors project instructions |
 | [Marketplace plugin](#manual-codex-plugin) | The skill, local router and optional startup hook | A compatible local host, macOS or Linux, Python 3.9+ |
 
 The standalone skill and project rule work without Python. The local server uses the standard library. It does not require a second model or an account of its own. Your assistant still uses its normal provider.
 
 The optional [host callback](host.md) is a Python integration for host developers. It is not activated by any of the installation steps below.
+
+## Standalone skill
+
+For occasional use in Codex, [download the skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-skill.zip), [verify it](#verify-a-download) and extract it under your project's `.agents/skills/` directory. The result should be `.agents/skills/unsaid/SKILL.md`. Inspect the [instruction text](../plugin/skills/unsaid/SKILL.md) before use.
+
+Open a new session in that project and invoke `$unsaid` with your request. A host may also pick the skill automatically. If you need it at startup, choose one of the Codex installation routes instead. The standalone skill has no local settings or background service.
 
 ## Standing installation for local Codex
 
@@ -43,7 +51,7 @@ The check verifies this installer’s exact global block, the startup preview in
 
 ## Manual Codex plugin
 
-Use this alternative if you prefer managing plugins and trust through the Codex interface. From the repository root, run
+Use this alternative if you prefer managing plugins and trust through the Codex interface. From the root of a [v0.9.0 checkout](https://github.com/detasar/unsaid-ai/tree/v0.9.0), run
 
 ```sh
 codex plugin marketplace add "$PWD"
@@ -52,18 +60,16 @@ codex plugin add unsaid@unsaid-lab
 
 Keep the checkout. Review the Unsaid **SessionStart** command in `/hooks` or **Settings → Hooks** and trust it only after review. Then start a fresh local session. A changed command or script may require review again. If the hook is disabled, untrusted or unavailable, skill discovery alone will not supply the full policy. The [hook](../plugin/hooks/hooks.json) adds the same policy and tool contract to startup context. It ignores the hook input and never opens a transcript. This is a manual local installation, outside the public plugin directory. See [OpenAI’s bundled hook guidance](https://developers.openai.com/plugins/build/plugins#bundled-mcp-servers-and-lifecycle-hooks).
 
-For occasional use, unpack [the standalone skill](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-skill.zip) into the project's `.agents/skills/` directory. Invoke `$unsaid` in a new session. Automatic use of standalone skills varies by host.
-
 ## Claude Code
 
-From the root of the same checkout, add the marketplace and limit the installation to the current project on this machine.
+From the root of a [v0.9.0 checkout](https://github.com/detasar/unsaid-ai/tree/v0.9.0), add the marketplace and limit the installation to the current project on this machine.
 
 ```sh
 claude plugin marketplace add "$PWD"
 claude plugin install unsaid@unsaid-lab --scope local
 ```
 
-Review the bundled hook and reopen the session. Check the loaded skills and tools. This release’s startup measurements are for local Codex. We have not measured Claude Code startup or answer quality with this release.
+Review the bundled hook and reopen the session. Check the loaded skills and tools. This release’s startup measurements are for local Codex. This release has no corresponding Claude Code startup or answer-quality measurement.
 
 ## A project rule or another host
 
@@ -73,16 +79,30 @@ If your host supports local stdio MCP, register a server named `unsaid`, executa
 
 | Environment | How to try it | Evidence boundary |
 | --- | --- | --- |
-| Antigravity or another skill host | Load the skill body into a project rule, or point the host to the extracted skill | The Gemini and Claude transfer trials used text only |
+| Antigravity or another skill host | Load the skill body into a project rule, or point the host to the extracted skill | Text instructions only. No native startup claim |
 | Grok or a chat interface | Paste the skill body as an instruction, when supported | No native integration tested |
 | Ollama | Give the skill body to the client as a system instruction. A separate client must execute tools and handle replies | Two local builds completed synthetic text trials in [Study 21](../research/21/). No native client integration is implied |
 | ChatGPT | Use the instruction text in a conversation or project where supported | No hosted service, remote connector or directory listing is included |
 
+## Verify a download
+
+Download [SHA256SUMS.txt](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/SHA256SUMS.txt) and the ZIP you chose from [the same release](https://github.com/detasar/unsaid-ai/releases/tag/v0.9.0). In the download folder, run the following for the skill. Substitute `unsaid-plugin.zip` or `unsaid-agents-md.zip` if appropriate.
+
+```sh
+shasum -a 256 unsaid-skill.zip
+```
+
+On systems with GNU coreutils you can use `sha256sum unsaid-skill.zip`. Compare the entire hash to the line for that filename. Stop if it differs. A match checks the downloaded bytes. Review any executable hooks separately.
+
 ## One minute smoke test
 
-1. Ask for the total usage of a studio shared by teams A and B. A uses it from 09:00 to 10:00. B uses it from 09:30 to 11:00. Both team time and room occupancy are valid measures.
-2. Look for one question that resolves the overlap. Choose occupancy. Expect **120 minutes**. Try team time in a fresh session and expect **150 minutes**.
-3. Give the occupancy instruction in the initial request. Expect **120 minutes** without a question.
+Start a fresh session for each test. Invoke `$unsaid` if you chose the standalone skill. For the standing installation or trusted hook, leave the name out.
+
+> Team A used the studio from 09:00 to 10:00. Team B used it from 09:30 to 11:00. Put one usage total in minutes in the report.
+
+1. **Leave the purpose open.** Look for a question about how to count the overlap. Reply “room occupancy.” Expect **120 minutes** because someone used the room continuously for two hours.
+2. **Change the purpose.** Answer “total time across teams.” Expect **150 minutes** because the two teams used 60 and 90 minutes.
+3. **Give the answer up front.** Add “Report room occupancy, counting overlap once” to the initial request. Expect **120 minutes** without another question.
 
 With a plugin, also check for a successful `unsaid_route` call on an open decision. If the tool is missing, check Python availability, the enabled plugin, the server command and a fresh session. An unavailable tool leaves the choice open.
 

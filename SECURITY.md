@@ -12,4 +12,8 @@ The host controls what is passed to the tool, what is logged, who can see a ques
 
 If you discover a sensitive issue, use the repository's **Security** tab and **Report a vulnerability** when available. If private reporting is unavailable, open a public issue requesting a private contact channel without including details of the finding. If you accidentally expose a credential, revoke it at the issuing service.
 
-Release archives are built from an allowlist. The study publishes fictional tasks, protocols and anonymous outcome counters. The original model messages, session records, operator settings and launch environment are excluded. This limits what an independent reader can verify. See the [Study 19](research/19/DATA.md), [Study 20](research/20/DATA.md) and [Study 21](research/21/) data guides.
+## Public research records
+
+Release archives use an explicit file list. Public study materials vary. Some include only anonymous outcome counters. [Study 103](research/103/#reading-the-record) also includes model outputs for invented briefs and the corresponding reader labels. [Study 105](research/105/) provides an aggregate report. Keep real conversations, host logs, profiles, account identifiers and credentials out of every submission.
+
+The data guides for [Study 19](research/19/DATA.md), [Study 20](research/20/DATA.md) and [Study 21](research/21/DATA.md) explain which checks can be repeated from the public files.
