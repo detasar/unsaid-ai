@@ -36,7 +36,7 @@ On a hold, the host can continue independent work. A host that cannot receive re
 
 ## Tune each stage
 
-From the repository root, run `python3 -I -B plugin/run.py preferences setup`. Choose `customize`, then keep or edit each stage. The final prompt displays the complete profile and asks for confirmation. The choices persist until you edit them.
+In the plugin folder containing `run.py`, run `python3 -IB run.py preferences setup` for the first setup or `python3 -IB run.py preferences edit` to change a saved profile. Choose `customize`, then keep or edit each stage. The final prompt displays the complete profile and asks for confirmation. The choices persist until you edit them.
 
 | Stage | Example | A possible setting |
 | --- | --- | --- |
@@ -60,6 +60,7 @@ A complete profile can also be imported with `preferences set --file profile.jso
 The model finds differences in meaning. The router applies deterministic rules to the supplied observations. It cannot see missing observations. A host should keep private drafts, prompts and personal data out of tool arguments.
 
 - Supply `stage`, `basis` and up to three `observations`, with the dependency first. Use `given` for decisive evidence, `delegated` for explicit discretion, `shared` for a common result, and `open` for unresolved differences.
+- Choose the basis for the decision that remains. An unresolved preference requires `open` even when its impact falls below the threshold for asking. If both uses lead to the same result, there is no preference to route. Skip the call when nothing remains to resolve. Reserve an empty observation list for an explicit settings check.
 - Each observation includes a short `key`, `kind`, `impact`, `solvable_by`, `question` and `dependent_action`. Use a specific authorized source for a fact. If the source is missing or inconclusive, change `solvable_by` to `user` and reevaluate.
 - Resolve the first blocking observation. A pending source check can suppress a later question. The host must **send** any question selected in `next`, validate the reply and track pending decisions. The router neither records acceptance nor grants authority.
 - A failed tool call settles nothing. Keep consequential work on hold and use the verified conversation. Never take a tool recommendation as permission to send, delete or publish anything.

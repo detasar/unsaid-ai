@@ -4,9 +4,9 @@
 
 ## Your first session
 
-1. **Pick one installation.** Use [the skill](install.md#standalone-skill) when you want to invoke it yourself, [a project rule](install.md#a-project-rule-or-another-host) for one workspace, or [local Codex setup](install.md#standing-installation-for-local-codex) across projects. [Other hosts](install.md#claude-code) have different activation rules.
-2. **Try both sides of a decision.** In the [studio test](install.md#one-minute-smoke-test), leave out the purpose once and specify it once. Check what the assistant asks and which number ends up in the report.
-3. **Decide how often to be interrupted.** With the local plugin, you can [save a profile](decisions.md#tune-each-stage). A standalone instruction has no profile store.
+1. **Choose one way to try it.** In ChatGPT, [paste the instructions with a request](../README.md#try-it). Use [the skill](install.md#standalone-skill) when you want to invoke it yourself, [a project rule](install.md#a-project-rule-or-another-host) for one workspace, or [local Codex setup](install.md#standing-installation-for-local-codex) across projects. [Other hosts](install.md#claude-code) have different activation rules.
+2. **Try both sides of a decision.** In the [studio test](install.md#test-a-request), leave out the purpose once and specify it once. Check what the assistant asks and which number ends up in the report.
+3. **Decide how often to be interrupted.** With the local plugin, you can [save a profile](install.md#preferences). A standalone instruction has no profile store.
 
 ## If the assistant asks too much or too little
 

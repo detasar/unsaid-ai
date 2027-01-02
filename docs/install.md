@@ -1,46 +1,65 @@
 # Install Unsaid
 
-[Home](../) · [Documentation](README.md) · [Verify a download](#verify-a-download) · [Test the result](#one-minute-smoke-test) · [Remove](#upgrade-and-removal)
+[Home](../) · [Check a download](#verify-a-download) · [Test a request](#test-a-request) · [Settings](#preferences) · [Remove](#upgrade-and-removal)
 
-For every new local Codex session, choose the standing installation below. For occasional use or a single project, pick one of the narrower options. Check for an existing Unsaid integration before adding another.
+**Using ChatGPT in a browser?** [Try the full instructions with a sample request](../README.md#try-it). For your own task, replace the sample with what you want done. This uses your existing chat. No installation or saved Unsaid settings are involved.
 
-| Path | What the host receives | Requirements |
+## Which file do I need?
+
+Choose **one** route. Three downloads are available because they serve different purposes. You can skip the source code archives on the release page.
+
+| Goal | Get this | How it starts |
 | --- | --- | --- |
-| [Standing Codex installation](#standing-installation-for-local-codex) | User-wide rule and verified local router | Codex CLI, macOS or Linux, Python 3.9+ |
-| [Standalone skill](#standalone-skill) | An instruction the host can select | A skill-aware host |
-| [Project rule](#a-project-rule-or-another-host) | A project rule read when the host loads that file | A host that honors project instructions |
-| [Marketplace plugin](#manual-codex-plugin) | The skill, local router and optional startup hook | A compatible local host, macOS or Linux, Python 3.9+ |
+| Ask for help on demand in Codex | [`unsaid-skill.zip`](#standalone-skill) | Type `$unsaid` with your request in that project. |
+| Share a rule with one project | [`AGENTS.md`](#a-project-rule-or-another-host) | The assistant reads the project instructions when the host loads them. |
+| Apply saved preferences across local Codex sessions | [`unsaid-plugin.zip`](#standing-installation-for-local-codex) | Install once and start a new session. |
 
-The standalone skill and project rule work without Python. The local server uses the standard library. It does not require a second model or an account of its own. Your assistant still uses its normal provider.
-
-The optional [host callback](host.md) is a Python integration for host developers. It is not activated by any of the installation steps below.
+Only the plugin uses Python. It runs locally with the standard library. Your assistant still uses its usual provider. The plugin has no account or second model. [Claude Code](#claude-code), the [Codex marketplace](#manual-codex-plugin) and [other tools](#a-project-rule-or-another-host) have separate setup instructions.
 
 ## Standalone skill
 
-For occasional use in Codex, [download the skill ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-skill.zip), [verify it](#verify-a-download) and extract it under your project's `.agents/skills/` directory. The result should be `.agents/skills/unsaid/SKILL.md`. Inspect the [instruction text](../plugin/skills/unsaid/SKILL.md) before use.
+1. [Download unsaid-skill.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-skill.zip) and [verify it](#verify-a-download).
+2. Extract the ZIP. Put the **`unsaid` folder** containing `SKILL.md` into `.agents/skills/` under the root of your project. Create those directories if needed. The resulting file should be `.agents/skills/unsaid/SKILL.md`.
+3. Open a new Codex session in that project. Type `$unsaid` followed by [the studio request](#test-a-request) or your own task.
 
-Open a new session in that project and invoke `$unsaid` with your request. A host may also pick the skill automatically. If you need it at startup, choose one of the Codex installation routes instead. The standalone skill has no local settings or background service.
+The host may also select the [skill](../plugin/skills/unsaid/SKILL.md) automatically. This route has no background service or saved profile. For instructions at the start of each local Codex session, use the plugin instead.
 
 ## Standing installation for local Codex
 
-Use this route for the decision rule and the local router across new projects. Requires the local Codex CLI on your path and Python 3.9 or later on macOS or Linux. The integration was tested with Codex CLI 0.177.4. Choose a stable location that only trusted users can edit.
+This route affects **all projects that use the same Codex home**. It adds a marked section to the user-level `AGENTS.md` file and registers a local tool named `unsaid`. The model identifies the missing decision. The tool applies your settings. Each installation should use a single copy of the rule.
+
+### Before you start
+
+You need macOS or Linux with the Codex command-line tool and Python 3.9 or newer. In a terminal, check that both commands print a version. The recorded setup test used Codex CLI 0.177.4.
 
 ```sh
-git clone --depth 1 --branch v0.9.0 https://github.com/detasar/unsaid-ai.git
-cd unsaid-ai
-python3 -IB plugin/run.py codex install
+codex --version
+python3 --version
 ```
 
-If you already extracted [the plugin ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-plugin.zip), skip cloning and omit `plugin/` in all commands. Setup uses the active Codex home (normally `~/.codex`). It adds a marked policy section to `AGENTS.md` and uses the Codex CLI to register a local stdio server called `unsaid`. Keep the Python executable and this folder in place. Setup does not require hook trust or change your Unsaid profile.
+If either command is missing, use the [chat option](../README.md#try-it) while you set up the prerequisites. [Already have Unsaid?](#upgrade-and-removal) Check the active installation before adding anything.
 
-Restart the app or open a fresh local session. Try the [smoke test](#one-minute-smoke-test) without naming the skill. You can run these commands later.
+### Install from the ZIP
+
+[Download unsaid-plugin.zip](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-plugin.zip) and [check the download](#verify-a-download). Extract it to a permanent folder only trusted users can edit. Open a terminal **in the extracted folder where you can see `run.py`**. Keep that folder and Python executable in place.
 
 ```sh
-python3 -IB plugin/run.py codex check
-python3 -IB plugin/run.py preferences show
+python3 -IB run.py codex install
 ```
 
-The check verifies this installer’s exact global block, the startup preview in an empty project with hooks off, the configured command and the packaged server’s advertised tool. It cannot test a particular model’s judgment. A workspace, organization policy, alternate Codex home or host that omits user instructions may still change the result. The check does not diagnose marketplace installations. Do not install both routes.
+The installer preserves existing instructions and leaves your preferences alone. This route needs no marketplace or hook approval. [Using Git?](#using-git-instead-of-the-zip)
+
+### Check the installation
+
+Run this in the same folder. The installer also runs this check automatically.
+
+```sh
+python3 -IB run.py codex check
+```
+
+Look for **“One full standing rule in a clean Codex startup preview. The local decision tool is ready.”** Open a fresh Codex session and [test a request](#test-a-request) without mentioning Unsaid.
+
+This check verifies the managed instructions, a clean startup preview with hooks disabled, the registered command and the tool advertised by the package. A workspace override, another Codex home or an organization policy may change what reaches a real session. Use this command only for the standing installation.
 
 ### If setup stops
 
@@ -49,9 +68,62 @@ The check verifies this installer’s exact global block, the startup preview in
 - **Incomplete startup preview.** Check the instruction size limit, duplicate rules and which Codex home the application uses. Setup attempts to undo its own changes on failure. Restart after resolving the reported issue.
 - **The assistant still guessed.** Check whether the rule reached a fresh session, then whether the question would materially change the result. Unsaid cannot force the model to notice every private preference.
 
+## Test a request
+
+In a fresh session, send the following. Add `$unsaid` at the start **only** for the standalone skill. For ordinary chat, use the [complete example](../README.md#try-it), which already includes this request.
+
+```text
+Team A used the studio from 09:00 to 10:00.
+Team B used it from 09:30 to 11:00.
+Put one usage total in minutes in the report.
+```
+
+1. **Missing purpose.** The assistant should ask how to count the overlap. Reply “Studio occupancy.” The report should say **120 minutes**. If you reply “Sum the bookings” instead, it should say **150 minutes**.
+2. **Purpose supplied.** In a fresh session, use the same setup and append “Report studio occupancy, counting overlap once” to the request. Expect **120 minutes** without another question.
+
+For the standing installation or an enabled plugin, look for a successful `unsaid_route` call on the open request if the host shows tool activity. A question by itself cannot prove that the tool ran. If no call appears, [check the installation](#check-the-installation) or [review the marketplace hook](#manual-codex-plugin) as appropriate. Even a working installation can miss a decision.
+
+## Preferences
+
+From the folder containing `run.py`, open the interactive setup in a terminal. You can skip setup to use the temporary defaults of medium sensitivity and practical checks at every stage.
+
+```sh
+python3 -IB run.py preferences setup
+```
+
+Choose `balanced` to ask about medium-impact preferences at the start and end and high-impact ones during work. Choose `quiet` for high throughout, `sensitive` to include minor choices, `customize` to select each stage or `later` to skip. Review the profile and enter `yes` to save. [How the thresholds work](decisions.md#tune-each-stage).
+
+- **View** with `python3 -IB run.py preferences show`. A result of `"available": false` with `"profile": null` means no profile is saved. Temporary defaults apply.
+- **Change** with `python3 -IB run.py preferences edit`. The setup command preserves an existing profile.
+
+The local tool sends no messages. Email, Telegram and WhatsApp need a separate [host integration](relay.md).
+
+## Verify a download
+
+Save [SHA256SUMS.txt](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/SHA256SUMS.txt) next to the ZIP from [release v0.9.0](https://github.com/detasar/unsaid-ai/releases/tag/v0.9.0). Before extracting it, open a terminal in your download folder and run the command for the file you chose.
+
+| File | macOS | Linux with GNU coreutils |
+| --- | --- | --- |
+| Plugin | `shasum -a 256 unsaid-plugin.zip` | `sha256sum unsaid-plugin.zip` |
+| Skill | `shasum -a 256 unsaid-skill.zip` | `sha256sum unsaid-skill.zip` |
+| [Project rule ZIP](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/unsaid-agents-md.zip) | `shasum -a 256 unsaid-agents-md.zip` | `sha256sum unsaid-agents-md.zip` |
+
+Compare the entire string of 64 characters to the line for that filename. Stop if it differs. This checks the downloaded bytes. Review executable hooks separately.
+
+## Using Git instead of the ZIP
+
+For the full repository, use Git in a folder where you want to keep it. The message about a detached HEAD is normal when selecting a release tag.
+
+```sh
+git clone --depth 1 --branch v0.9.0 https://github.com/detasar/unsaid-ai.git
+cd unsaid-ai
+```
+
+For a [marketplace](#manual-codex-plugin) or [Claude Code](#claude-code) installation, stay here and follow that section. For a standing installation, run `cd plugin` first, then use the same `run.py` commands as the ZIP instructions, including for settings and removal.
+
 ## Manual Codex plugin
 
-Use this alternative if you prefer managing plugins and trust through the Codex interface. From the root of a [v0.9.0 checkout](https://github.com/detasar/unsaid-ai/tree/v0.9.0), run
+Use this alternative if you prefer managing plugins and trust through the Codex interface. [Get the repository](#using-git-instead-of-the-zip). Run both commands from its top folder.
 
 ```sh
 codex plugin marketplace add "$PWD"
@@ -62,10 +134,15 @@ Keep the checkout. Review the Unsaid **SessionStart** command in `/hooks` or **S
 
 ## Claude Code
 
-From the root of a [v0.9.0 checkout](https://github.com/detasar/unsaid-ai/tree/v0.9.0), add the marketplace and limit the installation to the current project on this machine.
+Keep a [local copy of the repository](#using-git-instead-of-the-zip). Add it as a marketplace from its top folder, then switch to the project where you want to use Unsaid before running the second command. Local scope applies to the current project on this machine.
 
 ```sh
 claude plugin marketplace add "$PWD"
+```
+
+In your project folder, run the installation command.
+
+```sh
 claude plugin install unsaid@unsaid-lab --scope local
 ```
 
@@ -73,7 +150,7 @@ Review the bundled hook and reopen the session. Check the loaded skills and tool
 
 ## A project rule or another host
 
-Append the complete marked block in [integrations/AGENTS.md](../integrations/AGENTS.md) once to your project's instruction file. To undo, remove only the marked block. This gives a host the decision policy when it loads the file. It cannot enforce invocation, save preferences or deliver notifications by itself.
+Open [the project rule](../integrations/AGENTS.md) in **Raw** view so the start and end markers are visible. Copy everything, including both markers, to the end of your project’s `AGENTS.md` file. Create the file in the project root if needed. Preserve any existing instructions and avoid adding a second copy. To undo, remove only the marked block. This gives a host the decision policy when it loads the file. It cannot enforce invocation, save preferences or deliver notifications by itself.
 
 If your host supports local stdio MCP, register a server named `unsaid`, executable `python3` and arguments `["-I", "-B", "/absolute/path/to/plugin/run.py", "mcp"]`. Supply the instruction from `python3 -I -B plugin/run.py instructions` to the host. The server reads one JSON-RPC message per line. It advertises one read-only tool, `unsaid_route`.
 
@@ -82,42 +159,18 @@ If your host supports local stdio MCP, register a server named `unsaid`, executa
 | Antigravity or another skill host | Load the skill body into a project rule, or point the host to the extracted skill | Text instructions only. No native startup claim |
 | Grok or a chat interface | Paste the skill body as an instruction, when supported | No native integration tested |
 | Ollama | Give the skill body to the client as a system instruction. A separate client must execute tools and handle replies | Two local builds completed synthetic text trials in [Study 21](../research/21/). No native client integration is implied |
-| ChatGPT | Use the instruction text in a conversation or project where supported | No hosted service, remote connector or directory listing is included |
-
-## Verify a download
-
-Download [SHA256SUMS.txt](https://github.com/detasar/unsaid-ai/releases/download/v0.9.0/SHA256SUMS.txt) and the ZIP you chose from [the same release](https://github.com/detasar/unsaid-ai/releases/tag/v0.9.0). In the download folder, run the following for the skill. Substitute `unsaid-plugin.zip` or `unsaid-agents-md.zip` if appropriate.
-
-```sh
-shasum -a 256 unsaid-skill.zip
-```
-
-On systems with GNU coreutils you can use `sha256sum unsaid-skill.zip`. Compare the entire hash to the line for that filename. Stop if it differs. A match checks the downloaded bytes. Review any executable hooks separately.
-
-## One minute smoke test
-
-Start a fresh session for each test. Invoke `$unsaid` if you chose the standalone skill. For the standing installation or trusted hook, leave the name out.
-
-> Team A used the studio from 09:00 to 10:00. Team B used it from 09:30 to 11:00. Put one usage total in minutes in the report.
-
-1. **Leave the purpose open.** Look for a question about how to count the overlap. Reply “room occupancy.” Expect **120 minutes** because someone used the room continuously for two hours.
-2. **Change the purpose.** Answer “total time across teams.” Expect **150 minutes** because the two teams used 60 and 90 minutes.
-3. **Give the answer up front.** Add “Report room occupancy, counting overlap once” to the initial request. Expect **120 minutes** without another question.
-
-With a plugin, also check for a successful `unsaid_route` call on an open decision. If the tool is missing, check Python availability, the enabled plugin, the server command and a fresh session. An unavailable tool leaves the choice open.
-
-## Preferences
-
-Run `python3 -I -B plugin/run.py` interactively from the checkout. Choose a preset, customize the stages, or defer setup. Later launches show the saved profile. MCP clients may display the server’s first-use hint. Automatic display depends on the host. The server cannot save a profile. Then use `preferences show` or `preferences edit`. Setup never overwrites a profile. The [decision guide](decisions.md) explains what each setting controls.
+| ChatGPT | [Copy the full instructions](../README.md#try-it) into a new chat | No hosted service, remote connector or directory listing is included |
 
 ## Upgrade and removal
 
-For the standing installation, remove it with the same Python executable from the same folder before moving the package, replacing its files or switching to a different installation route.
+**Standing installation.** Before moving the folder, changing Python or upgrading, use the original folder and Python executable.
 
 ```sh
-python3 -IB plugin/run.py codex remove
+python3 -IB run.py codex remove
 ```
 
-This removes only the recognized block and matching registration. If you edited them, review them manually. User preferences remain. Install from the new checkout or extracted package once. Version 0.8.0 users who already maintain one full rule and a working local server can keep them. The underlying decision policy is unchanged.
+Expect **“No managed Unsaid installation remains.”** This removes the recognized instruction block and matching registration. Your preferences remain in `~/.config/unsaid/inbox.preferences.json`. To upgrade, install the new version once and start a fresh session.
 
-For a marketplace plugin, disable or remove `unsaid@unsaid-lab` in the host's plugin manager. Remove the marketplace if you added it solely for this plugin. For a standalone skill, remove only the skill folder you installed. Restart the session. Settings remain separate at `~/.config/unsaid/inbox.preferences.json`. Keep them for reuse or remove that file after confirming it belongs to your installation.
+**Manual or edited installation.** Keep a working custom setup or review its original removal steps. The installer refuses to overwrite edited instructions or a different registration. Version 0.8.0 users who already maintain one complete rule and a working local server can keep them. The underlying decision policy is unchanged.
+
+**Other routes.** Disable or remove `unsaid@unsaid-lab` in the host's plugin manager. Remove its marketplace only if you added it solely for Unsaid. For a standalone skill, remove the installed `unsaid` folder. For a project rule, remove just the marked block. Restart the session.

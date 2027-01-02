@@ -1,5 +1,10 @@
 # Changelog
 
+## First use · 2 January 2027
+
+- Added a complete chat example and a check for both asking and staying quiet. [Try it](README.md#try-it) without installing anything.
+- Separated [ZIP and Git setup](docs/install.md), explained the optional preference profile and clarified how to verify and remove the local Codex installation. The release files and policy are unchanged.
+
 ## Documentation · 1 January 2027
 
 - Added [setup and integration guides](docs/), a [research overview](research/) and an [index of working papers](paper/).
